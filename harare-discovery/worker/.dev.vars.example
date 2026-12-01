@@ -1,0 +1,2 @@
+# Copy this file to .dev.vars (same folder) for local development. .dev.vars is never committed.
+ADMIN_API_KEY=dev-admin-key

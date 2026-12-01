@@ -1,0 +1,6 @@
+# Cloudflare Pages: the service worker file must never be cached for long, or updates never reach phones.
+/sw.js
+  Cache-Control: no-cache
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: no-cache

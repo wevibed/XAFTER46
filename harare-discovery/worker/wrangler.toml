@@ -1,0 +1,21 @@
+name = "harare-discovery-api"
+main = "src/index.ts"
+compatibility_date = "2025-09-01"
+
+# Development defaults. Production values are set in the Cloudflare dashboard or with
+# `wrangler secret put`. Never put real secrets in this file.
+[vars]
+ALLOWED_ORIGIN = "http://localhost:5173"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "harare-discovery"
+# Replace after running: npx wrangler d1 create harare-discovery
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+# Created with: npx wrangler r2 bucket create harare-discovery-files
+# Not used by the API yet (catalogue uploads arrive in a later drop).
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "harare-discovery-files"
