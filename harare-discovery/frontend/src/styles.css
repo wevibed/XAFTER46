@@ -452,3 +452,4 @@ ul.plain li {
 .upload { position: relative; cursor: pointer; }
 .upload input { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; }
 .upload:focus-within { outline: 3px solid var(--brand); outline-offset: 2px; }
+.alias-chip{display:inline-block;background:#eef2ee;border-radius:99px;padding:0 8px;margin:0 4px 4px 0}

@@ -488,3 +488,213 @@ describe('sample data', () => {
     assert.equal(unknown.availability.status, 'unknown');
   });
 });
+
+describe('search gaps', () => {
+  it('lists what customers searched for and did not find, counted by word-for-word query', async () => {
+    const app = await setup();
+    await shop(app);
+    const get = (q: string) => app.call('GET', `/v1/search?q=${q}`, undefined, { auth: false });
+    await get('wheelbarrow'); await get('Wheelbarrow'); await get('wheelbarrow');
+    await get('welding+rods');
+    await app.call('GET', '/v1/search?q=wheelbarrow&page=2', undefined, { auth: false }); // paging is not a new search
+    await get('tyres&area=nowhere'); // filtered: not proof of a gap
+    const r = await app.must('GET', '/v1/admin/search-gaps');
+    assert.deepEqual(r.gaps.map((g: any) => [g.query, g.searches]), [['wheelbarrow', 3], ['welding rods', 1]]);
+    assert.equal(r.empty_searches, 4);
+    assert.equal(r.total_searches, 5);
+    assert.equal((await app.call('GET', '/v1/admin/search-gaps', undefined, { auth: false })).status, 401);
+  });
+});
+
+describe('recheck list', () => {
+  it('lists public shops with old or missing stock answers, busiest first, and leaves out up-to-date ones', async () => {
+    const app = await setup();
+    const mk = async (name: string) => {
+      const b = await app.must('POST', '/v1/admin/businesses', { name, phone: '+263 77 000 0000', categories: ['electronics'], location: { area: 'harare-cbd', building_name: 'Test House', shop_number: '3' } });
+      await app.must('POST', `/v1/admin/businesses/${b.id}/verify`, { decision: 'verified' });
+      await app.must('PATCH', `/v1/admin/businesses/${b.id}`, { status: 'published' });
+      return b.id as string;
+    };
+    const p = await app.must('POST', '/v1/admin/products', { name: 'Widget one', category: 'electronics' });
+    const quiet = await mk('Quiet Shop'), busy = await mk('Busy Shop'), fresh = await mk('Fresh Shop');
+    for (const id of [quiet, busy, fresh]) await app.must('POST', '/v1/admin/business-products', { business_id: id, product_id: p.id, listing_status: 'published' });
+    const lf = app.sqlite.prepare('SELECT id FROM business_products WHERE business_id = ?').get(fresh) as any;
+    await app.must('POST', `/v1/admin/business-products/${lf.id}/availability`, { status: 'in_stock' });
+    for (let i = 0; i < 3; i++) await app.call('POST', '/v1/enquiries', { business_id: busy, enquiry_type: 'call' }, { auth: false });
+    const r = await app.must('GET', '/v1/admin/recheck');
+    assert.deepEqual(r.shops.map((s: any) => s.name), ['Busy Shop', 'Quiet Shop']);
+    assert.equal(r.shops[0].enquiries_30d, 3);
+    assert.equal(r.shops[0].unknown, 1);
+    assert.match(r.shops[0].where, /Test House, Shop 3/);
+    assert.equal((await app.call('GET', '/v1/admin/recheck', undefined, { auth: false })).status, 401);
+  });
+});
+
+describe('nearest first', () => {
+  it('puts the closest shop first, gives distances, and puts shops without a position last', async () => {
+    const app = await setup();
+    const mk = async (name: string, pos: { latitude: number; longitude: number } | null, street: string) => {
+      const b = await app.must('POST', '/v1/admin/businesses', { name, phone: '+263 77 000 0000', categories: ['electronics'], location: { area: 'harare-cbd', street_address: street, ...(pos ?? {}) } });
+      await app.must('POST', `/v1/admin/businesses/${b.id}/verify`, { decision: 'verified' });
+      await app.must('PATCH', `/v1/admin/businesses/${b.id}`, { status: 'published' });
+      return b.id as string;
+    };
+    const p = await app.must('POST', '/v1/admin/products', { name: 'Solar lamp', category: 'electronics' });
+    const far = await mk('Far Shop', { latitude: -17.85, longitude: 31.09 }, 'Samora Machel Avenue');
+    const none = await mk('No Position Shop', null, 'Unknown Road');
+    const near = await mk('Near Shop', { latitude: -17.8292, longitude: 31.0522 }, 'Fifth Street');
+    for (const id of [far, none, near]) await app.must('POST', '/v1/admin/business-products', { business_id: id, product_id: p.id, listing_status: 'published' });
+    const me = 'lat=-17.8290&lng=31.0520';
+    const r = (await app.call('GET', `/v1/search?q=solar&sort=nearest&${me}`, undefined, { auth: false })).json.data.results;
+    assert.deepEqual(r.map((x: any) => x.business.name), ['Near Shop', 'Far Shop', 'No Position Shop']);
+    assert.ok(r[0].distance_m < 100, 'about 30 m away');
+    assert.ok(r[1].distance_m > 4000 && r[1].distance_m < 5000, String(r[1].distance_m));
+    assert.equal(r[2].distance_m, null);
+    const plain = (await app.call('GET', '/v1/search?q=solar', undefined, { auth: false })).json.data.results;
+    assert.equal(plain[0].distance_m, undefined); // no position sent, no distance
+    assert.equal((await app.call('GET', '/v1/search?q=solar&sort=nearest', undefined, { auth: false })).status, 400);
+    assert.equal((await app.call('GET', '/v1/search?q=solar&lat=abc&lng=1', undefined, { auth: false })).status, 400);
+    assert.equal((await app.call('GET', '/v1/search?q=solar&lat=-17.8', undefined, { auth: false })).status, 400);
+    const places = (await app.call('GET', '/v1/places?q=fifth', undefined, { auth: false })).json.data.places;
+    assert.equal(places.length, 1);
+    assert.equal(places[0].label, 'Fifth Street');
+    assert.equal((await app.call('GET', '/v1/places?q=unknown', undefined, { auth: false })).json.data.places.length, 0); // no map position: not offered
+    assert.equal(app.sqlite.prepare("SELECT COUNT(*) AS n FROM search_events WHERE query LIKE '%-17%'").get()!.n, 0); // position never logged
+  });
+});
+
+describe('spelling-tolerant search', () => {
+  it('finds products despite typos, says what it searched for, and still returns nothing for nonsense', async () => {
+    const app = await setup();
+    const mk = async (name: string, brand: string) => {
+      const b = await app.must('POST', '/v1/admin/businesses', { name: `Shop ${name}`, phone: '+263 77 000 0000', categories: ['electronics'], location: { area: 'harare-cbd' } });
+      await app.must('POST', `/v1/admin/businesses/${b.id}/verify`, { decision: 'verified' });
+      await app.must('PATCH', `/v1/admin/businesses/${b.id}`, { status: 'published' });
+      const p = await app.must('POST', '/v1/admin/products', { name, brand, category: 'electronics' });
+      await app.must('POST', '/v1/admin/business-products', { business_id: b.id, product_id: p.id, listing_status: 'published' });
+    };
+    await mk('Samsung 256GB SSD', 'Samsung');
+    await mk('Laptop charger 65W', 'Generic');
+    const search = async (q: string) => (await app.call('GET', `/v1/search?q=${encodeURIComponent(q)}`, undefined, { auth: false })).json;
+    for (const typo of ['samsng', 'samusng', 'smasung', 'sumsung ssd', 'samsung ssdd']) {
+      const r = await search(typo);
+      assert.equal(r.data.results.length, 1, typo);
+      assert.equal(r.data.results[0].product_name, 'Samsung 256GB SSD', typo);
+      assert.match(r.meta.spelling.searched, /^samsung/, typo);
+    }
+    const charger = await search('lapptop chargr');
+    assert.equal(charger.data.results[0].product_name, 'Laptop charger 65W');
+    assert.equal(charger.meta.spelling.searched, 'laptop charger');
+    const exact = await search('samsung');
+    assert.equal(exact.meta.spelling, undefined); // correct spelling: no "did you mean"
+    assert.equal((await search('xqzvw')).data.results.length, 0);
+    assert.equal((await search('xqzvw')).meta.spelling, undefined);
+    assert.equal((await search('ab')).data.results.length, 0); // too short to guess
+    // a corrected search found something, so it is not a "searched and found nothing" gap
+    const gaps = (await app.must('GET', '/v1/admin/search-gaps')).gaps.map((g: any) => g.query);
+    assert.deepEqual(gaps.sort(), ['ab', 'xqzvw']);
+  });
+});
+
+describe('other names (Shona, Ndebele, slang)', () => {
+  it('a shop request can carry other names; they become searchable once approved, and admin can remove one', async () => {
+    const app = await setup();
+    const biz = await shop(app);
+    const link = await app.must('POST', `/v1/admin/businesses/${biz.id}/shop-link`);
+    const asShop = (m: string, p: string, b?: unknown) => app.call(m, `/v1/shop${p}`, b, { auth: link.token });
+    const req = await asShop('POST', '/requests', { name: 'Ladies dress', other_names: ['mbatya', 'Mbatya ', 'ladies dress', 'ilokwe'] });
+    assert.equal(req.status, 201);
+    const search = async (q: string) => (await app.call('GET', `/v1/search?q=${q}`, undefined, { auth: false })).json.data.results.length;
+    assert.equal(await search('mbatya'), 0); // hidden until approved
+    assert.deepEqual(app.sqlite.prepare("SELECT alias FROM product_aliases ORDER BY alias").all().map((r: any) => r.alias), ['ilokwe', 'mbatya']); // duplicates and the name itself dropped
+    await app.must('POST', `/v1/admin/business-products/${req.json.data.id}/approve-request`);
+    assert.equal(await search('mbatya'), 1);
+    assert.equal(await search('ilokwe'), 1);
+    const del = await app.call('DELETE', `/v1/admin/products/${req.json.data.product_id}/aliases`, { alias: 'ilokwe' });
+    assert.equal(del.status, 200);
+    assert.equal(await search('ilokwe'), 0);
+    assert.equal((await app.call('DELETE', `/v1/admin/products/${req.json.data.product_id}/aliases`, { alias: 'nope' })).status, 404);
+    assert.equal((await asShop('POST', '/requests', { name: 'Another thing', other_names: ['a', 'b', 'c', 'd', 'e', 'f'] })).status, 400);
+  });
+
+  it('a search that now finds something disappears from the gaps list', async () => {
+    const app = await setup();
+    const biz = await shop(app);
+    const p = await product(app, 'Ladies dress');
+    await listing(app, biz.id, p.id);
+    await app.call('GET', '/v1/search?q=mbatya', undefined, { auth: false });
+    assert.deepEqual((await app.must('GET', '/v1/admin/search-gaps')).gaps.map((g: any) => g.query), ['mbatya']);
+    await app.must('POST', `/v1/admin/products/${p.id}/aliases`, { alias: 'mbatya' });
+    assert.deepEqual((await app.must('GET', '/v1/admin/search-gaps')).gaps, []);
+  });
+});
+
+describe('weekly payoff', () => {
+  it('counts customer contacts for the shop and for the admin message list', async () => {
+    const app = await setup();
+    const a = await shop(app, 'Busy Shop');
+    const b = await shop(app, 'Quiet Shop');
+    const p1 = await product(app, 'Samsung 256GB SSD');
+    const p2 = await product(app, 'Laptop charger 65W');
+    const la = await listing(app, a.id, p1.id);
+    const lc = await listing(app, a.id, p2.id);
+    const link = await app.must('POST', `/v1/admin/businesses/${a.id}/shop-link`);
+    const tap = (type: string, l?: string) => app.call('POST', '/v1/enquiries', { business_id: a.id, ...(l ? { business_product_id: l } : {}), enquiry_type: type }, { auth: false });
+    await tap('whatsapp', la.id); await tap('whatsapp', la.id); await tap('call', la.id); await tap('directions', lc.id);
+    app.clock.now = new Date(app.clock.now.getTime() + 10 * 86400000); // 10 days later: last week's contacts are "previous"
+    await app.call('POST', '/v1/enquiries', { business_id: a.id, business_product_id: la.id, enquiry_type: 'call' }, { auth: false });
+    const me = (await app.call('GET', '/v1/shop/me', undefined, { auth: link.token })).json.data;
+    assert.equal(me.activity.contacts, 1);
+    assert.equal(me.activity.previous_contacts, 4);
+    assert.equal(me.activity.top_product.name, 'Samsung 256GB SSD');
+    const w = await app.must('GET', '/v1/admin/weekly-payoff');
+    assert.deepEqual(w.shops.map((s: any) => [s.name, s.contacts]), [['Busy Shop', 1]]);
+    assert.equal(w.quiet_shops, 1);
+    assert.ok(b.id);
+    assert.equal((await app.call('GET', '/v1/admin/weekly-payoff', undefined, { auth: false })).status, 401);
+  });
+});
+
+describe('"this was wrong" reports', () => {
+  it('flags a listing for recheck without changing stock, limits abuse, and clears once the shop updates', async () => {
+    const app = await setup();
+    const biz = await shop(app);
+    const p = await product(app);
+    const l = await listing(app, biz.id, p.id);
+    await app.must('POST', `/v1/admin/business-products/${l.id}/availability`, { status: 'in_stock' });
+    const link = await app.must('POST', `/v1/admin/businesses/${biz.id}/shop-link`);
+    const report = (reporter: string, kind = 'out_of_stock', id = l.id) => app.call('POST', '/v1/reports', { business_product_id: id, kind, reporter }, { auth: false });
+    const view = async () => (await app.call('GET', '/v1/search?q=samsung', undefined, { auth: false })).json.data.results[0];
+    app.clock.now = new Date(app.clock.now.getTime() + 60000);
+    assert.equal((await report('phone-aaaaaaaaaaaaaaaa')).status, 201);
+    assert.equal((await report('phone-aaaaaaaaaaaaaaaa')).status, 200); // same phone, same listing: counted once
+    assert.equal((await view()).disputed, undefined); // one customer is not yet a pattern
+    assert.equal((await view()).availability.status, 'in_stock'); // a report never changes stock
+    assert.equal((await report('phone-bbbbbbbbbbbbbbbb', 'wrong_price')).status, 201);
+    assert.equal((await view()).disputed, true);
+    assert.equal((await view()).availability.status, 'in_stock');
+    const rc = (await app.must('GET', '/v1/admin/recheck')).shops[0];
+    assert.equal(rc.reports_open, 2); // listed even though its stock is recent
+    const me = (await app.call('GET', '/v1/shop/me', undefined, { auth: link.token })).json.data;
+    assert.equal(me.listings[0].reports_open, 2);
+    assert.equal(me.summary.reported, 1);
+    // bad input and abuse
+    assert.equal((await report('short')).status, 400);
+    assert.equal((await report('phone-cccccccccccccccc', 'nonsense')).status, 400);
+    assert.equal((await report('phone-cccccccccccccccc', 'out_of_stock', 'nope')).status, 404);
+    // the shop confirms: earlier reports are cleared
+    app.clock.now = new Date(app.clock.now.getTime() + 60000);
+    await app.call('POST', `/v1/shop/listings/${l.id}/availability`, { status: 'in_stock' }, { auth: link.token });
+    assert.equal((await view()).disputed, undefined);
+    assert.equal((await app.call('GET', '/v1/shop/me', undefined, { auth: link.token })).json.data.listings[0].reports_open, 0);
+    // a phone cannot flood: 20 listings a day
+    for (let i = 0; i < 20; i++) {
+      const p2 = await product(app, `Item number ${i}`);
+      const l2 = await listing(app, biz.id, p2.id);
+      assert.equal((await report('phone-dddddddddddddddd', 'out_of_stock', l2.id)).status, 201);
+    }
+    const p3 = await product(app, 'One more item');
+    const l3 = await listing(app, biz.id, p3.id);
+    assert.equal((await report('phone-dddddddddddddddd', 'out_of_stock', l3.id)).status, 429);
+  });
+});

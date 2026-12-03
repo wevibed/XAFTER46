@@ -273,6 +273,22 @@ export function registerCatalogueAdmin(router: Router) {
     return { status: 201, data: await loadProduct(db, params.id) };
   });
 
+  router.adminDelete('/products/:id/aliases', async ({ ctx, request, params }) => {
+    const db = ctx.env.DB;
+    const current = await loadProduct(db, params.id);
+    const r = new Reader(await readJsonBody(request));
+    const alias = r.string('alias', { required: true, max: 120 }) as string;
+    r.finish();
+    const normalized = normalize(alias);
+    if (!current.aliases.some((a) => normalize(a) === normalized)) throw notFound('Alias');
+    await db.batch([
+      db.prepare('DELETE FROM product_aliases WHERE product_id = ? AND normalized_alias = ?').bind(params.id, normalized),
+      ...indexStatements(db, { id: params.id, name: current.name, brand: current.brand, category: current.category, aliases: current.aliases.filter((a) => normalize(a) !== normalized) }),
+      auditStmt(db, ctx, 'product.alias_remove', 'product', params.id, { alias }),
+    ]);
+    return { data: await loadProduct(db, params.id) };
+  });
+
   router.adminGet('/products/:id', async ({ ctx, params }) => {
     const db = ctx.env.DB;
     const product = await loadProduct(db, params.id);

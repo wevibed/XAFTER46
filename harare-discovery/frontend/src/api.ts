@@ -81,7 +81,14 @@ export async function api<T>(method: string, path: string, body?: unknown): Prom
       body: body === undefined ? undefined : JSON.stringify(body),
     });
   } catch {
-    throw new ApiError(0, 'NETWORK', `Cannot reach the API at ${config.base}. Check the address and your connection.`);
+    const notSetUp = /localhost|127\.0\.0\.1/.test(config.base) && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+    throw new ApiError(
+      0,
+      'NETWORK',
+      notSetUp
+        ? 'This site is not connected to its API yet. The site owner needs to set the API address in config.js.'
+        : `Cannot reach the API at ${config.base}. Check the address and your connection.`,
+    );
   }
   let json: any;
   try {
@@ -114,7 +121,14 @@ export async function uploadFile<T>(path: string, file: Blob, query: Record<stri
       body: file,
     });
   } catch {
-    throw new ApiError(0, 'NETWORK', `Cannot reach the API at ${config.base}. Check the address and your connection.`);
+    const notSetUp = /localhost|127\.0\.0\.1/.test(config.base) && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+    throw new ApiError(
+      0,
+      'NETWORK',
+      notSetUp
+        ? 'This site is not connected to its API yet. The site owner needs to set the API address in config.js.'
+        : `Cannot reach the API at ${config.base}. Check the address and your connection.`,
+    );
   }
   let json: any;
   try {

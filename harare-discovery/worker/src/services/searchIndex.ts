@@ -29,6 +29,11 @@ export interface RankedProducts {
 export async function searchProductsRanked(db: Db, rawQuery: string, limit = 200): Promise<RankedProducts> {
   const fts = ftsQuery(rawQuery);
   if (!fts) return { ids: [], relevance: {} };
+  return rankFts(db, fts, limit);
+}
+
+// Same ranking for a ready-made FTS query (used for spelling-corrected searches).
+export async function rankFts(db: Db, fts: string, limit = 200): Promise<RankedProducts> {
   // Name matches count most, then aliases, brand and category. bm25 is lower-is-better.
   const rows = await many<{ product_id: string; score: number }>(
     db,

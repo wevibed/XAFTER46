@@ -6,7 +6,7 @@
 //  - Keeps the last answers the API gave, and uses them ONLY when the network fails or is very slow.
 //    Whenever it does, it tells the page, which then warns that stock and prices may have changed.
 //  - Never touches the admin app, anything with a sign-in key, or anything that is not a GET.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL = `hd-shell-${VERSION}`;
 const API = `hd-api-${VERSION}`;
 const IMAGES = `hd-img-${VERSION}`;
@@ -42,7 +42,7 @@ self.addEventListener('message', (event) => {
         data.urls
           .filter((u) => typeof u === 'string')
           .map((u) => new URL(u, self.location.origin))
-          .filter((u) => u.origin === self.location.origin && !u.pathname.startsWith('/v1/') && u.pathname !== '/admin.html')
+          .filter((u) => u.origin === self.location.origin && !u.pathname.startsWith('/v1/') && u.pathname !== '/admin.html' && u.pathname !== '/shop.html' && u.pathname !== '/config.js')
           .slice(0, 60)
           .map((u) => cache.add(u.href).catch(() => {})),
       ),
@@ -132,7 +132,7 @@ self.addEventListener('fetch', (event) => {
   const request = event.request;
   if (request.method !== 'GET' || request.headers.has('authorization')) return;
   const url = new URL(request.url);
-  if (url.pathname.startsWith('/v1/admin') || url.pathname === '/admin.html') return;
+  if (url.pathname.startsWith('/v1/admin') || url.pathname === '/admin.html' || url.pathname === '/shop.html' || url.pathname === '/config.js') return;
 
   if (url.pathname.startsWith('/v1/images/')) {
     event.respondWith(cacheFirst(request, IMAGES, IMAGES_MAX));

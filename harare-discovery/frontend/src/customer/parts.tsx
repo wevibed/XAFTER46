@@ -1,3 +1,4 @@
+import { formatDistance } from '../lib/mercator';
 import { useState } from 'react';
 import type { ReactNode } from 'react';
 import { api, assetUrl } from '../api';
@@ -135,6 +136,60 @@ export function Section({ title, children }: { title: string; children: ReactNod
   );
 }
 
+const REPORTER_KEY = 'hd_reporter';
+// A random label kept on this phone so one phone cannot report the same listing many times. It is not a person.
+function reporterId(): string {
+  try {
+    let id = localStorage.getItem(REPORTER_KEY);
+    if (!id || !/^[A-Za-z0-9_-]{16,64}$/.test(id)) {
+      const bytes = crypto.getRandomValues(new Uint8Array(16));
+      id = 'r' + [...bytes].map((b) => b.toString(16).padStart(2, '0')).join('');
+      localStorage.setItem(REPORTER_KEY, id);
+    }
+    return id;
+  } catch {
+    return 'r' + Math.random().toString(16).slice(2).padEnd(20, '0');
+  }
+}
+
+function ReportWrong({ listingId }: { listingId: string }) {
+  const [open, setOpen] = useState(false);
+  const [state, setState] = useState<'idle' | 'sending' | 'done' | 'failed'>('idle');
+  const send = async (kind: string) => {
+    setState('sending');
+    try {
+      await api('POST', '/reports', { business_product_id: listingId, kind, reporter: reporterId() });
+      setState('done');
+    } catch {
+      setState('failed');
+    }
+  };
+  if (state === 'done') return <p className="muted small" role="status">Thank you. We will ask the shop to check.</p>;
+  if (!open)
+    return (
+      <button className="linklike small" onClick={() => setOpen(true)}>
+        Not right? Tell us
+      </button>
+    );
+  return (
+    <div className="report" role="group" aria-label="What was wrong?">
+      <p className="small">What was wrong?</p>
+      <div className="row">
+        <button className="btn btn-small" disabled={state === 'sending'} onClick={() => send('out_of_stock')}>
+          It was not in stock
+        </button>
+        <button className="btn btn-small" disabled={state === 'sending'} onClick={() => send('wrong_price')}>
+          Price was different
+        </button>
+        <button className="btn btn-small" disabled={state === 'sending'} onClick={() => send('shop_problem')}>
+          Shop closed or not there
+        </button>
+      </div>
+      {state === 'failed' && <p role="alert" className="muted small">Could not send. Check your connection and try again.</p>}
+    </div>
+  );
+}
+
 export function ListingCard({ l, showProduct = true }: { l: Listing; showProduct?: boolean }) {
   return (
     <article className="listing">
@@ -150,11 +205,14 @@ export function ListingCard({ l, showProduct = true }: { l: Listing; showProduct
         {showProduct && (l.brand || l.category) && <p className="muted small">{[l.brand, l.category].filter(Boolean).join(' · ')}</p>}
         <Price price={l.price} />
         <Availability a={l.availability} />
+        {l.disputed && <p className="disputed small">Some customers say this may be out of date. Ask the shop first.</p>}
         <p className="shop-line">
           <a href={`#/shop/${l.business.slug}`}>{l.business.name}</a>
           <span className="muted"> · {whereText(l.location)}</span>
+          {l.distance_m != null && <span className="distance"> · {formatDistance(l.distance_m)} away</span>}
         </p>
         <ContactButtons business={l.business} productName={l.product_name} listingId={l.listing_id} />
+        <ReportWrong listingId={l.listing_id} />
       </div>
     </article>
   );

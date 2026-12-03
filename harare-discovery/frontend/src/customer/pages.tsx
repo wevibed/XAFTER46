@@ -3,6 +3,7 @@ import type { FormEvent } from 'react';
 import { api } from '../api';
 import { ageLabel, Loading, useAsync } from '../ui';
 import { useOffline } from './offline';
+import { WhereBar, roundCoord, useWhere } from './where';
 import { ShopMap } from './ShopMap';
 import { pinsFromListings, pinsFromLocations } from './mapPins';
 import { ContactButtons, DirectionsLink, ListingCard, Photo, Section, Price, Availability, whereText } from './parts';
@@ -112,10 +113,13 @@ export function Results({ query, areas }: { query: URLSearchParams; areas: Optio
   const area = query.get('area') ?? '';
   const category = query.get('category') ?? '';
   const cname = query.get('cname') ?? '';
-  const [sort, setSort] = useState('relevance');
+  const where = useWhere();
+  const [picked, setPicked] = useState('auto'); // 'auto' = nearest when the customer's place is known
+  const sort = picked === 'auto' ? (where ? 'nearest' : 'relevance') : picked === 'nearest' && !where ? 'relevance' : picked;
+  const setSort = setPicked;
   const [inStockOnly, setInStockOnly] = useState(false);
   const [mode, setMode] = useState<'list' | 'map'>('list');
-  const key = `${q}|${area}|${category}|${sort}|${inStockOnly}`;
+  const key = `${q}|${area}|${category}|${sort}|${inStockOnly}|${where?.lat}|${where?.lng}`;
   const res = useAsync(() => {
     const p = new URLSearchParams({ limit: '50' });
     if (q) p.set('q', q);
@@ -126,6 +130,11 @@ export function Results({ query, areas }: { query: URLSearchParams; areas: Optio
       p.set('sort', 'price_asc');
       p.set('currency', 'USD');
     } else if (sort === 'freshness') p.set('sort', 'freshness');
+    else if (sort === 'nearest') p.set('sort', 'nearest');
+    if (where) {
+      p.set('lat', String(roundCoord(where.lat)));
+      p.set('lng', String(roundCoord(where.lng)));
+    }
     return api<{ results: Listing[] }>('GET', `/search?${p}`);
   }, [key]);
   const results = res.data?.data.results ?? [];
@@ -140,10 +149,12 @@ export function Results({ query, areas }: { query: URLSearchParams; areas: Optio
           {res.data && <span className="muted count"> {total} {total === 1 ? 'result' : 'results'}</span>}
         </h1>
       </div>
+      <WhereBar />
       <div className="toolbar">
         <label>
           Sort{' '}
-          <select value={sort} onChange={(e) => setSort(e.target.value)}>
+          <select value={sort} onChange={(e) => setSort(e.target.value)} aria-label="Sort">
+            {where && <option value="nearest">Nearest to me</option>}
             <option value="relevance">Best match</option>
             <option value="freshness">Recently confirmed</option>
             <option value="price_asc">Price, low to high (USD)</option>
@@ -158,6 +169,11 @@ export function Results({ query, areas }: { query: URLSearchParams; areas: Optio
         </label>
       </div>
       <Problem error={res.error} />
+      {!res.loading && res.data?.meta.spelling && (
+        <p className="spelling" role="status">
+          Showing results for <strong>{res.data.meta.spelling.searched}</strong>. Nothing matched “{q}”.
+        </p>
+      )}
       {res.loading && !res.data && <Loading what="Searching" />}
       {res.data && results.length === 0 && (
         <div className="empty">

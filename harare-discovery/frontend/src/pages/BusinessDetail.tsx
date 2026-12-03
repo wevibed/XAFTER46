@@ -1,6 +1,7 @@
 import { Fragment, useState } from 'react';
 import type { FormEvent } from 'react';
 import { api } from '../api';
+import { whatsappLink } from '../lib/contact';
 import type { Area, Business, ListingRow, Location, ProductRow } from '../types';
 import { LocationFields, WEEKDAYS, emptyLocation, locationBody } from '../components/LocationFields';
 import type { LocationForm } from '../components/LocationFields';
@@ -362,6 +363,11 @@ function ListingItem({ row, onChanged }: { row: ListingRow; onChanged: () => voi
   }
 
   const pub = row.listing_status === 'published';
+  const requested = row.source === 'shop_request' && row.listing_status === 'pending';
+  const approve = async () => {
+    const ok = await action.run(() => api('POST', `/admin/business-products/${row.id}/approve-request`));
+    if (ok) onChanged();
+  };
   return (
     <Fragment>
       <tr>
@@ -404,7 +410,10 @@ function ListingItem({ row, onChanged }: { row: ListingRow; onChanged: () => voi
           <StockChip status={row.availability_status} freshness={row.freshness} />
           <div className="muted small">{ageLabel(row.last_confirmed_at)}</div>
         </td>
-        <td>{pub ? <Chip tone="ok">published</Chip> : <Chip tone={row.listing_status === 'rejected' ? 'bad' : 'mute'}>{row.listing_status}</Chip>}</td>
+        <td>
+          {pub ? <Chip tone="ok">published</Chip> : <Chip tone={row.listing_status === 'rejected' ? 'bad' : 'mute'}>{row.listing_status}</Chip>}
+          {requested && <div><Chip tone="warn">Requested by shop</Chip></div>}
+        </td>
         <td>
           <div className="row tight">
             <button className="btn btn-small" disabled={action.busy || row.availability_status === 'in_stock'} onClick={setStock('in_stock')} aria-label={`Confirm ${row.product_name} in stock`}>
@@ -416,6 +425,11 @@ function ListingItem({ row, onChanged }: { row: ListingRow; onChanged: () => voi
             {row.availability_status !== 'unknown' && (
               <button className="btn btn-small btn-quiet" disabled={action.busy} onClick={setStock('unknown')} aria-label={`Mark ${row.product_name} stock unknown`}>
                 Unknown
+              </button>
+            )}
+            {requested && (
+              <button className="btn btn-small btn-primary" disabled={action.busy} onClick={approve} aria-label={`Approve new product ${row.product_name}`}>
+                Approve new product
               </button>
             )}
             {pub ? (
@@ -563,6 +577,88 @@ function AddListing({ business, onAdded }: { business: Business; onAdded: () => 
   );
 }
 
+// ---- Shop link (the private link a shop owner uses to manage its own products) -------------------------------
+function ShopLink({ b }: { b: Business }) {
+  const status = useAsync(() => api<{ active: boolean; created_at: string | null; last_used_at: string | null }>('GET', `/admin/businesses/${b.id}/shop-link`), [b.id]);
+  const action = useAction();
+  const [fresh, setFresh] = useState<string | null>(null);
+  const [copied, setCopied] = useState(false);
+  const s = status.data?.data;
+  const url = fresh ? `${location.origin}/shop.html#${fresh}` : '';
+  const phone = b.whatsapp || b.phone;
+  const wa = url
+    ? whatsappLink(phone, `Hello ${b.name}. This is your private Harare Discovery link. Open it on your phone to update your products and prices: ${url}  Do not share it.`)
+    : null;
+
+  const create = async () => {
+    if (s?.active && !window.confirm('This switches off the old link and makes a new one. Continue?')) return;
+    const ok = await action.run(async () => {
+      const r = await api<{ token: string }>('POST', `/admin/businesses/${b.id}/shop-link`);
+      setFresh(r.data.token);
+      setCopied(false);
+    });
+    if (ok) status.reload();
+  };
+  const revoke = async () => {
+    if (!window.confirm('Switch off this shop\u2019s link? They will no longer be able to update their products.')) return;
+    const ok = await action.run(() => api('DELETE', `/admin/businesses/${b.id}/shop-link`));
+    if (ok) {
+      setFresh(null);
+      status.reload();
+    }
+  };
+
+  return (
+    <section className="card">
+      <h2>Shop link</h2>
+      <p className="muted">A private link the shop opens on its phone to mark stock, change prices and add products. No password.</p>
+      <ErrorNotice error={status.error} />
+      {s && (
+        <p>
+          {s.active ? <Chip tone="ok">link active</Chip> : <Chip tone="mute">no link</Chip>}{' '}
+          {s.active && <span className="muted small">{s.last_used_at ? `last used ${ageLabel(s.last_used_at)}` : 'not used yet'}</span>}
+        </p>
+      )}
+      {fresh && (
+        <Notice kind="success">
+          <p>
+            <strong>Copy it now. It cannot be shown again.</strong>
+          </p>
+          <input readOnly aria-label="Shop link" value={url} onFocus={(e) => e.currentTarget.select()} />
+          <div className="row">
+            <button
+              className="btn btn-small"
+              onClick={() => {
+                navigator.clipboard?.writeText(url).then(() => setCopied(true), () => setCopied(false));
+              }}
+            >
+              {copied ? 'Copied' : 'Copy link'}
+            </button>
+            {wa ? (
+              <a className="btn btn-small btn-primary" href={wa} target="_blank" rel="noreferrer">
+                Send on WhatsApp
+              </a>
+            ) : (
+              <span className="muted small">Add a WhatsApp or phone number to send it directly.</span>
+            )}
+          </div>
+        </Notice>
+      )}
+      <div className="row">
+        <button className="btn btn-small btn-primary" disabled={action.busy} onClick={create}>
+          {s?.active ? 'Make a new link' : 'Create link'}
+        </button>
+        {s?.active && (
+          <button className="btn btn-small" disabled={action.busy} onClick={revoke}>
+            Switch off
+          </button>
+        )}
+      </div>
+      <ErrorNotice error={action.error} />
+    </section>
+  );
+}
+
 // ---- Page ------------------------------------------------------------------------------------------------------
 export function BusinessDetail({ id }: { id: string }) {
   const biz = useAsync(() => api<Business>('GET', `/admin/businesses/${id}`), [id]);
@@ -592,6 +688,7 @@ export function BusinessDetail({ id }: { id: string }) {
           </p>
           <StatusPanel b={b} onChanged={refresh} />
           <ContactForm key={b.id} b={b} onChanged={refresh} />
+          <ShopLink key={`link-${b.id}`} b={b} />
 
           <section className="card">
             <h2>Locations</h2>

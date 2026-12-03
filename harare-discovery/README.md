@@ -178,3 +178,6 @@ frontend/
 docs/api.md     every endpoint
 NOTES.md        status, decisions, limits
 ```
+
+## Shop links
+In the admin app open a business, find **Shop link**, press *Create link*, then *Send on WhatsApp*. The link is shown once. Shops open it on their phone (`/shop.html#...`). Needs migration 0005 applied remotely.

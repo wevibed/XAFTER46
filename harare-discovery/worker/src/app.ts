@@ -1,4 +1,4 @@
-import { requireAdmin } from './auth.ts';
+import { requireAdmin, requireShop } from './auth.ts';
 import { HttpError, errorResponse, jsonResponse } from './http.ts';
 import { Router } from './router.ts';
 import type { Env } from './types.ts';
@@ -6,6 +6,7 @@ import { registerBusinessAdmin } from './routes/adminBusinesses.ts';
 import { registerCatalogueAdmin } from './routes/adminCatalogue.ts';
 import { registerImages } from './routes/images.ts';
 import { registerImports } from './routes/adminImports.ts';
+import { registerShop, registerShopAdmin } from './routes/shop.ts';
 import { registerPublic } from './routes/public.ts';
 
 let cachedRouter: Router | null = null;
@@ -20,6 +21,12 @@ export function buildRouter(): Router {
   registerBusinessAdmin(admin);
   registerImages(router, admin);
   registerImports(admin);
+  registerShopAdmin(admin);
+  const shop = new Router();
+  registerShop(shop);
+  for (const route of shop.routes) {
+    router.routes.push({ ...route, regex: new RegExp(`^/shop${route.regex.source.slice(1)}`) });
+  }
   for (const route of admin.routes) {
     router.routes.push({
       ...route,
@@ -54,8 +61,14 @@ export function createHandler(env: Env, now: () => Date = () => new Date()) {
       const path = url.pathname.replace(/^\/v1(?=\/|$)/, '') || '/';
       const match = router.match(request.method, path);
       if (!match) throw new HttpError(404, 'NOT_FOUND', 'Route not found');
-      const actor = match.route.admin ? await requireAdmin(request, env) : null;
-      const result = await match.route.handler({ ctx: { env, now, actor }, request, url, params: match.params });
+      let actor: string | null = null;
+      let businessId: string | undefined;
+      if (match.route.admin) actor = await requireAdmin(request, env);
+      else if (match.route.shop) {
+        businessId = await requireShop(request, env, now());
+        actor = `shop:${businessId}`;
+      }
+      const result = await match.route.handler({ ctx: { env, now, actor }, request, url, params: match.params, businessId });
       if (result.response) {
         const headers = new Headers(result.response.headers);
         for (const [k, v] of Object.entries(cors)) headers.set(k, v);

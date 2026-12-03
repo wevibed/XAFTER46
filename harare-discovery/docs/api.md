@@ -86,3 +86,46 @@ Recognised headers (any case): product / name / item; brand; category; price; cu
 |---|---|---|
 | GET | `/admin/dashboard` | Counts |
 | POST | `/admin/search/reindex` | Rebuilds the search index from the product tables |
+
+## Shop dashboard (Drop 8)
+
+A shop uses a private link `shop.html#shp_<64 hex>`; the token is sent as `Authorization: Bearer shp_…`. Only its SHA-256 hash is stored. Every call is scoped to that shop (another shop's listing returns 404). A suspended shop gets 403 `SHOP_SUSPENDED`; a bad or switched-off link gets 401.
+
+| Method | Path | Purpose |
+|---|---|---|
+| GET | `/v1/shop/me` | Shop name, summary counts, own listings (stalest first) |
+| POST | `/v1/shop/confirm` | "Everything is still correct": re-dates listings that already have in/out-of-stock. Optional `listing_ids`. Source recorded as `shop_confirm_all` |
+| POST | `/v1/shop/listings/:id/availability` | `{status: in_stock|out_of_stock}` (shops cannot set unknown) |
+| PATCH | `/v1/shop/listings/:id` | `{price, currency}` or `{price: null}` |
+| DELETE | `/v1/shop/listings/:id` | Stop selling (hides it; re-adding revives it) |
+| GET | `/v1/shop/catalogue?q=` | Search active catalogue products (`already_listed`) |
+| POST | `/v1/shop/listings` | Add a catalogue product (201; 409 `ALREADY_LISTED`) |
+| POST | `/v1/shop/requests` | Request a new product: hidden until an operator approves (409 `ALREADY_IN_CATALOGUE`/`ALREADY_REQUESTED`, 429 at 20 waiting) |
+
+Admin: `GET/POST/DELETE /v1/admin/businesses/:id/shop-link` (POST returns the token once and replaces any old link) and `POST /v1/admin/business-products/:id/approve-request`.
+
+## Search gaps (Drop 9)
+`GET /v1/admin/search-gaps?days=30` (admin): searches that returned nothing, grouped by normalised text with count and last time, plus totals. Searches using filters, and pages after the first, are not counted.
+
+## Recheck list (Drop 10)
+`GET /v1/admin/recheck` (admin): public shops that have listings with unknown or stale (older than 7 days) stock, with counts, customer contacts in the last 30 days, address, contact numbers and shop-link status. Busiest shops first, max 50. Nothing to migrate.
+
+## Nearest first (Drop 11)
+`GET /v1/search?...&lat=..&lng=..` adds `distance_m` (metres, straight line; `null` if the shop has no map position) to every result. `sort=nearest` orders by distance, shops without a position last (400 if lat/lng missing). lat/lng are never stored or logged.
+`GET /v1/places?q=fifth`: streets/buildings where a visible shop has a map position (label, lat, lng, shops), used for "I am at...".
+
+## Spelling tolerance (Drop 12)
+When a search finds nothing, the API retries with close spellings of words in the catalogue (one mistake in words up to 5 letters, two in longer; swapped letters count as one). If that finds results, `meta.spelling = {searched, original}` is returned. Words with digits or under 3 letters are never changed. Corrected searches that find something are not counted as gaps in the search log.
+
+## Other names (Drop 13)
+`POST /v1/shop/requests` accepts `other_names` (up to 5, each up to 60 characters): saved as search names on the new product, searchable once approved.
+`DELETE /v1/admin/products/:id/aliases` with `{alias}` removes a search name.
+`GET /v1/admin/search-gaps` now leaves out searches that would find something today.
+
+## Weekly payoff (Drop 14)
+`GET /v1/shop/me` now includes `activity`: customer contacts (calls, WhatsApp, directions) in the last 7 days, the previous 7 days, and the most asked-for product.
+`GET /v1/admin/weekly-payoff` (admin): shops with contacts this week, with counts and shop-link status, plus how many shops had none.
+
+## Customer reports (Drop 15)
+`POST /v1/reports` (public) `{business_product_id, kind: out_of_stock|wrong_price|shop_problem, reporter}`. `reporter` is a random id kept on the customer's phone (16-64 chars). Same phone + same listing within a day counts once; 20 listings per phone per day (429 after). A report never changes stock or price. A report is "open" until the shop or an operator next updates or confirms the listing.
+Open reports show as: `disputed: true` on public listings (2 or more different phones), `reports_open` on shop listings and `summary.reported` in `/v1/shop/me`, and `reports_open` in `/v1/admin/recheck` (those shops come first).

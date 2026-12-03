@@ -193,7 +193,27 @@ function ProductExtras({ id, onChanged }: { id: string; onChanged: () => void })
         <>
           <PhotoPanel id={id} name={p.name} images={p.images} onChanged={() => { detail.reload(); onChanged(); }} />
           <p>
-            <strong>Other names:</strong> {p.aliases.length ? p.aliases.join(', ') : <span className="muted">none yet</span>}
+            <strong>Other names:</strong>{' '}
+            {p.aliases.length ? (
+              p.aliases.map((a) => (
+                <span key={a} className="alias-chip">
+                  {a}{' '}
+                  <button
+                    type="button"
+                    className="linklike"
+                    aria-label={`Remove name ${a}`}
+                    disabled={action.busy}
+                    onClick={async () => {
+                      if (await action.run(() => api('DELETE', `/admin/products/${id}/aliases`, { alias: a }))) detail.reload();
+                    }}
+                  >
+                    ✕
+                  </button>
+                </span>
+              ))
+            ) : (
+              <span className="muted">none yet</span>
+            )}
           </p>
           <form className="row" onSubmit={addAlias}>
             <label className="sr-only" htmlFor={`alias-${id}`}>

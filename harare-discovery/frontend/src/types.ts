@@ -114,4 +114,5 @@ export interface Meta {
   total?: number;
   page?: number;
   limit?: number;
+  spelling?: { searched: string; original: string }; // set when the search was corrected for spelling
 }

@@ -15,7 +15,7 @@ database_id = "REPLACE_WITH_D1_DATABASE_ID"
 migrations_dir = "migrations"
 
 # Created with: npx wrangler r2 bucket create harare-discovery-files
-# Not used by the API yet (catalogue uploads arrive in a later drop).
+# Product photos are stored here. If you cannot enable R2 yet, put a # in front of these three lines: the API still works, photo uploads just say storage is unavailable.
 [[r2_buckets]]
 binding = "BUCKET"
 bucket_name = "harare-discovery-files"

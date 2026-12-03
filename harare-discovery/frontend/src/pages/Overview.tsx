@@ -1,6 +1,7 @@
+import { useState } from 'react';
 import { api } from '../api';
 import type { Category, Dashboard } from '../types';
-import { ErrorNotice, Loading, Notice, useAsync } from '../ui';
+import { ErrorNotice, Loading, Notice, ageLabel, useAction, useAsync, useDebounced } from '../ui';
 
 function Stat({ label, value, note, href }: { label: string; value: number; note?: string; href?: string }) {
   const body = (
@@ -16,6 +17,102 @@ function Stat({ label, value, note, href }: { label: string; value: number; note
     </a>
   ) : (
     <div className="card stat">{body}</div>
+  );
+}
+
+type Gaps = { days: number; total_searches: number; empty_searches: number; gaps: { query: string; example: string; searches: number; last_searched: string }[] };
+
+type PickProduct = { id: string; name: string; brand: string | null };
+
+// Attach a search word to an existing product as another name ("mbatya" -> Ladies dress).
+function AddAsName({ word, onDone }: { word: string; onDone: () => void }) {
+  const [q, setQ] = useState('');
+  const typed = useDebounced(q.trim(), 250);
+  const found = useAsync(() => (typed.length >= 2 ? api<{ products: PickProduct[] }>('GET', `/admin/products?q=${encodeURIComponent(typed)}&limit=6`) : Promise.resolve(null)), [typed]);
+  const action = useAction();
+  const list = found.data?.data.products ?? [];
+  return (
+    <div>
+      <input aria-label={`Find the product that "${word}" means`} value={q} onChange={(e) => setQ(e.target.value)} placeholder="Which product is this?" />
+      <ul className="placelist">
+        {list.map((p) => (
+          <li key={p.id}>
+            <button
+              className="btn btn-small"
+              disabled={action.busy}
+              onClick={async () => {
+                if (await action.run(() => api('POST', `/admin/products/${p.id}/aliases`, { alias: word }))) onDone();
+              }}
+            >
+              {p.name}
+              {p.brand ? ` · ${p.brand}` : ''}
+            </button>
+          </li>
+        ))}
+      </ul>
+      {typed.length >= 2 && found.data && list.length === 0 && <p className="muted small">No product found. Use “Add this product” instead.</p>}
+      <ErrorNotice error={action.error} />
+    </div>
+  );
+}
+
+function SearchGaps() {
+  const g = useAsync(() => api<Gaps>('GET', '/admin/search-gaps?days=30'), []);
+  const d = g.data?.data;
+  const [naming, setNaming] = useState<string | null>(null);
+  return (
+    <section className="card">
+      <h2>Customers searched for these and found nothing</h2>
+      <p className="muted">Last {d?.days ?? 30} days. Searches with filters are left out. Add a product, or ask a shop that sells it.</p>
+      <ErrorNotice error={g.error} />
+      {g.loading && !d && <Loading />}
+      {d && d.gaps.length === 0 && <p className="muted">Nothing yet. Searches that find nothing will appear here.</p>}
+      {d && d.gaps.length > 0 && (
+        <>
+          <p className="small">
+            {d.empty_searches} of {d.total_searches} searches found nothing.
+          </p>
+          <div className="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Search</th>
+                  <th>Times</th>
+                  <th>Last</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody>
+                {d.gaps.map((x) => (
+                  <tr key={x.query}>
+                    <td>{x.example}</td>
+                    <td>{x.searches}</td>
+                    <td className="muted small">{ageLabel(x.last_searched)}</td>
+                    <td>
+                      <a className="btn btn-small" href={`#/products?name=${encodeURIComponent(x.example)}`} aria-label={`Add product ${x.example}`}>
+                        Add this product
+                      </a>{' '}
+                      <button className="btn btn-small" onClick={() => setNaming(naming === x.query ? null : x.query)} aria-label={`Add ${x.example} as another name`}>
+                        It is another name
+                      </button>
+                      {naming === x.query && (
+                        <AddAsName
+                          word={x.example}
+                          onDone={() => {
+                            setNaming(null);
+                            g.reload();
+                          }}
+                        />
+                      )}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      )}
+    </section>
   );
 }
 
@@ -58,6 +155,7 @@ export function Overview() {
           </p>
         </>
       )}
+      {d && <SearchGaps />}
       <div className="row">
         <a className="btn btn-primary" href="#/businesses/new">
           Register a business

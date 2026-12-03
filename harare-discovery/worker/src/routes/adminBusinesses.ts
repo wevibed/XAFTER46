@@ -8,6 +8,10 @@ import { newId } from '../lib/ids.ts';
 import { paging } from '../lib/params.ts';
 import { slugify } from '../lib/text.ts';
 import { PRIMARY_IMAGE_ID, imageUrl } from '../services/images.ts';
+import { PUBLIC_WHERE, queryListings } from '../services/listings.ts';
+import { searchProductsRanked } from '../services/searchIndex.ts';
+import { weeklyActivity } from '../services/activity.ts';
+import { OPEN_REPORTS_SQL } from '../services/reports.ts';
 import { loadLocations } from '../services/locations.ts';
 
 const LOCATION_STATUSES = ['unverified', 'confirmed_by_collector', 'confirmed_by_merchant'] as const;
@@ -434,6 +438,100 @@ export function registerBusinessAdmin(router: Router) {
     if (!current) throw notFound('Listing');
     const history = await many(db, 'SELECT id, status, source, created_at FROM availability_updates WHERE business_product_id = ? ORDER BY created_at DESC, id', params.id);
     return { data: { history } };
+  });
+
+  // ---- Searches that found nothing: what customers want that the catalogue lacks ------------------------
+  router.adminGet('/search-gaps', async ({ ctx, url }) => {
+    const db = ctx.env.DB;
+    const days = Math.min(90, Math.max(1, Number(url.searchParams.get('days')) || 30));
+    const since = new Date(ctx.now().getTime() - days * 86400000).toISOString();
+    const rows = await many(
+      db,
+      `SELECT normalized_query AS query, MIN(query) AS example, COUNT(*) AS searches, MAX(created_at) AS last_searched
+       FROM search_events
+       WHERE results_count = 0 AND filtered = 0 AND created_at >= ? AND normalized_query IS NOT NULL AND normalized_query <> ''
+       GROUP BY normalized_query
+       ORDER BY searches DESC, last_searched DESC
+       LIMIT 100`,
+      since,
+    );
+    // A search that would find something today (a product or a spelling was added since) is no longer a gap.
+    const open: typeof rows = [];
+    for (const g of rows) {
+      const ranked = await searchProductsRanked(db, g.query);
+      const found = ranked.ids.length ? await queryListings(db, { productIds: ranked.ids }, ctx.now()) : [];
+      if (found.length === 0) open.push(g);
+    }
+    const totals = await one<{ total: number; empty: number }>(
+      db,
+      'SELECT COUNT(*) AS total, SUM(CASE WHEN results_count = 0 AND filtered = 0 THEN 1 ELSE 0 END) AS empty FROM search_events WHERE created_at >= ?',
+      since,
+    );
+    return { data: { days, total_searches: totals?.total ?? 0, empty_searches: totals?.empty ?? 0, gaps: open.slice(0, 50) } };
+  });
+
+  // ---- Recheck first: shops whose public stock answers are old or missing, busiest first -------------------
+  router.adminGet('/recheck', async ({ ctx }) => {
+    const db = ctx.env.DB;
+    const now = ctx.now();
+    const since = new Date(now.getTime() - 30 * 86400000).toISOString();
+    const rows = await many<any>(
+      db,
+      `SELECT b.id, b.name, b.phone, b.whatsapp, bp.availability_status, bp.last_confirmed_at,
+              l.building_name, l.floor, l.shop_number,
+              (SELECT COUNT(*) FROM enquiries e WHERE e.business_id = b.id AND e.created_at >= ?) AS enquiries,
+              ${OPEN_REPORTS_SQL} AS open_reports,
+              sl.last_used_at, (sl.id IS NOT NULL) AS has_link
+       FROM business_products bp
+       JOIN businesses b ON b.id = bp.business_id
+       JOIN products p ON p.id = bp.product_id
+       LEFT JOIN locations l ON l.business_id = b.id AND l.is_primary = 1
+       LEFT JOIN shop_links sl ON sl.business_id = b.id
+       WHERE ${PUBLIC_WHERE}`,
+      since,
+    );
+    const shops = new Map<string, any>();
+    for (const r of rows) {
+      const f = freshnessOf(r.availability_status, r.last_confirmed_at, now);
+      let s = shops.get(r.id);
+      if (!s) {
+        s = {
+          business_id: r.id, name: r.name, phone: r.phone, whatsapp: r.whatsapp,
+          where: [r.building_name, r.floor, r.shop_number ? `Shop ${r.shop_number}` : null].filter(Boolean).join(', '),
+          enquiries_30d: r.enquiries, reports_open: 0, listings: 0, unknown: 0, stale: 0, aging: 0, oldest_check: null,
+          has_link: r.has_link === 1, link_last_used: r.last_used_at ?? null,
+        };
+        shops.set(r.id, s);
+      }
+      s.listings++;
+      s.reports_open += r.open_reports;
+      if (f === 'unknown') s.unknown++;
+      else if (f === 'stale') s.stale++;
+      else if (f === 'aging') s.aging++;
+      if (r.last_confirmed_at && (!s.oldest_check || r.last_confirmed_at < s.oldest_check)) s.oldest_check = r.last_confirmed_at;
+    }
+    const list = [...shops.values()]
+      .map((s) => ({ ...s, needs_check: s.unknown + s.stale }))
+      .filter((s) => s.needs_check > 0 || s.reports_open > 0)
+      // Customers are contacting these shops most, so a wrong answer there costs the most.
+      .sort((a, b) => b.reports_open - a.reports_open || b.enquiries_30d - a.enquiries_30d || b.needs_check - a.needs_check || a.name.localeCompare(b.name));
+    return { data: { shops: list.slice(0, 50), total_shops: list.length } };
+  });
+
+  // ---- Weekly payoff: tell each shop what customers did about it this week -----------------------------------
+  router.adminGet('/weekly-payoff', async ({ ctx }) => {
+    const db = ctx.env.DB;
+    const activity = await weeklyActivity(db, ctx.now());
+    const shops = await many<any>(
+      db,
+      `SELECT b.id, b.name, b.phone, b.whatsapp, (sl.id IS NOT NULL) AS has_link, sl.last_used_at
+       FROM businesses b LEFT JOIN shop_links sl ON sl.business_id = b.id
+       WHERE b.status = 'published' AND b.verification_status = 'verified'`,
+    );
+    const list = shops
+      .map((s) => ({ business_id: s.id, name: s.name, phone: s.phone, whatsapp: s.whatsapp, has_link: s.has_link === 1, link_last_used: s.last_used_at ?? null, ...(activity.get(s.id) ?? { contacts: 0, calls: 0, whatsapp_chats: 0, directions: 0, previous_contacts: 0, top_product: null }) }))
+      .sort((a, b) => b.contacts - a.contacts || a.name.localeCompare(b.name));
+    return { data: { shops: list.filter((s) => s.contacts > 0), quiet_shops: list.filter((s) => s.contacts === 0).length } };
   });
 
   // ---- Operations overview -------------------------------------------------------------------------

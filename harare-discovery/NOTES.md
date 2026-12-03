@@ -90,3 +90,44 @@ Before more code: use the admin app to enter **10 to 20 real shops and their mos
 Then, depending on what you learn, either:
 - the customer-facing site (search, shop page, WhatsApp and call buttons, map), or
 - CSV import, if typing products one by one turns out to be the bottleneck.
+
+## Drop 8: shop dashboard
+- Migration `0005_shop_links.sql` (shop_links table, `business_products.hidden_at`). Apply with `npx wrangler d1 migrations apply harare-discovery --remote`, then redeploy Worker and Pages.
+- Tested: 64 API tests, browser run of shop.html and the admin link panel (Chromium, in-memory API).
+- Not verified: real D1, real phones, Pages' handling of `/shop.html#token` (Pages may redirect `/shop.html` to `/shop`; browsers normally keep the `#` part, check once on a phone).
+- Risks: "Everything is still correct" can re-date stale data in one tap (recorded as `shop_confirm_all` so it can be audited). A leaked link lets someone edit that shop's stock: make a new link to switch the old one off. Shops cannot upload photos or change name, phone or location yet.
+
+## Drop 9: zero-result search log
+- Migration `0006_search_gaps.sql` (adds `search_events.filtered`). Apply remotely, then redeploy Worker and Pages. Searches made before this migration count as unfiltered.
+- Shown on the admin Overview with an "Add this product" shortcut. Misspellings appear as separate rows until spelling-tolerant search is built. Search text is stored as typed (no user identity), so avoid treating it as private.
+- Tested: API test, browser test on the in-memory harness. Not verified on real D1.
+
+## Drop 10: recheck first
+- Admin page "Recheck". Ranking is by customer contacts (call/WhatsApp/directions taps) in 30 days, then number of products needing a check. "Aging" (1-7 days) products are not counted as needing a check.
+- Tested on the in-memory harness only. No migration.
+
+## Drop 11: nearest first
+- Customer chooses "Use my location" or types a street/building from places where a listed shop has a map position. Saved only on the phone (localStorage); sent as numbers rounded to ~100 m. Once set, results default to nearest first.
+- Limits: a typed street only works if a listed shop is mapped on it (no street geocoder yet; could add OpenStreetMap Nominatim later). Shops without a map position sort last, so collectors must record shop positions. Distance is straight-line, not walking.
+- Tested on the in-memory harness (67 API tests, browser run with simulated GPS). No migration.
+
+## Drop 12: spelling-tolerant search
+- Only runs when the exact search finds nothing, so correct searches are unchanged and as fast as before. It reads every catalogue word on those searches; fine for thousands of products, add a cache if the catalogue grows to tens of thousands.
+- Only corrects to words already in the catalogue (names, brands, categories, aliases). It cannot fix a word nobody has listed, and Shona/Ndebele or slang names need aliases (next drop).
+- Tested on the in-memory harness (68 API tests, browser). No migration.
+
+## Drop 13: other names (Shona, Ndebele, slang)
+- No Shona/Ndebele words are built in: they come from real shops and customers. Sources: the shop's "Other names" box when requesting a product, the admin product page, and "It is another name" on each unmet search in Overview.
+- Not browser-tested: typing into the shop's new "Other names" box (API-tested). Everything else tested on the harness (70 API tests). No migration.
+
+## Drop 14: weekly payoff
+- Shop dashboard shows "N customers contacted you this week". Admin "Weekly" page gives a ready WhatsApp message per shop. Messages are sent by a person tapping the button: no automatic WhatsApp sending (that needs the paid WhatsApp Business API).
+- A "contact" is a customer tapping WhatsApp, Call or Directions on the site. It is not proof of a sale or even that the customer reached the shop. The wording says "contacted", not "bought".
+- The message cannot contain the shop's link (only its hash is stored): it tells the shop to open the link already on its phone.
+- No migration. 71 API tests, browser-tested on the harness.
+
+## Drop 15: "this was wrong" reports
+- Migration `0007_reports.sql`. Apply remotely, then redeploy Worker and Pages.
+- Deliberately weak identity: a random id on the phone. Someone can clear storage and report again, and 20 per phone per day is the only cap. Safe because a report changes nothing except flagging a listing and showing a caution after 2 different phones. Watch for spam against one shop; if it appears, add a per-listing cap or Cloudflare rate limiting.
+- The public caution says "may be out of date. Ask the shop first". It does not claim the shop is wrong.
+- Tested on the harness (72 API tests, browser). Not verified on real D1.

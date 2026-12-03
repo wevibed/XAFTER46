@@ -21,6 +21,8 @@ export interface Listing {
     verification_status: string;
   };
   price: { amount: number; currency: string } | null;
+  distance_m?: number | null;
+  disputed?: boolean;
   availability: { status: string; freshness: Freshness; label: string; last_confirmed_at: string | null };
 }
 

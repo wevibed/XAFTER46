@@ -8,6 +8,7 @@ export interface RouteCtx {
   request: Request;
   url: URL;
   params: Record<string, string>;
+  businessId?: string; // set on shop routes: the shop the link belongs to
 }
 
 export type Handler = (rc: RouteCtx) => Promise<Result>;
@@ -18,12 +19,13 @@ interface Route {
   keys: string[];
   handler: Handler;
   admin: boolean;
+  shop: boolean;
 }
 
 export class Router {
   routes: Route[] = [];
 
-  add(method: string, pattern: string, handler: Handler, admin = false) {
+  add(method: string, pattern: string, handler: Handler, admin = false, shop = false) {
     const keys: string[] = [];
     const source = pattern
       .split('/')
@@ -35,7 +37,7 @@ export class Router {
         return part.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
       })
       .join('/');
-    this.routes.push({ method, regex: new RegExp(`^${source}/?$`), keys, handler, admin });
+    this.routes.push({ method, regex: new RegExp(`^${source}/?$`), keys, handler, admin, shop });
   }
 
   get(pattern: string, handler: Handler) {
@@ -58,6 +60,19 @@ export class Router {
   }
   adminDelete(pattern: string, handler: Handler) {
     this.add('DELETE', pattern, handler, true);
+  }
+
+  shopGet(pattern: string, handler: Handler) {
+    this.add('GET', pattern, handler, false, true);
+  }
+  shopPost(pattern: string, handler: Handler) {
+    this.add('POST', pattern, handler, false, true);
+  }
+  shopPatch(pattern: string, handler: Handler) {
+    this.add('PATCH', pattern, handler, false, true);
+  }
+  shopDelete(pattern: string, handler: Handler) {
+    this.add('DELETE', pattern, handler, false, true);
   }
 
   match(method: string, pathname: string): { route: Route; params: Record<string, string> } | null {
