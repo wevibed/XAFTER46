@@ -1,0 +1,130 @@
+name: Deploy Harare Discovery
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Website (Pages project) name. Leave empty if you only have one."
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      ADMIN_KEY: ${{ secrets.ADMIN_API_KEY }}
+      WANTED: ${{ inputs.project }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check secrets and find the website
+        run: |
+          [ -n "$CLOUDFLARE_API_TOKEN" ] || { echo "::error::Add the secret CLOUDFLARE_API_TOKEN"; exit 1; }
+          [ ${#ADMIN_KEY} -ge 20 ] || { echo "::error::Add the secret ADMIN_API_KEY with at least 20 characters"; exit 1; }
+          node <<'JS'
+          const fs = require('fs');
+          const get = async (path) => {
+            const r = await fetch('https://api.cloudflare.com/client/v4' + path, { headers: { authorization: 'Bearer ' + process.env.CLOUDFLARE_API_TOKEN.trim() } });
+            const j = await r.json();
+            if (!j.success) throw new Error('Cloudflare refused ' + path + ': ' + JSON.stringify(j.errors));
+            return j.result;
+          };
+          const fail = (m) => { console.log('::error::' + m); process.exit(1); };
+          (async () => {
+            const accounts = await get('/accounts');
+            if (accounts.length !== 1) fail('The token must cover exactly one account. It covers ' + accounts.length + '.');
+            const list = await get('/accounts/' + accounts[0].id + '/pages/projects');
+            const names = list.map((p) => p.name).join(', ');
+            const want = (process.env.WANTED || '').trim();
+            const p = want ? list.find((x) => x.name === want) : list.length === 1 ? list[0] : null;
+            if (!p) fail('Run again and type the website name. Your websites: ' + (names || 'none'));
+            fs.appendFileSync(process.env.GITHUB_ENV, `CLOUDFLARE_ACCOUNT_ID=${accounts[0].id}\nPROJECT=${p.name}\nBRANCH=${p.production_branch || 'main'}\nSITE=https://${p.subdomain}\n`);
+            console.log('Website: https://' + p.subdomain);
+          })().catch((e) => fail(e.message));
+          JS
+
+      - name: Install
+        working-directory: worker
+        run: npm install
+
+      - name: Database, photo storage and settings
+        working-directory: worker
+        run: |
+          find_db() { npx wrangler d1 list --json | node -pe 'JSON.parse(require("fs").readFileSync(0)).find(d=>d.name==="harare-discovery")?.uuid ?? ""'; }
+          ID=$(find_db)
+          if [ -z "$ID" ]; then npx wrangler d1 create harare-discovery; ID=$(find_db); fi
+          [ -n "$ID" ] || { echo "::error::Could not create the database"; exit 1; }
+          sed -i "s/^database_id = .*/database_id = \"$ID\"/" wrangler.toml
+          sed -i "s|^ALLOWED_ORIGIN = .*|ALLOWED_ORIGIN = \"$SITE\"|" wrangler.toml
+          if ! npx wrangler r2 bucket create harare-discovery-files > r2.log 2>&1 && ! grep -qi "already" r2.log; then
+            cat r2.log
+            echo "::warning::Photo storage (R2) is not available, so photo uploads are off for now."
+            sed -i '/^\[\[r2_buckets\]\]/,+2 s/^/# /' wrangler.toml
+          fi
+          rm -f r2.log
+
+      - name: Put the API online
+        working-directory: worker
+        run: |
+          npx wrangler d1 migrations apply harare-discovery --remote
+          npx wrangler deploy 2>&1 | tee deploy.log
+          API=$(grep -o 'https://[A-Za-z0-9.-]*\.workers\.dev' deploy.log | head -1)
+          rm deploy.log
+          [ -n "$API" ] || { echo "::error::The API did not deploy. If the log mentions a workers.dev subdomain, open Workers and Pages in Cloudflare once to choose one, then run again."; exit 1; }
+          echo "API=$API" >> "$GITHUB_ENV"
+          printf '%s' "$ADMIN_KEY" | npx wrangler secret put ADMIN_API_KEY
+
+      - name: Load the product catalogue
+        working-directory: worker
+        run: |
+          COUNT=$(npx wrangler d1 execute harare-discovery --remote --json --command "SELECT COUNT(*) AS n FROM products" | node -pe 'JSON.parse(require("fs").readFileSync(0))[0].results[0].n')
+          if [ "$COUNT" != "0" ]; then echo "The database already has $COUNT products, so the catalogue is not loaded again."; exit 0; fi
+          cat > test/build-catalogue-sql.ts <<'JS'
+          import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+          import { createTestApp } from './helpers.ts';
+          const app = createTestApp();
+          const tables = ['categories', 'brands', 'products', 'product_aliases', 'product_search'];
+          const key = (t: string) => (t === 'product_search' ? 'product_id' : 'id');
+          const all = (t: string) => app.sqlite.prepare(`SELECT * FROM ${t}`).all() as Record<string, unknown>[];
+          const before = new Map(tables.map((t) => [t, new Set(all(t).map((r) => r[key(t)]))]));
+          const files = readdirSync('seed').filter((f) => /^starter-catalogue-\d+\.csv$/.test(f)).sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
+          for (const f of files) {
+            const r = await app.call('POST', '/v1/admin/imports/catalogue', { csv: readFileSync('seed/' + f, 'utf8'), commit: true });
+            if (r.status !== 201) throw new Error(f + ': ' + JSON.stringify(r.json));
+          }
+          const q = (v: unknown) => (v === null ? 'NULL' : typeof v === 'number' ? String(v) : `'${String(v).replaceAll("'", "''")}'`);
+          const sql = tables.flatMap((t) => all(t).filter((r) => !before.get(t)!.has(r[key(t)]))
+            .map((r) => `INSERT INTO ${t} (${Object.keys(r).join(', ')}) VALUES (${Object.values(r).map(q).join(', ')});`));
+          writeFileSync('catalogue.sql', sql.join('\n') + '\n');
+          console.log(`${files.length} files, ${all('products').length} products`);
+          JS
+          node test/build-catalogue-sql.ts
+          npx wrangler d1 execute harare-discovery --remote --yes --file catalogue.sql
+          rm test/build-catalogue-sql.ts catalogue.sql
+
+      - name: Connect the website
+        run: |
+          node tools/set-api.mjs "$API" deploy/site
+          node tools/set-api.mjs "$API" frontend/public
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add worker/wrangler.toml deploy/site/config.js frontend/public/config.js
+          git diff --cached --quiet || { git commit -m "Connect website to API" && git push; }
+          cd deploy/site
+          ../../worker/node_modules/.bin/wrangler pages deploy . --project-name "$PROJECT" --branch "$BRANCH"
+
+      - name: Check it
+        run: |
+          sleep 45
+          node tools/check-deploy.mjs "$API" "$SITE"
+          {
+            echo "## Done"
+            echo "- Website: $SITE"
+            echo "- Admin: $SITE/admin.html"
+            echo "- API address (for admin sign-in): $API"
+          } >> "$GITHUB_STEP_SUMMARY"
