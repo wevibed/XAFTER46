@@ -5,7 +5,7 @@ compatibility_date = "2025-09-01"
 # Development defaults. Production values are set in the Cloudflare dashboard or with
 # `wrangler secret put`. Never put real secrets in this file.
 [vars]
-ALLOWED_ORIGIN = "http://localhost:5173"
+ALLOWED_ORIGIN = "https://xafter46.pages.dev"
 # Which Workers AI model reads customer photos. Leave out to use the default (see src/services/vision.ts).
 # VISION_MODEL = "@cf/llava-hf/llava-1.5-7b-hf"
 
@@ -17,7 +17,7 @@ binding = "AI"
 binding = "DB"
 database_name = "harare-discovery"
 # Replace after running: npx wrangler d1 create harare-discovery
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "304be463-51ac-4aa8-badc-94e291dcf5bc"
 migrations_dir = "migrations"
 
 # Created with: npx wrangler r2 bucket create harare-discovery-files

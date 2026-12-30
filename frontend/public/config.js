@@ -1,3 +1,2 @@
-// Where the API lives. Edit this one line after deploying the API, then redeploy the site (or just
-// upload this file). No rebuild is needed. Example: window.HD_API_BASE = 'https://harare-discovery-api.yourname.workers.dev';
-window.HD_API_BASE = '';
+// Where the API lives. Written by tools/set-api.mjs. Edit this one line any time; no rebuild is needed.
+window.HD_API_BASE = 'https://harare-discovery-api.wevibedapp.workers.dev';
