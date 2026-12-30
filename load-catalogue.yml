@@ -1,0 +1,58 @@
+name: Load catalogue
+on:
+  workflow_dispatch:
+
+jobs:
+  load:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Add the missing products
+        working-directory: worker
+        run: |
+          npm install
+          for t in categories brands products; do
+            npx wrangler d1 execute harare-discovery --remote --json --command "SELECT * FROM $t" > remote-$t.json
+          done
+          cat > test/build-catalogue-sql.ts <<'JS'
+          import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+          import { createTestApp } from './helpers.ts';
+          const app = createTestApp();
+          const db = app.sqlite;
+          const all = (t: string) => db.prepare(`SELECT * FROM ${t}`).all() as Record<string, any>[];
+          // Copy what is already online, so the importer skips products that exist.
+          db.exec('PRAGMA foreign_keys = OFF');
+          for (const t of ['categories', 'brands', 'products']) {
+            const rows = JSON.parse(readFileSync(`remote-${t}.json`, 'utf8'))[0].results as Record<string, any>[];
+            db.exec(`DELETE FROM ${t}`);
+            for (const r of rows) db.prepare(`INSERT INTO ${t} (${Object.keys(r).join(', ')}) VALUES (${Object.keys(r).map(() => '?').join(', ')})`).run(...(Object.values(r) as any[]));
+          }
+          db.exec('PRAGMA foreign_keys = ON');
+          const ids = (t: string) => new Set(all(t).map((r) => r.id));
+          const before = { categories: ids('categories'), brands: ids('brands'), products: ids('products') };
+          const files = readdirSync('seed').filter((f) => /^starter-catalogue-\d+\.csv$/.test(f)).sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
+          for (const f of files) {
+            const r = await app.call('POST', '/v1/admin/imports/catalogue', { csv: readFileSync('seed/' + f, 'utf8'), commit: true });
+            if (r.status !== 201) throw new Error(f + ': ' + JSON.stringify(r.json));
+          }
+          const added = new Set(all('products').filter((r) => !before.products.has(r.id)).map((r) => r.id));
+          const fresh: Record<string, Record<string, any>[]> = {
+            categories: all('categories').filter((r) => !before.categories.has(r.id)),
+            brands: all('brands').filter((r) => !before.brands.has(r.id)),
+            products: all('products').filter((r) => added.has(r.id)),
+            product_aliases: all('product_aliases').filter((r) => added.has(r.product_id)),
+            product_search: all('product_search').filter((r) => added.has(r.product_id)),
+          };
+          const q = (v: unknown) => (v === null ? 'NULL' : typeof v === 'number' ? String(v) : `'${String(v).replaceAll("'", "''")}'`);
+          const sql = Object.entries(fresh).flatMap(([t, rows]) => rows.map((r) => `INSERT INTO ${t} (${Object.keys(r).join(', ')}) VALUES (${Object.values(r).map(q).join(', ')});`));
+          writeFileSync('catalogue.sql', sql.join('\n') + (sql.length ? '\n' : ''));
+          console.log(`Already online: ${before.products.size}. Adding: ${added.size}.`);
+          writeFileSync(process.env.GITHUB_STEP_SUMMARY ?? 'summary.txt', `Already online: ${before.products.size} products. Added: ${added.size}. Total: ${before.products.size + added.size}.\n`);
+          JS
+          node test/build-catalogue-sql.ts
+          if [ -s catalogue.sql ]; then npx wrangler d1 execute harare-discovery --remote --yes --file catalogue.sql; fi
