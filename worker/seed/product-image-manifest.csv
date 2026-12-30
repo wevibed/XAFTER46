@@ -1,0 +1,301 @@
+product_id,product_name,brand,image_url,image_source_url,status
+demo_prod_001,"Samsung Galaxy A15 128GB","Samsung",,,needs_verified_link
+demo_prod_002,"Samsung Galaxy A05 64GB","Samsung",,,needs_verified_link
+demo_prod_003,"Tecno Spark 20 128GB","Tecno",,,needs_verified_link
+demo_prod_004,"Tecno Camon 20 256GB","Tecno",,,needs_verified_link
+demo_prod_005,"Infinix Hot 40i 128GB","Infinix",,,needs_verified_link
+demo_prod_006,"Infinix Smart 8 64GB","Infinix",,,needs_verified_link
+demo_prod_007,"Xiaomi Redmi 13C 128GB","Xiaomi",,,needs_verified_link
+demo_prod_008,"Xiaomi Redmi Note 13 256GB","Xiaomi",,,needs_verified_link
+demo_prod_009,"Apple iPhone 13 128GB","Apple",,,needs_verified_link
+demo_prod_010,"HP 15s Core i5 8GB 512GB Laptop","HP",,,needs_verified_link
+demo_prod_011,"Lenovo IdeaPad 3 Core i3 8GB 256GB Laptop","Lenovo",,,needs_verified_link
+demo_prod_012,"Dell Inspiron 15 3520 Core i5 Laptop","Dell",,,needs_verified_link
+demo_prod_013,"Acer Aspire 3 Ryzen 5 8GB 512GB Laptop","Acer",,,needs_verified_link
+demo_prod_014,"JBL Flip 6 Bluetooth Speaker","JBL",,,needs_verified_link
+demo_prod_015,"JBL Tune 510BT Wireless Headphones","JBL",,,needs_verified_link
+demo_prod_016,"Sony WH-CH520 Wireless Headphones","Sony",,,needs_verified_link
+demo_prod_017,"Oraimo FreePods 4 Wireless Earbuds","Oraimo",,,needs_verified_link
+demo_prod_018,"Hisense 43A6K 43 inch Smart TV","Hisense",,,needs_verified_link
+demo_prod_019,"Samsung 32T5300 32 inch Smart TV","Samsung",,,needs_verified_link
+demo_prod_020,"LG 43UR7300 43 inch Smart TV","LG",,,needs_verified_link
+demo_prod_021,"Samsung 980 500GB NVMe SSD","Samsung",,,needs_verified_link
+demo_prod_022,"Kingston NV2 500GB NVMe SSD","Kingston",,,needs_verified_link
+demo_prod_023,"SanDisk Ultra 128GB USB Flash Drive","SanDisk",,,needs_verified_link
+demo_prod_024,"Seagate Expansion 1TB Portable Hard Drive","Seagate",,,needs_verified_link
+demo_prod_025,"TP-Link Archer C6 Wi-Fi Router","TP-Link",,,needs_verified_link
+demo_prod_026,"Anker PowerCore 20000mAh Power Bank","Anker",,,needs_verified_link
+demo_prod_027,"Oraimo Traveler 10000mAh Power Bank","Oraimo",,,needs_verified_link
+demo_prod_028,"Logitech M171 Wireless Mouse","Logitech",,,needs_verified_link
+demo_prod_029,"Canon PIXMA G3411 Ink Tank Printer","Canon",,,needs_verified_link
+demo_prod_030,"Epson EcoTank L3250 Printer","Epson",,,needs_verified_link
+demo_prod_031,"Nike Dri-FIT Training T-Shirt Men","Nike",,,needs_verified_link
+demo_prod_032,"Adidas Essentials 3-Stripes T-Shirt","Adidas",,,needs_verified_link
+demo_prod_033,"Puma Essentials Logo T-Shirt","Puma",,,needs_verified_link
+demo_prod_034,"Fruit of the Loom Original Crew T-Shirt 3 Pack","Fruit of the Loom",,,needs_verified_link
+demo_prod_035,"Gildan Heavy Cotton T-Shirt","Gildan",,,needs_verified_link
+demo_prod_036,"Under Armour Tech 2.0 Short Sleeve Shirt","Under Armour",,,needs_verified_link
+demo_prod_037,"Levi's 501 Original Jeans Men","Levi's",,,needs_verified_link
+demo_prod_038,"Levi's 511 Slim Jeans Men","Levi's",,,needs_verified_link
+demo_prod_039,"Wrangler Regular Fit Jeans Men","Wrangler",,,needs_verified_link
+demo_prod_040,"Lee Regular Straight Jeans Men","Lee",,,needs_verified_link
+demo_prod_041,"Nike Club Fleece Pullover Hoodie","Nike",,,needs_verified_link
+demo_prod_042,"Adidas Essentials Fleece Hoodie","Adidas",,,needs_verified_link
+demo_prod_043,"Champion Reverse Weave Hoodie","Champion",,,needs_verified_link
+demo_prod_044,"Puma Essentials Fleece Joggers","Puma",,,needs_verified_link
+demo_prod_045,"Nike Sportswear Tech Fleece Joggers","Nike",,,needs_verified_link
+demo_prod_046,"Adidas Tiro 23 Track Pants","Adidas",,,needs_verified_link
+demo_prod_047,"Polo Ralph Lauren Classic Fit Polo Shirt","Polo Ralph Lauren",,,needs_verified_link
+demo_prod_048,"Lacoste Classic Fit L.12.12 Polo Shirt","Lacoste",,,needs_verified_link
+demo_prod_049,"Tommy Hilfiger Slim Fit Polo Shirt","Tommy Hilfiger",,,needs_verified_link
+demo_prod_050,"Jockey Cotton Briefs 3 Pack Men","Jockey",,,needs_verified_link
+demo_prod_051,"Hanes Boxer Briefs 3 Pack Men","Hanes",,,needs_verified_link
+demo_prod_052,"Nike Dri-FIT Running Shorts","Nike",,,needs_verified_link
+demo_prod_053,"Adidas Entrada 22 Training Shorts","Adidas",,,needs_verified_link
+demo_prod_054,"Columbia Switchback III Rain Jacket Men","Columbia",,,needs_verified_link
+demo_prod_055,"The North Face Resolute Rain Jacket","The North Face",,,needs_verified_link
+demo_prod_056,"Uniqlo Ultra Light Down Jacket","Uniqlo",,,needs_verified_link
+demo_prod_057,"Cotton On Women's Maxi Dress","Cotton On",,,needs_verified_link
+demo_prod_058,"H&M Women's Wrap Dress","H&M",,,needs_verified_link
+demo_prod_059,"Adidas Women's 3-Stripes Leggings","Adidas",,,needs_verified_link
+demo_prod_060,"Nike One Women's High-Waisted Leggings","Nike",,,needs_verified_link
+demo_prod_061,"Nike Air Force 1 '07 Sneakers","Nike",,,needs_verified_link
+demo_prod_062,"Nike Air Max 90 Sneakers","Nike",,,needs_verified_link
+demo_prod_063,"Nike Revolution 7 Running Shoes","Nike",,,needs_verified_link
+demo_prod_064,"Nike Downshifter 13 Running Shoes","Nike",,,needs_verified_link
+demo_prod_065,"Nike Court Vision Low Sneakers","Nike",,,needs_verified_link
+demo_prod_066,"Adidas Stan Smith Sneakers","Adidas",,,needs_verified_link
+demo_prod_067,"Adidas Superstar Sneakers","Adidas",,,needs_verified_link
+demo_prod_068,"Adidas Runfalcon 3.0 Running Shoes","Adidas",,,needs_verified_link
+demo_prod_069,"Adidas Duramo SL Running Shoes","Adidas",,,needs_verified_link
+demo_prod_070,"Adidas Samba OG Sneakers","Adidas",,,needs_verified_link
+demo_prod_071,"Puma Softride Enzo Evo Running Shoes","Puma",,,needs_verified_link
+demo_prod_072,"Puma Smash v2 Sneakers","Puma",,,needs_verified_link
+demo_prod_073,"Puma RS-X Sneakers","Puma",,,needs_verified_link
+demo_prod_074,"New Balance 574 Sneakers","New Balance",,,needs_verified_link
+demo_prod_075,"New Balance 530 Sneakers","New Balance",,,needs_verified_link
+demo_prod_076,"Converse Chuck Taylor All Star High Top","Converse",,,needs_verified_link
+demo_prod_077,"Converse Chuck Taylor All Star Low Top","Converse",,,needs_verified_link
+demo_prod_078,"Vans Old Skool Sneakers","Vans",,,needs_verified_link
+demo_prod_079,"Vans Authentic Sneakers","Vans",,,needs_verified_link
+demo_prod_080,"Skechers Go Walk 6 Walking Shoes","Skechers",,,needs_verified_link
+demo_prod_081,"Skechers Summits Training Shoes","Skechers",,,needs_verified_link
+demo_prod_082,"Reebok Classic Leather Sneakers","Reebok",,,needs_verified_link
+demo_prod_083,"Reebok Nano X3 Training Shoes","Reebok",,,needs_verified_link
+demo_prod_084,"Crocs Classic Clog","Crocs",,,needs_verified_link
+demo_prod_085,"Crocs Classic Slide","Crocs",,,needs_verified_link
+demo_prod_086,"Bata Men's Leather School Shoes Black","Bata",,,needs_verified_link
+demo_prod_087,"Clarks Desert Boot Suede","Clarks",,,needs_verified_link
+demo_prod_088,"Timberland 6-Inch Premium Waterproof Boot","Timberland",,,needs_verified_link
+demo_prod_089,"Caterpillar Colorado Boot","Caterpillar",,,needs_verified_link
+demo_prod_090,"Havaianas Slim Flip Flops","Havaianas",,,needs_verified_link
+demo_prod_091,"Hisense 230L Double Door Fridge Freezer","Hisense",,,needs_verified_link
+demo_prod_092,"Defy 270L Fridge Freezer","Defy",,,needs_verified_link
+demo_prod_093,"LG 260L Top Freezer Fridge","LG",,,needs_verified_link
+demo_prod_094,"Samsung 300L Double Door Fridge","Samsung",,,needs_verified_link
+demo_prod_095,"Defy 200L Chest Freezer","Defy",,,needs_verified_link
+demo_prod_096,"Hisense 142L Chest Freezer","Hisense",,,needs_verified_link
+demo_prod_097,"LG 7kg Top Load Washing Machine","LG",,,needs_verified_link
+demo_prod_098,"Hisense 7kg Top Load Washing Machine","Hisense",,,needs_verified_link
+demo_prod_099,"Samsung 8kg Front Load Washing Machine","Samsung",,,needs_verified_link
+demo_prod_100,"Defy 4 Plate Electric Stove with Oven","Defy",,,needs_verified_link
+demo_prod_101,"Mellerware 2 Plate Hot Plate","Mellerware",,,needs_verified_link
+demo_prod_102,"Russell Hobbs Electric Kettle 1.7L","Russell Hobbs",,,needs_verified_link
+demo_prod_103,"Kenwood Stainless Steel Kettle 1.7L","Kenwood",,,needs_verified_link
+demo_prod_104,"Philips Daily Collection Air Fryer 4.1L","Philips",,,needs_verified_link
+demo_prod_105,"Ninja Air Fryer 3.8L","Ninja",,,needs_verified_link
+demo_prod_106,"Philips 350W Blender","Philips",,,needs_verified_link
+demo_prod_107,"Kenwood Blender 1.5L","Kenwood",,,needs_verified_link
+demo_prod_108,"Binatone 20L Microwave Oven","Binatone",,,needs_verified_link
+demo_prod_109,"Samsung 23L Microwave Oven","Samsung",,,needs_verified_link
+demo_prod_110,"LG 20L Microwave Oven","LG",,,needs_verified_link
+demo_prod_111,"Mellerware Rice Cooker 1.8L","Mellerware",,,needs_verified_link
+demo_prod_112,"Panasonic Rice Cooker 1.8L","Panasonic",,,needs_verified_link
+demo_prod_113,"Philips Steam Iron 2000W","Philips",,,needs_verified_link
+demo_prod_114,"Russell Hobbs Steam Iron 2400W","Russell Hobbs",,,needs_verified_link
+demo_prod_115,"Mellerware Stand Fan 16 inch","Mellerware",,,needs_verified_link
+demo_prod_116,"Goldair 9 Fin Oil Heater","Goldair",,,needs_verified_link
+demo_prod_117,"Hisense Hot and Cold Water Dispenser","Hisense",,,needs_verified_link
+demo_prod_118,"Midea 12000 BTU Split Air Conditioner","Midea",,,needs_verified_link
+demo_prod_119,"Philips PowerPro 2000W Vacuum Cleaner","Philips",,,needs_verified_link
+demo_prod_120,"Black+Decker Dustbuster Handheld Vacuum","Black+Decker",,,needs_verified_link
+demo_prod_121,"Bosch GSB 550 Impact Drill","Bosch",,,needs_verified_link
+demo_prod_122,"Bosch GWS 7-115 Angle Grinder","Bosch",,,needs_verified_link
+demo_prod_123,"Makita HP1630 Hammer Drill","Makita",,,needs_verified_link
+demo_prod_124,"Makita 9557HN Angle Grinder","Makita",,,needs_verified_link
+demo_prod_125,"DeWalt DCD771 18V Cordless Drill","DeWalt",,,needs_verified_link
+demo_prod_126,"Black+Decker 500W Hammer Drill","Black+Decker",,,needs_verified_link
+demo_prod_127,"Ryobi 18V ONE+ Cordless Drill","Ryobi",,,needs_verified_link
+demo_prod_128,"Makita DHP482 18V Cordless Combi Drill","Makita",,,needs_verified_link
+demo_prod_129,"Bosch GST 650 Professional Jigsaw","Bosch",,,needs_verified_link
+demo_prod_130,"Stanley 5m Tape Measure","Stanley",,,needs_verified_link
+demo_prod_131,"Stanley FatMax 16oz Claw Hammer","Stanley",,,needs_verified_link
+demo_prod_132,"Stanley 6 Piece Screwdriver Set","Stanley",,,needs_verified_link
+demo_prod_133,"Tork Craft 24 Piece Socket Set","Tork Craft",,,needs_verified_link
+demo_prod_134,"Bosch 100 Piece Drill Bit Set","Bosch",,,needs_verified_link
+demo_prod_135,"Irwin 10 inch Combination Pliers","Irwin",,,needs_verified_link
+demo_prod_136,"Stanley 10 inch Adjustable Wrench","Stanley",,,needs_verified_link
+demo_prod_137,"Bosch GLM 30 Laser Distance Measure","Bosch",,,needs_verified_link
+demo_prod_138,"Stanley FatMax Utility Knife","Stanley",,,needs_verified_link
+demo_prod_139,"Dulux Weatherguard Exterior Paint White 5L","Dulux",,,needs_verified_link
+demo_prod_140,"Dulux Interior Wall Paint White 20L","Dulux",,,needs_verified_link
+demo_prod_141,"Plascon Double Velvet Interior Paint 5L","Plascon",,,needs_verified_link
+demo_prod_142,"UHU All Purpose Glue 35ml","UHU",,,needs_verified_link
+demo_prod_143,"3M Silver Duct Tape 48mm x 50m","3M",,,needs_verified_link
+demo_prod_144,"Philips LED Bulb 9W E27 2 Pack","Philips",,,needs_verified_link
+demo_prod_145,"Osram LED Bulb 12W B22","Osram",,,needs_verified_link
+demo_prod_146,"Crabtree 13A Double Switched Socket","Crabtree",,,needs_verified_link
+demo_prod_147,"Yale 50mm Brass Padlock","Yale",,,needs_verified_link
+demo_prod_148,"Master Lock 40mm Padlock","Master Lock",,,needs_verified_link
+demo_prod_149,"Energizer LED Torch 2 AA","Energizer",,,needs_verified_link
+demo_prod_150,"UNI-T UT33A Digital Multimeter","UNI-T",,,needs_verified_link
+demo_prod_151,"Restonic Single Foam Mattress 91x188cm","Restonic",,,needs_verified_link
+demo_prod_152,"Restonic Double Foam Mattress 137x188cm","Restonic",,,needs_verified_link
+demo_prod_153,"Sealy Posturepedic Queen Mattress","Sealy",,,needs_verified_link
+demo_prod_154,"Serta Perfect Sleeper Queen Mattress","Serta",,,needs_verified_link
+demo_prod_155,"Double Wooden Bed Frame","",,,needs_verified_link
+demo_prod_156,"Single Steel Bed Frame","",,,needs_verified_link
+demo_prod_157,"Bunk Bed Wooden Frame","",,,needs_verified_link
+demo_prod_158,"3 Seater Fabric Sofa","",,,needs_verified_link
+demo_prod_159,"5 Seater Fabric Lounge Suite","",,,needs_verified_link
+demo_prod_160,"L-Shaped Corner Sofa","",,,needs_verified_link
+demo_prod_161,"Leather Look Recliner Armchair","",,,needs_verified_link
+demo_prod_162,"IKEA POÄNG Armchair","IKEA",,,needs_verified_link
+demo_prod_163,"Plastic Garden Chair","",,,needs_verified_link
+demo_prod_164,"Stackable Plastic Chair","",,,needs_verified_link
+demo_prod_165,"6 Seater Dining Table Set","",,,needs_verified_link
+demo_prod_166,"4 Seater Glass Top Dining Set","",,,needs_verified_link
+demo_prod_167,"Wooden Coffee Table","",,,needs_verified_link
+demo_prod_168,"IKEA LACK Coffee Table","IKEA",,,needs_verified_link
+demo_prod_169,"TV Stand for 55 inch TV","",,,needs_verified_link
+demo_prod_170,"IKEA BILLY Bookcase White","IKEA",,,needs_verified_link
+demo_prod_171,"IKEA KALLAX Shelf Unit 4x2","IKEA",,,needs_verified_link
+demo_prod_172,"3 Door Wooden Wardrobe","",,,needs_verified_link
+demo_prod_173,"2 Door Steel Wardrobe","",,,needs_verified_link
+demo_prod_174,"Bedside Cabinet 2 Drawer","",,,needs_verified_link
+demo_prod_175,"5 Drawer Chest","",,,needs_verified_link
+demo_prod_176,"Office Desk 120cm","",,,needs_verified_link
+demo_prod_177,"Ergonomic Mesh Office Chair","",,,needs_verified_link
+demo_prod_178,"Computer Desk with Shelves","",,,needs_verified_link
+demo_prod_179,"4 Tier Shoe Rack","",,,needs_verified_link
+demo_prod_180,"2 Door Kitchen Cupboard Unit","",,,needs_verified_link
+demo_prod_181,"Nivea Soft Moisturising Cream 200ml","Nivea",,,needs_verified_link
+demo_prod_182,"Nivea Men Deep Black Carbon Deodorant 150ml","Nivea",,,needs_verified_link
+demo_prod_183,"Vaseline Original Petroleum Jelly 250ml","Vaseline",,,needs_verified_link
+demo_prod_184,"Vaseline Cocoa Radiant Body Lotion 400ml","Vaseline",,,needs_verified_link
+demo_prod_185,"Dove Beauty Bar 100g","Dove",,,needs_verified_link
+demo_prod_186,"Dove Original Roll-On Deodorant 50ml","Dove",,,needs_verified_link
+demo_prod_187,"Garnier Micellar Cleansing Water 400ml","Garnier",,,needs_verified_link
+demo_prod_188,"L'Oreal Paris Revitalift Day Cream 50ml","L'Oreal Paris",,,needs_verified_link
+demo_prod_189,"Maybelline Fit Me Matte Foundation 30ml","Maybelline",,,needs_verified_link
+demo_prod_190,"Maybelline Lash Sensational Mascara","Maybelline",,,needs_verified_link
+demo_prod_191,"Revlon Super Lustrous Lipstick","Revlon",,,needs_verified_link
+demo_prod_192,"Revlon ColorStay Foundation 30ml","Revlon",,,needs_verified_link
+demo_prod_193,"Cantu Shea Butter Leave-In Conditioning Cream 453g","Cantu",,,needs_verified_link
+demo_prod_194,"Dark and Lovely Relaxer Kit Regular","Dark and Lovely",,,needs_verified_link
+demo_prod_195,"Shea Moisture Jamaican Black Castor Oil Shampoo 384ml","Shea Moisture",,,needs_verified_link
+demo_prod_196,"Pantene Pro-V Shampoo 400ml","Pantene",,,needs_verified_link
+demo_prod_197,"Head & Shoulders Classic Clean Shampoo 400ml","Head & Shoulders",,,needs_verified_link
+demo_prod_198,"TRESemmé Keratin Smooth Shampoo 400ml","TRESemmé",,,needs_verified_link
+demo_prod_199,"Olay Regenerist Micro-Sculpting Cream 50g","Olay",,,needs_verified_link
+demo_prod_200,"Neutrogena Hydro Boost Water Gel 50ml","Neutrogena",,,needs_verified_link
+demo_prod_201,"CeraVe Moisturising Lotion 236ml","CeraVe",,,needs_verified_link
+demo_prod_202,"Gillette Blue3 Disposable Razors 3 Pack","Gillette",,,needs_verified_link
+demo_prod_203,"Old Spice Whitewater Deodorant Spray 150ml","Old Spice",,,needs_verified_link
+demo_prod_204,"Axe Black Deodorant Body Spray 150ml","Axe",,,needs_verified_link
+demo_prod_205,"Rexona Women Roll-On Deodorant 50ml","Rexona",,,needs_verified_link
+demo_prod_206,"Carotone Brightening Body Lotion 300ml","Carotone",,,needs_verified_link
+demo_prod_207,"Sunsilk Black Shine Shampoo 350ml","Sunsilk",,,needs_verified_link
+demo_prod_208,"Adidas Get Ready Eau de Toilette 100ml","Adidas",,,needs_verified_link
+demo_prod_209,"Davidoff Cool Water Eau de Toilette 125ml","Davidoff",,,needs_verified_link
+demo_prod_210,"Nivea Sun Protect SPF 30 Lotion 200ml","Nivea",,,needs_verified_link
+demo_prod_211,"Casio F-91W Digital Watch","Casio",,,needs_verified_link
+demo_prod_212,"Casio A168WA-1 Vintage Digital Watch","Casio",,,needs_verified_link
+demo_prod_213,"Casio MQ-24-7B Analog Watch","Casio",,,needs_verified_link
+demo_prod_214,"Casio MTP-1183A-7A Men's Analog Watch","Casio",,,needs_verified_link
+demo_prod_215,"Casio G-Shock GA-2100-1A1 Watch","Casio",,,needs_verified_link
+demo_prod_216,"Casio G-Shock DW-5600E-1V Watch","Casio",,,needs_verified_link
+demo_prod_217,"Casio Edifice EFR-526D-1A Chronograph","Casio",,,needs_verified_link
+demo_prod_218,"Citizen Eco-Drive Men's Watch","Citizen",,,needs_verified_link
+demo_prod_219,"Seiko 5 Automatic SNK809K1 Watch","Seiko",,,needs_verified_link
+demo_prod_220,"Timex Weekender 40mm Watch","Timex",,,needs_verified_link
+demo_prod_221,"Fossil Grant Chronograph Leather Watch","Fossil",,,needs_verified_link
+demo_prod_222,"Swatch Skin Irony Watch","Swatch",,,needs_verified_link
+demo_prod_223,"Lorus Men's Analog Dress Watch","Lorus",,,needs_verified_link
+demo_prod_224,"Apple Watch SE 44mm","Apple",,,needs_verified_link
+demo_prod_225,"Samsung Galaxy Watch6 40mm","Samsung",,,needs_verified_link
+demo_prod_226,"Xiaomi Smart Band 8","Xiaomi",,,needs_verified_link
+demo_prod_227,"Huawei Band 8","Huawei",,,needs_verified_link
+demo_prod_228,"Oraimo Watch 2 Pro Smartwatch","Oraimo",,,needs_verified_link
+demo_prod_229,"Garmin Forerunner 55 GPS Watch","Garmin",,,needs_verified_link
+demo_prod_230,"Pandora Moments Snake Chain Bracelet","Pandora",,,needs_verified_link
+demo_prod_231,"Pandora Heart Charm","Pandora",,,needs_verified_link
+demo_prod_232,"Swarovski Crystal Stud Earrings","Swarovski",,,needs_verified_link
+demo_prod_233,"925 Sterling Silver Chain 18 inch","",,,needs_verified_link
+demo_prod_234,"Gold Plated Hoop Earrings","",,,needs_verified_link
+demo_prod_235,"Stainless Steel Men's Cuban Link Chain","",,,needs_verified_link
+demo_prod_236,"Silver Stud Earrings Pair","",,,needs_verified_link
+demo_prod_237,"9ct Gold Wedding Band","",,,needs_verified_link
+demo_prod_238,"Men's Leather Bracelet","",,,needs_verified_link
+demo_prod_239,"Silver Couple Ring Set","",,,needs_verified_link
+demo_prod_240,"Freshwater Pearl Necklace","",,,needs_verified_link
+demo_prod_241,"Omo Auto Washing Powder 2kg","Omo",,,needs_verified_link
+demo_prod_242,"Surf Hand Washing Powder 2kg","Surf",,,needs_verified_link
+demo_prod_243,"Ariel Washing Powder 2kg","Ariel",,,needs_verified_link
+demo_prod_244,"Comfort Pure Fabric Softener 2L","Comfort",,,needs_verified_link
+demo_prod_245,"Sunlight Dishwashing Liquid 750ml","Sunlight",,,needs_verified_link
+demo_prod_246,"Handy Andy Cream Cleaner 750ml","Handy Andy",,,needs_verified_link
+demo_prod_247,"Domestos Thick Bleach 750ml","Domestos",,,needs_verified_link
+demo_prod_248,"Harpic Power Plus Toilet Cleaner 500ml","Harpic",,,needs_verified_link
+demo_prod_249,"Jik Bleach 750ml","Jik",,,needs_verified_link
+demo_prod_250,"Vim Scouring Powder 500g","Vim",,,needs_verified_link
+demo_prod_251,"Mr Muscle Multi-Surface Cleaner 500ml","Mr Muscle",,,needs_verified_link
+demo_prod_252,"Dettol Antiseptic Liquid 500ml","Dettol",,,needs_verified_link
+demo_prod_253,"Dettol Liquid Handwash 250ml","Dettol",,,needs_verified_link
+demo_prod_254,"Lifebuoy Soap Bar 175g","Lifebuoy",,,needs_verified_link
+demo_prod_255,"Colgate Total Toothpaste 100ml","Colgate",,,needs_verified_link
+demo_prod_256,"Sensodyne Original Toothpaste 100ml","Sensodyne",,,needs_verified_link
+demo_prod_257,"Oral-B Indicator Toothbrush 3 Pack","Oral-B",,,needs_verified_link
+demo_prod_258,"Doom Super Fast Insect Killer 300ml","Doom",,,needs_verified_link
+demo_prod_259,"Baygon Insect Spray 300ml","Baygon",,,needs_verified_link
+demo_prod_260,"Glade Air Freshener Spray 300ml","Glade",,,needs_verified_link
+demo_prod_261,"Baby Soft Toilet Paper 9 Pack","Baby Soft",,,needs_verified_link
+demo_prod_262,"Pampers Baby Dry Size 4 Nappies 44 Pack","Pampers",,,needs_verified_link
+demo_prod_263,"Always Ultra Sanitary Pads 8 Pack","Always",,,needs_verified_link
+demo_prod_264,"Addis Dustpan and Brush Set","Addis",,,needs_verified_link
+demo_prod_265,"Addis Mop Bucket with Wringer 12L","Addis",,,needs_verified_link
+demo_prod_266,"Vileda Supermocio Mop","Vileda",,,needs_verified_link
+demo_prod_267,"Duracell AA Alkaline Batteries 4 Pack","Duracell",,,needs_verified_link
+demo_prod_268,"Eveready Gold AAA Batteries 4 Pack","Eveready",,,needs_verified_link
+demo_prod_269,"Tupperware Lunch Box 1L","Tupperware",,,needs_verified_link
+demo_prod_270,"Pyrex Glass Baking Dish 3L","Pyrex",,,needs_verified_link
+demo_prod_271,"Samsung 25W USB-C Super Fast Charger","Samsung",,,needs_verified_link
+demo_prod_272,"Apple 20W USB-C Power Adapter","Apple",,,needs_verified_link
+demo_prod_273,"Anker USB-C to USB-C Cable 1m","Anker",,,needs_verified_link
+demo_prod_274,"Oraimo Micro USB Charging Cable","Oraimo",,,needs_verified_link
+demo_prod_275,"Spigen Rugged Armor Case iPhone 13","Spigen",,,needs_verified_link
+demo_prod_276,"Baseus Tempered Glass Screen Protector iPhone 13","Baseus",,,needs_verified_link
+demo_prod_277,"Baseus 65W GaN Fast Charger","Baseus",,,needs_verified_link
+demo_prod_278,"Samsung AKG Type-C Earphones","Samsung",,,needs_verified_link
+demo_prod_279,"Baseus Magnetic Car Phone Holder","Baseus",,,needs_verified_link
+demo_prod_280,"Nike Brasilia Backpack","Nike",,,needs_verified_link
+demo_prod_281,"Adidas Classic Backpack","Adidas",,,needs_verified_link
+demo_prod_282,"JanSport SuperBreak Backpack","JanSport",,,needs_verified_link
+demo_prod_283,"American Tourister Rolling Suitcase 55cm","American Tourister",,,needs_verified_link
+demo_prod_284,"Targus Classic Laptop Backpack 15.6 inch","Targus",,,needs_verified_link
+demo_prod_285,"Targus Laptop Sleeve 15.6 inch","Targus",,,needs_verified_link
+demo_prod_286,"Kipling Basic Shoulder Bag","Kipling",,,needs_verified_link
+demo_prod_287,"Michael Kors Jet Set Tote Bag","Michael Kors",,,needs_verified_link
+demo_prod_288,"Tommy Hilfiger Men's Leather Wallet","Tommy Hilfiger",,,needs_verified_link
+demo_prod_289,"Levi's Men's Leather Belt","Levi's",,,needs_verified_link
+demo_prod_290,"Ray-Ban Wayfarer RB2140 Sunglasses","Ray-Ban",,,needs_verified_link
+demo_prod_291,"Ray-Ban Aviator Classic RB3025 Sunglasses","Ray-Ban",,,needs_verified_link
+demo_prod_292,"Nike Dri-FIT Cap","Nike",,,needs_verified_link
+demo_prod_293,"New Era 9FORTY Cap","New Era",,,needs_verified_link
+demo_prod_294,"Adidas Baseball Cap","Adidas",,,needs_verified_link
+demo_prod_295,"Totes Compact Umbrella","Totes",,,needs_verified_link
+demo_prod_296,"Victorinox Swiss Army Knife Classic SD","Victorinox",,,needs_verified_link
+demo_prod_297,"Thermos Stainless Steel Flask 500ml","Thermos",,,needs_verified_link
+demo_prod_298,"Ellies 4 Way Surge Protected Multiplug","Ellies",,,needs_verified_link
+demo_prod_299,"Casio FX-82ZA Plus Scientific Calculator","Casio",,,needs_verified_link
+demo_prod_300,"Parker Jotter Ballpoint Pen","Parker",,,needs_verified_link

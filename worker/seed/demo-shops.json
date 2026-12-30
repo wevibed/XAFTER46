@@ -1,0 +1,794 @@
+[
+  {
+    "id": "demo_biz_01",
+    "name": "Demo Tech Hub",
+    "slug": "demo-tech-hub",
+    "description": "DEMO SHOP (fictional, not a real business). Sells electronics and a few other items. All details are simulated.",
+    "category": "Electronics",
+    "phone": "+263 77 000 0001",
+    "whatsapp": "+263 77 000 0001",
+    "email": "demo-shop-01@example.com",
+    "building": "Demo Arcade 1",
+    "floor": "2nd Floor",
+    "shop_number": "38",
+    "latitude": -17.83282,
+    "longitude": 31.05712,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "sat": [
+        "08:00",
+        "13:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_02",
+    "name": "Demo Gadget Corner",
+    "slug": "demo-gadget-corner",
+    "description": "DEMO SHOP (fictional, not a real business). Sells electronics and a few other items. All details are simulated.",
+    "category": "Electronics",
+    "phone": "+263 77 000 0002",
+    "whatsapp": "+263 77 000 0002",
+    "email": "demo-shop-02@example.com",
+    "building": "Demo Arcade 2",
+    "floor": "Ground Floor",
+    "shop_number": "40",
+    "latitude": -17.83403,
+    "longitude": 31.04976,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:00",
+      "close": "18:00",
+      "sat": null
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_03",
+    "name": "Demo Mobile Zone",
+    "slug": "demo-mobile-zone",
+    "description": "DEMO SHOP (fictional, not a real business). Sells electronics and a few other items. All details are simulated.",
+    "category": "Electronics",
+    "phone": "+263 77 000 0003",
+    "whatsapp": "+263 77 000 0003",
+    "email": "demo-shop-03@example.com",
+    "building": "Demo Arcade 3",
+    "floor": "1st Floor",
+    "shop_number": "37",
+    "latitude": -17.83075,
+    "longitude": 31.05016,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "07:30",
+      "close": "17:30",
+      "sat": [
+        "08:00",
+        "14:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_04",
+    "name": "Demo Fashion House",
+    "slug": "demo-fashion-house",
+    "description": "DEMO SHOP (fictional, not a real business). Sells clothing and a few other items. All details are simulated.",
+    "category": "Clothing",
+    "phone": "+263 77 000 0004",
+    "whatsapp": "+263 77 000 0004",
+    "email": "demo-shop-04@example.com",
+    "building": "Demo Arcade 4",
+    "floor": "Ground Floor",
+    "shop_number": "17",
+    "latitude": -17.82784,
+    "longitude": 31.04731,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "07:30",
+      "close": "17:30",
+      "sat": [
+        "08:00",
+        "14:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_05",
+    "name": "Demo Style Corner",
+    "slug": "demo-style-corner",
+    "description": "DEMO SHOP (fictional, not a real business). Sells clothing and a few other items. All details are simulated.",
+    "category": "Clothing",
+    "phone": "+263 77 000 0005",
+    "whatsapp": "+263 77 000 0005",
+    "email": "demo-shop-05@example.com",
+    "building": "Demo Arcade 5",
+    "floor": "2nd Floor",
+    "shop_number": "21",
+    "latitude": -17.82953,
+    "longitude": 31.04944,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:30",
+      "close": "17:00",
+      "sat": [
+        "09:00",
+        "13:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_06",
+    "name": "Demo Threads",
+    "slug": "demo-threads",
+    "description": "DEMO SHOP (fictional, not a real business). Sells clothing and a few other items. All details are simulated.",
+    "category": "Clothing",
+    "phone": "+263 77 000 0006",
+    "whatsapp": "+263 77 000 0006",
+    "email": "demo-shop-06@example.com",
+    "building": "Demo Arcade 6",
+    "floor": "1st Floor",
+    "shop_number": "34",
+    "latitude": -17.83204,
+    "longitude": 31.04718,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "07:30",
+      "close": "17:30",
+      "sat": [
+        "08:00",
+        "14:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_07",
+    "name": "Demo Shoe Corner",
+    "slug": "demo-shoe-corner",
+    "description": "DEMO SHOP (fictional, not a real business). Sells shoes and a few other items. All details are simulated.",
+    "category": "Shoes",
+    "phone": "+263 77 000 0007",
+    "whatsapp": "+263 77 000 0007",
+    "email": "demo-shop-07@example.com",
+    "building": "Demo Arcade 7",
+    "floor": "Ground Floor",
+    "shop_number": "17",
+    "latitude": -17.83049,
+    "longitude": 31.05132,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:30",
+      "close": "17:00",
+      "sat": [
+        "09:00",
+        "13:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_08",
+    "name": "Demo Footwear House",
+    "slug": "demo-footwear-house",
+    "description": "DEMO SHOP (fictional, not a real business). Sells shoes and a few other items. All details are simulated.",
+    "category": "Shoes",
+    "phone": "+263 77 000 0008",
+    "whatsapp": "+263 77 000 0008",
+    "email": "demo-shop-08@example.com",
+    "building": "Demo Arcade 8",
+    "floor": "2nd Floor",
+    "shop_number": "16",
+    "latitude": -17.82998,
+    "longitude": 31.04585,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:30",
+      "close": "17:00",
+      "sat": [
+        "09:00",
+        "13:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_09",
+    "name": "Demo Sneaker Spot",
+    "slug": "demo-sneaker-spot",
+    "description": "DEMO SHOP (fictional, not a real business). Sells shoes and a few other items. All details are simulated.",
+    "category": "Shoes",
+    "phone": "+263 77 000 0009",
+    "whatsapp": "+263 77 000 0009",
+    "email": "demo-shop-09@example.com",
+    "building": "Demo Arcade 9",
+    "floor": "Ground Floor",
+    "shop_number": "38",
+    "latitude": -17.83109,
+    "longitude": 31.04874,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "07:30",
+      "close": "17:30",
+      "sat": [
+        "08:00",
+        "14:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_10",
+    "name": "Demo Appliance Centre",
+    "slug": "demo-appliance-centre",
+    "description": "DEMO SHOP (fictional, not a real business). Sells home appliances and a few other items. All details are simulated.",
+    "category": "Home appliances",
+    "phone": "+263 77 000 0010",
+    "whatsapp": "+263 77 000 0010",
+    "email": "demo-shop-10@example.com",
+    "building": "Demo Arcade 10",
+    "floor": "2nd Floor",
+    "shop_number": "28",
+    "latitude": -17.83266,
+    "longitude": 31.04762,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:00",
+      "close": "18:00",
+      "sat": null
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_11",
+    "name": "Demo Home Electric",
+    "slug": "demo-home-electric",
+    "description": "DEMO SHOP (fictional, not a real business). Sells home appliances and a few other items. All details are simulated.",
+    "category": "Home appliances",
+    "phone": "+263 77 000 0011",
+    "whatsapp": "+263 77 000 0011",
+    "email": "demo-shop-11@example.com",
+    "building": "Demo Arcade 11",
+    "floor": "2nd Floor",
+    "shop_number": "28",
+    "latitude": -17.82679,
+    "longitude": 31.04796,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "07:30",
+      "close": "17:30",
+      "sat": [
+        "08:00",
+        "14:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_12",
+    "name": "Demo Kitchen and More",
+    "slug": "demo-kitchen-and-more",
+    "description": "DEMO SHOP (fictional, not a real business). Sells home appliances and a few other items. All details are simulated.",
+    "category": "Home appliances",
+    "phone": "+263 77 000 0012",
+    "whatsapp": "+263 77 000 0012",
+    "email": "demo-shop-12@example.com",
+    "building": "Demo Arcade 12",
+    "floor": "2nd Floor",
+    "shop_number": "17",
+    "latitude": -17.82969,
+    "longitude": 31.04733,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:00",
+      "close": "18:00",
+      "sat": null
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_13",
+    "name": "Demo Hardware Depot",
+    "slug": "demo-hardware-depot",
+    "description": "DEMO SHOP (fictional, not a real business). Sells hardware and a few other items. All details are simulated.",
+    "category": "Hardware",
+    "phone": "+263 77 000 0013",
+    "whatsapp": "+263 77 000 0013",
+    "email": "demo-shop-13@example.com",
+    "building": "Demo Arcade 13",
+    "floor": "1st Floor",
+    "shop_number": "23",
+    "latitude": -17.83016,
+    "longitude": 31.05262,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:30",
+      "close": "17:00",
+      "sat": [
+        "09:00",
+        "13:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_14",
+    "name": "Demo Tools and Paint",
+    "slug": "demo-tools-and-paint",
+    "description": "DEMO SHOP (fictional, not a real business). Sells hardware and a few other items. All details are simulated.",
+    "category": "Hardware",
+    "phone": "+263 77 000 0014",
+    "whatsapp": "+263 77 000 0014",
+    "email": "demo-shop-14@example.com",
+    "building": "Demo Arcade 14",
+    "floor": "1st Floor",
+    "shop_number": "27",
+    "latitude": -17.82677,
+    "longitude": 31.05778,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:30",
+      "close": "17:00",
+      "sat": [
+        "09:00",
+        "13:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_15",
+    "name": "Demo Builders Corner",
+    "slug": "demo-builders-corner",
+    "description": "DEMO SHOP (fictional, not a real business). Sells hardware and a few other items. All details are simulated.",
+    "category": "Hardware",
+    "phone": "+263 77 000 0015",
+    "whatsapp": "+263 77 000 0015",
+    "email": "demo-shop-15@example.com",
+    "building": "Demo Arcade 15",
+    "floor": "2nd Floor",
+    "shop_number": "2",
+    "latitude": -17.82751,
+    "longitude": 31.05712,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:00",
+      "close": "18:00",
+      "sat": null
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_16",
+    "name": "Demo Furniture Mart",
+    "slug": "demo-furniture-mart",
+    "description": "DEMO SHOP (fictional, not a real business). Sells furniture and a few other items. All details are simulated.",
+    "category": "Furniture",
+    "phone": "+263 77 000 0016",
+    "whatsapp": "+263 77 000 0016",
+    "email": "demo-shop-16@example.com",
+    "building": "Demo Arcade 16",
+    "floor": "2nd Floor",
+    "shop_number": "18",
+    "latitude": -17.83339,
+    "longitude": 31.04994,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "07:30",
+      "close": "17:30",
+      "sat": [
+        "08:00",
+        "14:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_17",
+    "name": "Demo Home Interiors",
+    "slug": "demo-home-interiors",
+    "description": "DEMO SHOP (fictional, not a real business). Sells furniture and a few other items. All details are simulated.",
+    "category": "Furniture",
+    "phone": "+263 77 000 0017",
+    "whatsapp": "+263 77 000 0017",
+    "email": "demo-shop-17@example.com",
+    "building": "Demo Arcade 17",
+    "floor": "2nd Floor",
+    "shop_number": "12",
+    "latitude": -17.83186,
+    "longitude": 31.0513,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "sat": [
+        "08:00",
+        "13:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_18",
+    "name": "Demo Bedroom Centre",
+    "slug": "demo-bedroom-centre",
+    "description": "DEMO SHOP (fictional, not a real business). Sells furniture and a few other items. All details are simulated.",
+    "category": "Furniture",
+    "phone": "+263 77 000 0018",
+    "whatsapp": "+263 77 000 0018",
+    "email": "demo-shop-18@example.com",
+    "building": "Demo Arcade 18",
+    "floor": "Ground Floor",
+    "shop_number": "19",
+    "latitude": -17.83149,
+    "longitude": 31.05239,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:30",
+      "close": "17:00",
+      "sat": [
+        "09:00",
+        "13:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_19",
+    "name": "Demo Beauty Bar",
+    "slug": "demo-beauty-bar",
+    "description": "DEMO SHOP (fictional, not a real business). Sells beauty and cosmetics and a few other items. All details are simulated.",
+    "category": "Beauty and cosmetics",
+    "phone": "+263 77 000 0019",
+    "whatsapp": "+263 77 000 0019",
+    "email": "demo-shop-19@example.com",
+    "building": "Demo Arcade 19",
+    "floor": "Ground Floor",
+    "shop_number": "4",
+    "latitude": -17.83314,
+    "longitude": 31.05772,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "07:30",
+      "close": "17:30",
+      "sat": [
+        "08:00",
+        "14:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_20",
+    "name": "Demo Cosmetics Corner",
+    "slug": "demo-cosmetics-corner",
+    "description": "DEMO SHOP (fictional, not a real business). Sells beauty and cosmetics and a few other items. All details are simulated.",
+    "category": "Beauty and cosmetics",
+    "phone": "+263 77 000 0020",
+    "whatsapp": "+263 77 000 0020",
+    "email": "demo-shop-20@example.com",
+    "building": "Demo Arcade 20",
+    "floor": "2nd Floor",
+    "shop_number": "4",
+    "latitude": -17.8273,
+    "longitude": 31.05105,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "sat": [
+        "08:00",
+        "13:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_21",
+    "name": "Demo Glow Store",
+    "slug": "demo-glow-store",
+    "description": "DEMO SHOP (fictional, not a real business). Sells beauty and cosmetics and a few other items. All details are simulated.",
+    "category": "Beauty and cosmetics",
+    "phone": "+263 77 000 0021",
+    "whatsapp": "+263 77 000 0021",
+    "email": "demo-shop-21@example.com",
+    "building": "Demo Arcade 21",
+    "floor": "1st Floor",
+    "shop_number": "36",
+    "latitude": -17.83368,
+    "longitude": 31.04791,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "07:30",
+      "close": "17:30",
+      "sat": [
+        "08:00",
+        "14:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_22",
+    "name": "Demo Time and Gems",
+    "slug": "demo-time-and-gems",
+    "description": "DEMO SHOP (fictional, not a real business). Sells watches and jewellery and a few other items. All details are simulated.",
+    "category": "Watches and jewellery",
+    "phone": "+263 77 000 0022",
+    "whatsapp": "+263 77 000 0022",
+    "email": "demo-shop-22@example.com",
+    "building": "Demo Arcade 22",
+    "floor": "1st Floor",
+    "shop_number": "9",
+    "latitude": -17.8328,
+    "longitude": 31.05404,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "07:30",
+      "close": "17:30",
+      "sat": [
+        "08:00",
+        "14:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_23",
+    "name": "Demo Watch Gallery",
+    "slug": "demo-watch-gallery",
+    "description": "DEMO SHOP (fictional, not a real business). Sells watches and jewellery and a few other items. All details are simulated.",
+    "category": "Watches and jewellery",
+    "phone": "+263 77 000 0023",
+    "whatsapp": "+263 77 000 0023",
+    "email": "demo-shop-23@example.com",
+    "building": "Demo Arcade 23",
+    "floor": "2nd Floor",
+    "shop_number": "11",
+    "latitude": -17.8269,
+    "longitude": 31.04571,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "07:30",
+      "close": "17:30",
+      "sat": [
+        "08:00",
+        "14:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_24",
+    "name": "Demo Jewel Box",
+    "slug": "demo-jewel-box",
+    "description": "DEMO SHOP (fictional, not a real business). Sells watches and jewellery and a few other items. All details are simulated.",
+    "category": "Watches and jewellery",
+    "phone": "+263 77 000 0024",
+    "whatsapp": "+263 77 000 0024",
+    "email": "demo-shop-24@example.com",
+    "building": "Demo Arcade 24",
+    "floor": "1st Floor",
+    "shop_number": "11",
+    "latitude": -17.83032,
+    "longitude": 31.05711,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:00",
+      "close": "18:00",
+      "sat": null
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_25",
+    "name": "Demo Household Mart",
+    "slug": "demo-household-mart",
+    "description": "DEMO SHOP (fictional, not a real business). Sells household products and a few other items. All details are simulated.",
+    "category": "Household products",
+    "phone": "+263 77 000 0025",
+    "whatsapp": "+263 77 000 0025",
+    "email": "demo-shop-25@example.com",
+    "building": "Demo Arcade 25",
+    "floor": "2nd Floor",
+    "shop_number": "6",
+    "latitude": -17.83179,
+    "longitude": 31.05548,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "sat": [
+        "08:00",
+        "13:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_26",
+    "name": "Demo Cleaning Supplies",
+    "slug": "demo-cleaning-supplies",
+    "description": "DEMO SHOP (fictional, not a real business). Sells household products and a few other items. All details are simulated.",
+    "category": "Household products",
+    "phone": "+263 77 000 0026",
+    "whatsapp": "+263 77 000 0026",
+    "email": "demo-shop-26@example.com",
+    "building": "Demo Arcade 26",
+    "floor": "Ground Floor",
+    "shop_number": "1",
+    "latitude": -17.82883,
+    "longitude": 31.05114,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "sat": [
+        "08:00",
+        "13:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_27",
+    "name": "Demo Family Needs",
+    "slug": "demo-family-needs",
+    "description": "DEMO SHOP (fictional, not a real business). Sells household products and a few other items. All details are simulated.",
+    "category": "Household products",
+    "phone": "+263 77 000 0027",
+    "whatsapp": "+263 77 000 0027",
+    "email": "demo-shop-27@example.com",
+    "building": "Demo Arcade 27",
+    "floor": "1st Floor",
+    "shop_number": "27",
+    "latitude": -17.8265,
+    "longitude": 31.04922,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "sat": [
+        "08:00",
+        "13:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_28",
+    "name": "Demo Bags and More",
+    "slug": "demo-bags-and-more",
+    "description": "DEMO SHOP (fictional, not a real business). Sells accessories and a few other items. All details are simulated.",
+    "category": "Accessories",
+    "phone": "+263 77 000 0028",
+    "whatsapp": "+263 77 000 0028",
+    "email": "demo-shop-28@example.com",
+    "building": "Demo Arcade 28",
+    "floor": "1st Floor",
+    "shop_number": "27",
+    "latitude": -17.83002,
+    "longitude": 31.05576,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:00",
+      "close": "18:00",
+      "sat": null
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_29",
+    "name": "Demo Accessory Hub",
+    "slug": "demo-accessory-hub",
+    "description": "DEMO SHOP (fictional, not a real business). Sells accessories and a few other items. All details are simulated.",
+    "category": "Accessories",
+    "phone": "+263 77 000 0029",
+    "whatsapp": "+263 77 000 0029",
+    "email": "demo-shop-29@example.com",
+    "building": "Demo Arcade 29",
+    "floor": "Ground Floor",
+    "shop_number": "24",
+    "latitude": -17.82894,
+    "longitude": 31.04856,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:30",
+      "close": "17:00",
+      "sat": [
+        "09:00",
+        "13:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  },
+  {
+    "id": "demo_biz_30",
+    "name": "Demo Phone Add-ons",
+    "slug": "demo-phone-add-ons",
+    "description": "DEMO SHOP (fictional, not a real business). Sells accessories and a few other items. All details are simulated.",
+    "category": "Accessories",
+    "phone": "+263 77 000 0030",
+    "whatsapp": "+263 77 000 0030",
+    "email": "demo-shop-30@example.com",
+    "building": "Demo Arcade 30",
+    "floor": "Ground Floor",
+    "shop_number": "40",
+    "latitude": -17.82755,
+    "longitude": 31.05016,
+    "location_note": "Simulated demo location. Not a real address.",
+    "hours": {
+      "open": "08:30",
+      "close": "17:00",
+      "sat": [
+        "09:00",
+        "13:00"
+      ]
+    },
+    "status": "published",
+    "verification": "demo (fictional)",
+    "demo_data": true
+  }
+]

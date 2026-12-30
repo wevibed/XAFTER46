@@ -1,0 +1,11 @@
+{
+  "name": "harare-discovery",
+  "private": true,
+  "type": "module",
+  "description": "Helper commands for deploying Harare Discovery. The API is in worker/, the website in frontend/.",
+  "scripts": {
+    "preflight": "node tools/preflight.mjs",
+    "set-api": "node tools/set-api.mjs",
+    "check": "node tools/check-deploy.mjs"
+  }
+}

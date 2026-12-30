@@ -1,0 +1,6028 @@
+[
+  {
+    "id": "demo_prod_001",
+    "name": "Samsung Galaxy A15 128GB",
+    "brand": "Samsung",
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "description": "Samsung Galaxy A15 128GB. 6.5-inch display, 128GB storage, 50MP camera. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 165,
+    "specifications": {
+      "Key details": "6.5-inch display, 128GB storage, 50MP camera",
+      "Type": "Smartphones"
+    },
+    "aliases": [
+      "cellphone",
+      "mobile phone",
+      "phone"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_002",
+    "name": "Samsung Galaxy A05 64GB",
+    "brand": "Samsung",
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "description": "Samsung Galaxy A05 64GB. 6.7-inch display, 64GB storage. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 95,
+    "specifications": {
+      "Key details": "6.7-inch display, 64GB storage",
+      "Type": "Smartphones"
+    },
+    "aliases": [
+      "cellphone",
+      "mobile phone",
+      "phone"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_003",
+    "name": "Tecno Spark 20 128GB",
+    "brand": "Tecno",
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "description": "Tecno Spark 20 128GB. 6.56-inch display, 128GB storage. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 125,
+    "specifications": {
+      "Key details": "6.56-inch display, 128GB storage",
+      "Type": "Smartphones"
+    },
+    "aliases": [
+      "cellphone",
+      "mobile phone",
+      "phone"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_004",
+    "name": "Tecno Camon 20 256GB",
+    "brand": "Tecno",
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "description": "Tecno Camon 20 256GB. 6.67-inch AMOLED display, 256GB storage. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 195,
+    "specifications": {
+      "Key details": "6.67-inch AMOLED display, 256GB storage",
+      "Type": "Smartphones"
+    },
+    "aliases": [
+      "cellphone",
+      "mobile phone",
+      "phone"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_005",
+    "name": "Infinix Hot 40i 128GB",
+    "brand": "Infinix",
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "description": "Infinix Hot 40i 128GB. 6.56-inch display, 128GB storage. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 115,
+    "specifications": {
+      "Key details": "6.56-inch display, 128GB storage",
+      "Type": "Smartphones"
+    },
+    "aliases": [
+      "cellphone",
+      "mobile phone",
+      "phone"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_006",
+    "name": "Infinix Smart 8 64GB",
+    "brand": "Infinix",
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "description": "Infinix Smart 8 64GB. 6.6-inch display, 64GB storage. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 85,
+    "specifications": {
+      "Key details": "6.6-inch display, 64GB storage",
+      "Type": "Smartphones"
+    },
+    "aliases": [
+      "cellphone",
+      "mobile phone",
+      "phone"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_007",
+    "name": "Xiaomi Redmi 13C 128GB",
+    "brand": "Xiaomi",
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "description": "Xiaomi Redmi 13C 128GB. 6.74-inch display, 128GB storage. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 120,
+    "specifications": {
+      "Key details": "6.74-inch display, 128GB storage",
+      "Type": "Smartphones"
+    },
+    "aliases": [
+      "cellphone",
+      "mobile phone",
+      "phone"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_008",
+    "name": "Xiaomi Redmi Note 13 256GB",
+    "brand": "Xiaomi",
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "description": "Xiaomi Redmi Note 13 256GB. 6.67-inch AMOLED display, 256GB storage. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 215,
+    "specifications": {
+      "Key details": "6.67-inch AMOLED display, 256GB storage",
+      "Type": "Smartphones"
+    },
+    "aliases": [
+      "cellphone",
+      "mobile phone",
+      "phone"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_009",
+    "name": "Apple iPhone 13 128GB",
+    "brand": "Apple",
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "description": "Apple iPhone 13 128GB. 6.1-inch OLED display, 128GB storage. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 520,
+    "specifications": {
+      "Key details": "6.1-inch OLED display, 128GB storage",
+      "Type": "Smartphones"
+    },
+    "aliases": [
+      "cellphone",
+      "mobile phone",
+      "phone"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_010",
+    "name": "HP 15s Core i5 8GB 512GB Laptop",
+    "brand": "HP",
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "description": "HP 15s Core i5 8GB 512GB Laptop. 15.6-inch, Intel Core i5, 8GB RAM, 512GB SSD. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 520,
+    "specifications": {
+      "Key details": "15.6-inch, Intel Core i5, 8GB RAM, 512GB SSD",
+      "Type": "Laptops"
+    },
+    "aliases": [
+      "notebook",
+      "computer"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_011",
+    "name": "Lenovo IdeaPad 3 Core i3 8GB 256GB Laptop",
+    "brand": "Lenovo",
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "description": "Lenovo IdeaPad 3 Core i3 8GB 256GB Laptop. 15.6-inch, Intel Core i3, 8GB RAM, 256GB SSD. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 410,
+    "specifications": {
+      "Key details": "15.6-inch, Intel Core i3, 8GB RAM, 256GB SSD",
+      "Type": "Laptops"
+    },
+    "aliases": [
+      "notebook",
+      "computer"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_012",
+    "name": "Dell Inspiron 15 3520 Core i5 Laptop",
+    "brand": "Dell",
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "description": "Dell Inspiron 15 3520 Core i5 Laptop. 15.6-inch, Intel Core i5, 8GB RAM, 512GB SSD. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 560,
+    "specifications": {
+      "Key details": "15.6-inch, Intel Core i5, 8GB RAM, 512GB SSD",
+      "Type": "Laptops"
+    },
+    "aliases": [
+      "notebook",
+      "computer"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_013",
+    "name": "Acer Aspire 3 Ryzen 5 8GB 512GB Laptop",
+    "brand": "Acer",
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "description": "Acer Aspire 3 Ryzen 5 8GB 512GB Laptop. 15.6-inch, AMD Ryzen 5, 8GB RAM, 512GB SSD. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 480,
+    "specifications": {
+      "Key details": "15.6-inch, AMD Ryzen 5, 8GB RAM, 512GB SSD",
+      "Type": "Laptops"
+    },
+    "aliases": [
+      "notebook",
+      "computer"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_014",
+    "name": "JBL Flip 6 Bluetooth Speaker",
+    "brand": "JBL",
+    "category": "Electronics",
+    "subcategory": "Audio",
+    "description": "JBL Flip 6 Bluetooth Speaker. Portable, IP67 waterproof, 12 hours playtime. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 115,
+    "specifications": {
+      "Key details": "Portable, IP67 waterproof, 12 hours playtime",
+      "Type": "Audio"
+    },
+    "aliases": [
+      "bluetooth speaker"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_015",
+    "name": "JBL Tune 510BT Wireless Headphones",
+    "brand": "JBL",
+    "category": "Electronics",
+    "subcategory": "Audio",
+    "description": "JBL Tune 510BT Wireless Headphones. On-ear, Bluetooth, 40 hours battery. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 42,
+    "specifications": {
+      "Key details": "On-ear, Bluetooth, 40 hours battery",
+      "Type": "Audio"
+    },
+    "aliases": [
+      "headset"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_016",
+    "name": "Sony WH-CH520 Wireless Headphones",
+    "brand": "Sony",
+    "category": "Electronics",
+    "subcategory": "Audio",
+    "description": "Sony WH-CH520 Wireless Headphones. On-ear, Bluetooth, 50 hours battery. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 58,
+    "specifications": {
+      "Key details": "On-ear, Bluetooth, 50 hours battery",
+      "Type": "Audio"
+    },
+    "aliases": [
+      "headset"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_017",
+    "name": "Oraimo FreePods 4 Wireless Earbuds",
+    "brand": "Oraimo",
+    "category": "Electronics",
+    "subcategory": "Audio",
+    "description": "Oraimo FreePods 4 Wireless Earbuds. True wireless, noise cancelling. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 35,
+    "specifications": {
+      "Key details": "True wireless, noise cancelling",
+      "Type": "Audio"
+    },
+    "aliases": [
+      "earphones",
+      "earpods"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_018",
+    "name": "Hisense 43A6K 43 inch Smart TV",
+    "brand": "Hisense",
+    "category": "Electronics",
+    "subcategory": "Televisions",
+    "description": "Hisense 43A6K 43 inch Smart TV. 43-inch 4K UHD, smart TV. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 285,
+    "specifications": {
+      "Key details": "43-inch 4K UHD, smart TV",
+      "Type": "Televisions"
+    },
+    "aliases": [
+      "television",
+      "telly"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_019",
+    "name": "Samsung 32T5300 32 inch Smart TV",
+    "brand": "Samsung",
+    "category": "Electronics",
+    "subcategory": "Televisions",
+    "description": "Samsung 32T5300 32 inch Smart TV. 32-inch Full HD, smart TV. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 235,
+    "specifications": {
+      "Key details": "32-inch Full HD, smart TV",
+      "Type": "Televisions"
+    },
+    "aliases": [
+      "television",
+      "telly"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_020",
+    "name": "LG 43UR7300 43 inch Smart TV",
+    "brand": "LG",
+    "category": "Electronics",
+    "subcategory": "Televisions",
+    "description": "LG 43UR7300 43 inch Smart TV. 43-inch 4K UHD, smart TV. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 330,
+    "specifications": {
+      "Key details": "43-inch 4K UHD, smart TV",
+      "Type": "Televisions"
+    },
+    "aliases": [
+      "television",
+      "telly"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_021",
+    "name": "Samsung 980 500GB NVMe SSD",
+    "brand": "Samsung",
+    "category": "Electronics",
+    "subcategory": "Storage",
+    "description": "Samsung 980 500GB NVMe SSD. 500GB, M.2 NVMe. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 52,
+    "specifications": {
+      "Key details": "500GB, M.2 NVMe",
+      "Type": "Storage"
+    },
+    "aliases": [
+      "storage"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_022",
+    "name": "Kingston NV2 500GB NVMe SSD",
+    "brand": "Kingston",
+    "category": "Electronics",
+    "subcategory": "Storage",
+    "description": "Kingston NV2 500GB NVMe SSD. 500GB, M.2 NVMe. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 45,
+    "specifications": {
+      "Key details": "500GB, M.2 NVMe",
+      "Type": "Storage"
+    },
+    "aliases": [
+      "storage"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_023",
+    "name": "SanDisk Ultra 128GB USB Flash Drive",
+    "brand": "SanDisk",
+    "category": "Electronics",
+    "subcategory": "Storage",
+    "description": "SanDisk Ultra 128GB USB Flash Drive. 128GB, USB 3.0. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 16,
+    "specifications": {
+      "Key details": "128GB, USB 3.0",
+      "Type": "Storage"
+    },
+    "aliases": [
+      "storage"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_024",
+    "name": "Seagate Expansion 1TB Portable Hard Drive",
+    "brand": "Seagate",
+    "category": "Electronics",
+    "subcategory": "Storage",
+    "description": "Seagate Expansion 1TB Portable Hard Drive. 1TB, USB 3.0. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 68,
+    "specifications": {
+      "Key details": "1TB, USB 3.0",
+      "Type": "Storage"
+    },
+    "aliases": [
+      "storage"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_025",
+    "name": "TP-Link Archer C6 Wi-Fi Router",
+    "brand": "TP-Link",
+    "category": "Electronics",
+    "subcategory": "Networking",
+    "description": "TP-Link Archer C6 Wi-Fi Router. AC1200 dual band, 4 antennas. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 38,
+    "specifications": {
+      "Key details": "AC1200 dual band, 4 antennas",
+      "Type": "Networking"
+    },
+    "aliases": [
+      "wifi router",
+      "modem"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_026",
+    "name": "Anker PowerCore 20000mAh Power Bank",
+    "brand": "Anker",
+    "category": "Electronics",
+    "subcategory": "Power",
+    "description": "Anker PowerCore 20000mAh Power Bank. 20000mAh, fast charging. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 48,
+    "specifications": {
+      "Key details": "20000mAh, fast charging",
+      "Type": "Power"
+    },
+    "aliases": [
+      "powerbank",
+      "portable charger",
+      "power bank"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_027",
+    "name": "Oraimo Traveler 10000mAh Power Bank",
+    "brand": "Oraimo",
+    "category": "Electronics",
+    "subcategory": "Power",
+    "description": "Oraimo Traveler 10000mAh Power Bank. 10000mAh, dual USB output. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 19,
+    "specifications": {
+      "Key details": "10000mAh, dual USB output",
+      "Type": "Power"
+    },
+    "aliases": [
+      "powerbank",
+      "portable charger",
+      "power bank"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_028",
+    "name": "Logitech M171 Wireless Mouse",
+    "brand": "Logitech",
+    "category": "Electronics",
+    "subcategory": "Computer accessories",
+    "description": "Logitech M171 Wireless Mouse. Wireless, 2.4GHz USB receiver. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 14,
+    "specifications": {
+      "Key details": "Wireless, 2.4GHz USB receiver",
+      "Type": "Computer accessories"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_029",
+    "name": "Canon PIXMA G3411 Ink Tank Printer",
+    "brand": "Canon",
+    "category": "Electronics",
+    "subcategory": "Printers",
+    "description": "Canon PIXMA G3411 Ink Tank Printer. Wi-Fi, print, scan and copy. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 215,
+    "specifications": {
+      "Key details": "Wi-Fi, print, scan and copy",
+      "Type": "Printers"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_030",
+    "name": "Epson EcoTank L3250 Printer",
+    "brand": "Epson",
+    "category": "Electronics",
+    "subcategory": "Printers",
+    "description": "Epson EcoTank L3250 Printer. Wi-Fi, print, scan and copy. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 235,
+    "specifications": {
+      "Key details": "Wi-Fi, print, scan and copy",
+      "Type": "Printers"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_031",
+    "name": "Nike Dri-FIT Training T-Shirt Men",
+    "brand": "Nike",
+    "category": "Clothing",
+    "subcategory": "T-shirts",
+    "description": "Nike Dri-FIT Training T-Shirt Men. Moisture-wicking fabric, regular fit. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 28,
+    "specifications": {
+      "Key details": "Moisture-wicking fabric, regular fit",
+      "Type": "T-shirts"
+    },
+    "aliases": [
+      "tee shirt",
+      "tshirt"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_032",
+    "name": "Adidas Essentials 3-Stripes T-Shirt",
+    "brand": "Adidas",
+    "category": "Clothing",
+    "subcategory": "T-shirts",
+    "description": "Adidas Essentials 3-Stripes T-Shirt. Cotton jersey, regular fit. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 26,
+    "specifications": {
+      "Key details": "Cotton jersey, regular fit",
+      "Type": "T-shirts"
+    },
+    "aliases": [
+      "tee shirt",
+      "tshirt"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_033",
+    "name": "Puma Essentials Logo T-Shirt",
+    "brand": "Puma",
+    "category": "Clothing",
+    "subcategory": "T-shirts",
+    "description": "Puma Essentials Logo T-Shirt. Cotton, regular fit. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 22,
+    "specifications": {
+      "Key details": "Cotton, regular fit",
+      "Type": "T-shirts"
+    },
+    "aliases": [
+      "tee shirt",
+      "tshirt"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_034",
+    "name": "Fruit of the Loom Original Crew T-Shirt 3 Pack",
+    "brand": "Fruit of the Loom",
+    "category": "Clothing",
+    "subcategory": "T-shirts",
+    "description": "Fruit of the Loom Original Crew T-Shirt 3 Pack. 100% cotton, pack of 3. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 20,
+    "specifications": {
+      "Key details": "100% cotton, pack of 3",
+      "Type": "T-shirts"
+    },
+    "aliases": [
+      "tee shirt",
+      "tshirt"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_035",
+    "name": "Gildan Heavy Cotton T-Shirt",
+    "brand": "Gildan",
+    "category": "Clothing",
+    "subcategory": "T-shirts",
+    "description": "Gildan Heavy Cotton T-Shirt. Heavy cotton, unisex. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 9,
+    "specifications": {
+      "Key details": "Heavy cotton, unisex",
+      "Type": "T-shirts"
+    },
+    "aliases": [
+      "tee shirt",
+      "tshirt"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_036",
+    "name": "Under Armour Tech 2.0 Short Sleeve Shirt",
+    "brand": "Under Armour",
+    "category": "Clothing",
+    "subcategory": "T-shirts",
+    "description": "Under Armour Tech 2.0 Short Sleeve Shirt. Quick-dry fabric. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 27,
+    "specifications": {
+      "Key details": "Quick-dry fabric",
+      "Type": "T-shirts"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_037",
+    "name": "Levi's 501 Original Jeans Men",
+    "brand": "Levi's",
+    "category": "Clothing",
+    "subcategory": "Jeans",
+    "description": "Levi's 501 Original Jeans Men. Straight fit, button fly. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 65,
+    "specifications": {
+      "Key details": "Straight fit, button fly",
+      "Type": "Jeans"
+    },
+    "aliases": [
+      "denim"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_038",
+    "name": "Levi's 511 Slim Jeans Men",
+    "brand": "Levi's",
+    "category": "Clothing",
+    "subcategory": "Jeans",
+    "description": "Levi's 511 Slim Jeans Men. Slim fit, stretch denim. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 62,
+    "specifications": {
+      "Key details": "Slim fit, stretch denim",
+      "Type": "Jeans"
+    },
+    "aliases": [
+      "denim"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_039",
+    "name": "Wrangler Regular Fit Jeans Men",
+    "brand": "Wrangler",
+    "category": "Clothing",
+    "subcategory": "Jeans",
+    "description": "Wrangler Regular Fit Jeans Men. Regular fit denim. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 40,
+    "specifications": {
+      "Key details": "Regular fit denim",
+      "Type": "Jeans"
+    },
+    "aliases": [
+      "denim"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_040",
+    "name": "Lee Regular Straight Jeans Men",
+    "brand": "Lee",
+    "category": "Clothing",
+    "subcategory": "Jeans",
+    "description": "Lee Regular Straight Jeans Men. Regular straight fit denim. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 42,
+    "specifications": {
+      "Key details": "Regular straight fit denim",
+      "Type": "Jeans"
+    },
+    "aliases": [
+      "denim"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_041",
+    "name": "Nike Club Fleece Pullover Hoodie",
+    "brand": "Nike",
+    "category": "Clothing",
+    "subcategory": "Hoodies",
+    "description": "Nike Club Fleece Pullover Hoodie. Fleece, kangaroo pocket. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 55,
+    "specifications": {
+      "Key details": "Fleece, kangaroo pocket",
+      "Type": "Hoodies"
+    },
+    "aliases": [
+      "hoody",
+      "jersey"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_042",
+    "name": "Adidas Essentials Fleece Hoodie",
+    "brand": "Adidas",
+    "category": "Clothing",
+    "subcategory": "Hoodies",
+    "description": "Adidas Essentials Fleece Hoodie. Fleece, drawcord hood. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 52,
+    "specifications": {
+      "Key details": "Fleece, drawcord hood",
+      "Type": "Hoodies"
+    },
+    "aliases": [
+      "hoody",
+      "jersey"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_043",
+    "name": "Champion Reverse Weave Hoodie",
+    "brand": "Champion",
+    "category": "Clothing",
+    "subcategory": "Hoodies",
+    "description": "Champion Reverse Weave Hoodie. Heavy fleece, relaxed fit. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 58,
+    "specifications": {
+      "Key details": "Heavy fleece, relaxed fit",
+      "Type": "Hoodies"
+    },
+    "aliases": [
+      "hoody",
+      "jersey"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_044",
+    "name": "Puma Essentials Fleece Joggers",
+    "brand": "Puma",
+    "category": "Clothing",
+    "subcategory": "Trousers",
+    "description": "Puma Essentials Fleece Joggers. Fleece, tapered fit. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 40,
+    "specifications": {
+      "Key details": "Fleece, tapered fit",
+      "Type": "Trousers"
+    },
+    "aliases": [
+      "pants"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_045",
+    "name": "Nike Sportswear Tech Fleece Joggers",
+    "brand": "Nike",
+    "category": "Clothing",
+    "subcategory": "Trousers",
+    "description": "Nike Sportswear Tech Fleece Joggers. Lightweight fleece, tapered fit. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 70,
+    "specifications": {
+      "Key details": "Lightweight fleece, tapered fit",
+      "Type": "Trousers"
+    },
+    "aliases": [
+      "pants"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_046",
+    "name": "Adidas Tiro 23 Track Pants",
+    "brand": "Adidas",
+    "category": "Clothing",
+    "subcategory": "Trousers",
+    "description": "Adidas Tiro 23 Track Pants. Slim fit, zip ankles. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 38,
+    "specifications": {
+      "Key details": "Slim fit, zip ankles",
+      "Type": "Trousers"
+    },
+    "aliases": [
+      "joggers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_047",
+    "name": "Polo Ralph Lauren Classic Fit Polo Shirt",
+    "brand": "Polo Ralph Lauren",
+    "category": "Clothing",
+    "subcategory": "Polo shirts",
+    "description": "Polo Ralph Lauren Classic Fit Polo Shirt. Cotton mesh, embroidered logo. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 75,
+    "specifications": {
+      "Key details": "Cotton mesh, embroidered logo",
+      "Type": "Polo shirts"
+    },
+    "aliases": [
+      "golf shirt",
+      "collar shirt"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_048",
+    "name": "Lacoste Classic Fit L.12.12 Polo Shirt",
+    "brand": "Lacoste",
+    "category": "Clothing",
+    "subcategory": "Polo shirts",
+    "description": "Lacoste Classic Fit L.12.12 Polo Shirt. Petit pique cotton. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 85,
+    "specifications": {
+      "Key details": "Petit pique cotton",
+      "Type": "Polo shirts"
+    },
+    "aliases": [
+      "golf shirt",
+      "collar shirt"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_049",
+    "name": "Tommy Hilfiger Slim Fit Polo Shirt",
+    "brand": "Tommy Hilfiger",
+    "category": "Clothing",
+    "subcategory": "Polo shirts",
+    "description": "Tommy Hilfiger Slim Fit Polo Shirt. Cotton, slim fit. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 60,
+    "specifications": {
+      "Key details": "Cotton, slim fit",
+      "Type": "Polo shirts"
+    },
+    "aliases": [
+      "golf shirt",
+      "collar shirt"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_050",
+    "name": "Jockey Cotton Briefs 3 Pack Men",
+    "brand": "Jockey",
+    "category": "Clothing",
+    "subcategory": "Underwear",
+    "description": "Jockey Cotton Briefs 3 Pack Men. Cotton, pack of 3. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 14,
+    "specifications": {
+      "Key details": "Cotton, pack of 3",
+      "Type": "Underwear"
+    },
+    "aliases": [
+      "undies"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_051",
+    "name": "Hanes Boxer Briefs 3 Pack Men",
+    "brand": "Hanes",
+    "category": "Clothing",
+    "subcategory": "Underwear",
+    "description": "Hanes Boxer Briefs 3 Pack Men. Cotton blend, pack of 3. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 16,
+    "specifications": {
+      "Key details": "Cotton blend, pack of 3",
+      "Type": "Underwear"
+    },
+    "aliases": [
+      "undies"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_052",
+    "name": "Nike Dri-FIT Running Shorts",
+    "brand": "Nike",
+    "category": "Clothing",
+    "subcategory": "Shorts",
+    "description": "Nike Dri-FIT Running Shorts. Lightweight, built-in brief. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 30,
+    "specifications": {
+      "Key details": "Lightweight, built-in brief",
+      "Type": "Shorts"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_053",
+    "name": "Adidas Entrada 22 Training Shorts",
+    "brand": "Adidas",
+    "category": "Clothing",
+    "subcategory": "Shorts",
+    "description": "Adidas Entrada 22 Training Shorts. Recycled polyester. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 24,
+    "specifications": {
+      "Key details": "Recycled polyester",
+      "Type": "Shorts"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_054",
+    "name": "Columbia Switchback III Rain Jacket Men",
+    "brand": "Columbia",
+    "category": "Clothing",
+    "subcategory": "Jackets",
+    "description": "Columbia Switchback III Rain Jacket Men. Waterproof, packable hood. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 75,
+    "specifications": {
+      "Key details": "Waterproof, packable hood",
+      "Type": "Jackets"
+    },
+    "aliases": [
+      "coat"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_055",
+    "name": "The North Face Resolute Rain Jacket",
+    "brand": "The North Face",
+    "category": "Clothing",
+    "subcategory": "Jackets",
+    "description": "The North Face Resolute Rain Jacket. Waterproof, breathable. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 85,
+    "specifications": {
+      "Key details": "Waterproof, breathable",
+      "Type": "Jackets"
+    },
+    "aliases": [
+      "coat"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_056",
+    "name": "Uniqlo Ultra Light Down Jacket",
+    "brand": "Uniqlo",
+    "category": "Clothing",
+    "subcategory": "Jackets",
+    "description": "Uniqlo Ultra Light Down Jacket. Lightweight down, packable. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 75,
+    "specifications": {
+      "Key details": "Lightweight down, packable",
+      "Type": "Jackets"
+    },
+    "aliases": [
+      "coat"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_057",
+    "name": "Cotton On Women's Maxi Dress",
+    "brand": "Cotton On",
+    "category": "Clothing",
+    "subcategory": "Dresses",
+    "description": "Cotton On Women's Maxi Dress. Soft jersey, floor length. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 32,
+    "specifications": {
+      "Key details": "Soft jersey, floor length",
+      "Type": "Dresses"
+    },
+    "aliases": [
+      "gown"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_058",
+    "name": "H&M Women's Wrap Dress",
+    "brand": "H&M",
+    "category": "Clothing",
+    "subcategory": "Dresses",
+    "description": "H&M Women's Wrap Dress. Viscose, wrap front. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 38,
+    "specifications": {
+      "Key details": "Viscose, wrap front",
+      "Type": "Dresses"
+    },
+    "aliases": [
+      "gown"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_059",
+    "name": "Adidas Women's 3-Stripes Leggings",
+    "brand": "Adidas",
+    "category": "Clothing",
+    "subcategory": "Leggings",
+    "description": "Adidas Women's 3-Stripes Leggings. Stretch fabric, full length. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 32,
+    "specifications": {
+      "Key details": "Stretch fabric, full length",
+      "Type": "Leggings"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_060",
+    "name": "Nike One Women's High-Waisted Leggings",
+    "brand": "Nike",
+    "category": "Clothing",
+    "subcategory": "Leggings",
+    "description": "Nike One Women's High-Waisted Leggings. Stretch fabric, high waist. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 42,
+    "specifications": {
+      "Key details": "Stretch fabric, high waist",
+      "Type": "Leggings"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_061",
+    "name": "Nike Air Force 1 '07 Sneakers",
+    "brand": "Nike",
+    "category": "Shoes",
+    "subcategory": "Sneakers",
+    "description": "Nike Air Force 1 '07 Sneakers. Leather upper, cushioned sole. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 110,
+    "specifications": {
+      "Key details": "Leather upper, cushioned sole",
+      "Type": "Sneakers"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_062",
+    "name": "Nike Air Max 90 Sneakers",
+    "brand": "Nike",
+    "category": "Shoes",
+    "subcategory": "Sneakers",
+    "description": "Nike Air Max 90 Sneakers. Visible Air unit, leather and mesh. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 140,
+    "specifications": {
+      "Key details": "Visible Air unit, leather and mesh",
+      "Type": "Sneakers"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_063",
+    "name": "Nike Revolution 7 Running Shoes",
+    "brand": "Nike",
+    "category": "Shoes",
+    "subcategory": "Running shoes",
+    "description": "Nike Revolution 7 Running Shoes. Breathable mesh, foam midsole. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 65,
+    "specifications": {
+      "Key details": "Breathable mesh, foam midsole",
+      "Type": "Running shoes"
+    },
+    "aliases": [
+      "takkies",
+      "trainers",
+      "sneakers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_064",
+    "name": "Nike Downshifter 13 Running Shoes",
+    "brand": "Nike",
+    "category": "Shoes",
+    "subcategory": "Running shoes",
+    "description": "Nike Downshifter 13 Running Shoes. Mesh upper, lightweight. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 60,
+    "specifications": {
+      "Key details": "Mesh upper, lightweight",
+      "Type": "Running shoes"
+    },
+    "aliases": [
+      "takkies",
+      "trainers",
+      "sneakers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_065",
+    "name": "Nike Court Vision Low Sneakers",
+    "brand": "Nike",
+    "category": "Shoes",
+    "subcategory": "Sneakers",
+    "description": "Nike Court Vision Low Sneakers. Leather look upper, rubber sole. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 75,
+    "specifications": {
+      "Key details": "Leather look upper, rubber sole",
+      "Type": "Sneakers"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_066",
+    "name": "Adidas Stan Smith Sneakers",
+    "brand": "Adidas",
+    "category": "Shoes",
+    "subcategory": "Sneakers",
+    "description": "Adidas Stan Smith Sneakers. Leather upper, classic court style. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 90,
+    "specifications": {
+      "Key details": "Leather upper, classic court style",
+      "Type": "Sneakers"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_067",
+    "name": "Adidas Superstar Sneakers",
+    "brand": "Adidas",
+    "category": "Shoes",
+    "subcategory": "Sneakers",
+    "description": "Adidas Superstar Sneakers. Leather upper, shell toe. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 95,
+    "specifications": {
+      "Key details": "Leather upper, shell toe",
+      "Type": "Sneakers"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_068",
+    "name": "Adidas Runfalcon 3.0 Running Shoes",
+    "brand": "Adidas",
+    "category": "Shoes",
+    "subcategory": "Running shoes",
+    "description": "Adidas Runfalcon 3.0 Running Shoes. Mesh upper, cushioned midsole. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 55,
+    "specifications": {
+      "Key details": "Mesh upper, cushioned midsole",
+      "Type": "Running shoes"
+    },
+    "aliases": [
+      "takkies",
+      "trainers",
+      "sneakers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_069",
+    "name": "Adidas Duramo SL Running Shoes",
+    "brand": "Adidas",
+    "category": "Shoes",
+    "subcategory": "Running shoes",
+    "description": "Adidas Duramo SL Running Shoes. Lightweight mesh, EVA midsole. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 60,
+    "specifications": {
+      "Key details": "Lightweight mesh, EVA midsole",
+      "Type": "Running shoes"
+    },
+    "aliases": [
+      "takkies",
+      "trainers",
+      "sneakers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_070",
+    "name": "Adidas Samba OG Sneakers",
+    "brand": "Adidas",
+    "category": "Shoes",
+    "subcategory": "Sneakers",
+    "description": "Adidas Samba OG Sneakers. Leather upper, suede overlays. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 100,
+    "specifications": {
+      "Key details": "Leather upper, suede overlays",
+      "Type": "Sneakers"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_071",
+    "name": "Puma Softride Enzo Evo Running Shoes",
+    "brand": "Puma",
+    "category": "Shoes",
+    "subcategory": "Running shoes",
+    "description": "Puma Softride Enzo Evo Running Shoes. Soft foam, mesh upper. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 50,
+    "specifications": {
+      "Key details": "Soft foam, mesh upper",
+      "Type": "Running shoes"
+    },
+    "aliases": [
+      "takkies",
+      "trainers",
+      "sneakers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_072",
+    "name": "Puma Smash v2 Sneakers",
+    "brand": "Puma",
+    "category": "Shoes",
+    "subcategory": "Sneakers",
+    "description": "Puma Smash v2 Sneakers. Synthetic leather, court style. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 45,
+    "specifications": {
+      "Key details": "Synthetic leather, court style",
+      "Type": "Sneakers"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_073",
+    "name": "Puma RS-X Sneakers",
+    "brand": "Puma",
+    "category": "Shoes",
+    "subcategory": "Sneakers",
+    "description": "Puma RS-X Sneakers. Chunky sole, mesh and leather. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 105,
+    "specifications": {
+      "Key details": "Chunky sole, mesh and leather",
+      "Type": "Sneakers"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_074",
+    "name": "New Balance 574 Sneakers",
+    "brand": "New Balance",
+    "category": "Shoes",
+    "subcategory": "Sneakers",
+    "description": "New Balance 574 Sneakers. Suede and mesh, ENCAP midsole. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 85,
+    "specifications": {
+      "Key details": "Suede and mesh, ENCAP midsole",
+      "Type": "Sneakers"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_075",
+    "name": "New Balance 530 Sneakers",
+    "brand": "New Balance",
+    "category": "Shoes",
+    "subcategory": "Sneakers",
+    "description": "New Balance 530 Sneakers. Mesh upper, ABZORB cushioning. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 100,
+    "specifications": {
+      "Key details": "Mesh upper, ABZORB cushioning",
+      "Type": "Sneakers"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_076",
+    "name": "Converse Chuck Taylor All Star High Top",
+    "brand": "Converse",
+    "category": "Shoes",
+    "subcategory": "Sneakers",
+    "description": "Converse Chuck Taylor All Star High Top. Canvas upper, rubber toe cap. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 65,
+    "specifications": {
+      "Key details": "Canvas upper, rubber toe cap",
+      "Type": "Sneakers"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_077",
+    "name": "Converse Chuck Taylor All Star Low Top",
+    "brand": "Converse",
+    "category": "Shoes",
+    "subcategory": "Sneakers",
+    "description": "Converse Chuck Taylor All Star Low Top. Canvas upper, rubber toe cap. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 60,
+    "specifications": {
+      "Key details": "Canvas upper, rubber toe cap",
+      "Type": "Sneakers"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_078",
+    "name": "Vans Old Skool Sneakers",
+    "brand": "Vans",
+    "category": "Shoes",
+    "subcategory": "Sneakers",
+    "description": "Vans Old Skool Sneakers. Suede and canvas, waffle sole. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 70,
+    "specifications": {
+      "Key details": "Suede and canvas, waffle sole",
+      "Type": "Sneakers"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_079",
+    "name": "Vans Authentic Sneakers",
+    "brand": "Vans",
+    "category": "Shoes",
+    "subcategory": "Sneakers",
+    "description": "Vans Authentic Sneakers. Canvas upper, vulcanised sole. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 60,
+    "specifications": {
+      "Key details": "Canvas upper, vulcanised sole",
+      "Type": "Sneakers"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_080",
+    "name": "Skechers Go Walk 6 Walking Shoes",
+    "brand": "Skechers",
+    "category": "Shoes",
+    "subcategory": "Walking shoes",
+    "description": "Skechers Go Walk 6 Walking Shoes. Lightweight, flexible sole. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 70,
+    "specifications": {
+      "Key details": "Lightweight, flexible sole",
+      "Type": "Walking shoes"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_081",
+    "name": "Skechers Summits Training Shoes",
+    "brand": "Skechers",
+    "category": "Shoes",
+    "subcategory": "Walking shoes",
+    "description": "Skechers Summits Training Shoes. Mesh upper, cushioned insole. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 60,
+    "specifications": {
+      "Key details": "Mesh upper, cushioned insole",
+      "Type": "Walking shoes"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_082",
+    "name": "Reebok Classic Leather Sneakers",
+    "brand": "Reebok",
+    "category": "Shoes",
+    "subcategory": "Sneakers",
+    "description": "Reebok Classic Leather Sneakers. Leather upper, EVA midsole. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 75,
+    "specifications": {
+      "Key details": "Leather upper, EVA midsole",
+      "Type": "Sneakers"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_083",
+    "name": "Reebok Nano X3 Training Shoes",
+    "brand": "Reebok",
+    "category": "Shoes",
+    "subcategory": "Training shoes",
+    "description": "Reebok Nano X3 Training Shoes. Flexweave upper, stable heel. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 80,
+    "specifications": {
+      "Key details": "Flexweave upper, stable heel",
+      "Type": "Training shoes"
+    },
+    "aliases": [
+      "takkies",
+      "trainers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_084",
+    "name": "Crocs Classic Clog",
+    "brand": "Crocs",
+    "category": "Shoes",
+    "subcategory": "Sandals and slides",
+    "description": "Crocs Classic Clog. Lightweight, ventilated. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 40,
+    "specifications": {
+      "Key details": "Lightweight, ventilated",
+      "Type": "Sandals and slides"
+    },
+    "aliases": [
+      "slippers",
+      "sandals"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_085",
+    "name": "Crocs Classic Slide",
+    "brand": "Crocs",
+    "category": "Shoes",
+    "subcategory": "Sandals and slides",
+    "description": "Crocs Classic Slide. Lightweight, one piece. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 28,
+    "specifications": {
+      "Key details": "Lightweight, one piece",
+      "Type": "Sandals and slides"
+    },
+    "aliases": [
+      "slippers",
+      "sandals"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_086",
+    "name": "Bata Men's Leather School Shoes Black",
+    "brand": "Bata",
+    "category": "Shoes",
+    "subcategory": "School shoes",
+    "description": "Bata Men's Leather School Shoes Black. Leather, lace-up, black. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 28,
+    "specifications": {
+      "Key details": "Leather, lace-up, black",
+      "Type": "School shoes"
+    },
+    "aliases": [
+      "school shoes"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_087",
+    "name": "Clarks Desert Boot Suede",
+    "brand": "Clarks",
+    "category": "Shoes",
+    "subcategory": "Boots",
+    "description": "Clarks Desert Boot Suede. Suede upper, crepe sole. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 105,
+    "specifications": {
+      "Key details": "Suede upper, crepe sole",
+      "Type": "Boots"
+    },
+    "aliases": [
+      "boots"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_088",
+    "name": "Timberland 6-Inch Premium Waterproof Boot",
+    "brand": "Timberland",
+    "category": "Shoes",
+    "subcategory": "Boots",
+    "description": "Timberland 6-Inch Premium Waterproof Boot. Waterproof leather. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 150,
+    "specifications": {
+      "Key details": "Waterproof leather",
+      "Type": "Boots"
+    },
+    "aliases": [
+      "boots"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_089",
+    "name": "Caterpillar Colorado Boot",
+    "brand": "Caterpillar",
+    "category": "Shoes",
+    "subcategory": "Boots",
+    "description": "Caterpillar Colorado Boot. Leather work boot. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 95,
+    "specifications": {
+      "Key details": "Leather work boot",
+      "Type": "Boots"
+    },
+    "aliases": [
+      "boots"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_090",
+    "name": "Havaianas Slim Flip Flops",
+    "brand": "Havaianas",
+    "category": "Shoes",
+    "subcategory": "Sandals and slides",
+    "description": "Havaianas Slim Flip Flops. Rubber sole, slim strap. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 18,
+    "specifications": {
+      "Key details": "Rubber sole, slim strap",
+      "Type": "Sandals and slides"
+    },
+    "aliases": [
+      "slippers",
+      "sandals"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_091",
+    "name": "Hisense 230L Double Door Fridge Freezer",
+    "brand": "Hisense",
+    "category": "Home appliances",
+    "subcategory": "Fridges and freezers",
+    "description": "Hisense 230L Double Door Fridge Freezer. 230 litres, frost free. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 340,
+    "specifications": {
+      "Key details": "230 litres, frost free",
+      "Type": "Fridges and freezers"
+    },
+    "aliases": [
+      "refrigerator"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_092",
+    "name": "Defy 270L Fridge Freezer",
+    "brand": "Defy",
+    "category": "Home appliances",
+    "subcategory": "Fridges and freezers",
+    "description": "Defy 270L Fridge Freezer. 270 litres, energy efficient. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 380,
+    "specifications": {
+      "Key details": "270 litres, energy efficient",
+      "Type": "Fridges and freezers"
+    },
+    "aliases": [
+      "refrigerator"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_093",
+    "name": "LG 260L Top Freezer Fridge",
+    "brand": "LG",
+    "category": "Home appliances",
+    "subcategory": "Fridges and freezers",
+    "description": "LG 260L Top Freezer Fridge. 260 litres, inverter compressor. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 450,
+    "specifications": {
+      "Key details": "260 litres, inverter compressor",
+      "Type": "Fridges and freezers"
+    },
+    "aliases": [
+      "refrigerator"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_094",
+    "name": "Samsung 300L Double Door Fridge",
+    "brand": "Samsung",
+    "category": "Home appliances",
+    "subcategory": "Fridges and freezers",
+    "description": "Samsung 300L Double Door Fridge. 300 litres, digital inverter. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 520,
+    "specifications": {
+      "Key details": "300 litres, digital inverter",
+      "Type": "Fridges and freezers"
+    },
+    "aliases": [
+      "refrigerator"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_095",
+    "name": "Defy 200L Chest Freezer",
+    "brand": "Defy",
+    "category": "Home appliances",
+    "subcategory": "Fridges and freezers",
+    "description": "Defy 200L Chest Freezer. 200 litres, lockable lid. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 280,
+    "specifications": {
+      "Key details": "200 litres, lockable lid",
+      "Type": "Fridges and freezers"
+    },
+    "aliases": [
+      "refrigerator",
+      "fridge"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_096",
+    "name": "Hisense 142L Chest Freezer",
+    "brand": "Hisense",
+    "category": "Home appliances",
+    "subcategory": "Fridges and freezers",
+    "description": "Hisense 142L Chest Freezer. 142 litres, lockable lid. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 240,
+    "specifications": {
+      "Key details": "142 litres, lockable lid",
+      "Type": "Fridges and freezers"
+    },
+    "aliases": [
+      "refrigerator",
+      "fridge"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_097",
+    "name": "LG 7kg Top Load Washing Machine",
+    "brand": "LG",
+    "category": "Home appliances",
+    "subcategory": "Washing machines",
+    "description": "LG 7kg Top Load Washing Machine. 7kg capacity, top load. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 360,
+    "specifications": {
+      "Key details": "7kg capacity, top load",
+      "Type": "Washing machines"
+    },
+    "aliases": [
+      "washer",
+      "washing machine"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_098",
+    "name": "Hisense 7kg Top Load Washing Machine",
+    "brand": "Hisense",
+    "category": "Home appliances",
+    "subcategory": "Washing machines",
+    "description": "Hisense 7kg Top Load Washing Machine. 7kg capacity, top load. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 300,
+    "specifications": {
+      "Key details": "7kg capacity, top load",
+      "Type": "Washing machines"
+    },
+    "aliases": [
+      "washer",
+      "washing machine"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_099",
+    "name": "Samsung 8kg Front Load Washing Machine",
+    "brand": "Samsung",
+    "category": "Home appliances",
+    "subcategory": "Washing machines",
+    "description": "Samsung 8kg Front Load Washing Machine. 8kg capacity, front load. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 480,
+    "specifications": {
+      "Key details": "8kg capacity, front load",
+      "Type": "Washing machines"
+    },
+    "aliases": [
+      "washer",
+      "washing machine"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_100",
+    "name": "Defy 4 Plate Electric Stove with Oven",
+    "brand": "Defy",
+    "category": "Home appliances",
+    "subcategory": "Cookers",
+    "description": "Defy 4 Plate Electric Stove with Oven. 4 plates, electric oven. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 330,
+    "specifications": {
+      "Key details": "4 plates, electric oven",
+      "Type": "Cookers"
+    },
+    "aliases": [
+      "cooker"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_101",
+    "name": "Mellerware 2 Plate Hot Plate",
+    "brand": "Mellerware",
+    "category": "Home appliances",
+    "subcategory": "Cookers",
+    "description": "Mellerware 2 Plate Hot Plate. 2 plates, electric. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 28,
+    "specifications": {
+      "Key details": "2 plates, electric",
+      "Type": "Cookers"
+    },
+    "aliases": [
+      "stove",
+      "cooker"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_102",
+    "name": "Russell Hobbs Electric Kettle 1.7L",
+    "brand": "Russell Hobbs",
+    "category": "Home appliances",
+    "subcategory": "Small appliances",
+    "description": "Russell Hobbs Electric Kettle 1.7L. 1.7 litres, 2200W. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 28,
+    "specifications": {
+      "Key details": "1.7 litres, 2200W",
+      "Type": "Small appliances"
+    },
+    "aliases": [
+      "electric kettle"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_103",
+    "name": "Kenwood Stainless Steel Kettle 1.7L",
+    "brand": "Kenwood",
+    "category": "Home appliances",
+    "subcategory": "Small appliances",
+    "description": "Kenwood Stainless Steel Kettle 1.7L. 1.7 litres, stainless steel. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 30,
+    "specifications": {
+      "Key details": "1.7 litres, stainless steel",
+      "Type": "Small appliances"
+    },
+    "aliases": [
+      "electric kettle"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_104",
+    "name": "Philips Daily Collection Air Fryer 4.1L",
+    "brand": "Philips",
+    "category": "Home appliances",
+    "subcategory": "Small appliances",
+    "description": "Philips Daily Collection Air Fryer 4.1L. 4.1 litres, 1500W. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 95,
+    "specifications": {
+      "Key details": "4.1 litres, 1500W",
+      "Type": "Small appliances"
+    },
+    "aliases": [
+      "airfryer"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_105",
+    "name": "Ninja Air Fryer 3.8L",
+    "brand": "Ninja",
+    "category": "Home appliances",
+    "subcategory": "Small appliances",
+    "description": "Ninja Air Fryer 3.8L. 3.8 litres, 1550W. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 110,
+    "specifications": {
+      "Key details": "3.8 litres, 1550W",
+      "Type": "Small appliances"
+    },
+    "aliases": [
+      "airfryer"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_106",
+    "name": "Philips 350W Blender",
+    "brand": "Philips",
+    "category": "Home appliances",
+    "subcategory": "Small appliances",
+    "description": "Philips 350W Blender. 350W, 1.5 litre jug. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 40,
+    "specifications": {
+      "Key details": "350W, 1.5 litre jug",
+      "Type": "Small appliances"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_107",
+    "name": "Kenwood Blender 1.5L",
+    "brand": "Kenwood",
+    "category": "Home appliances",
+    "subcategory": "Small appliances",
+    "description": "Kenwood Blender 1.5L. 1.5 litre jug, 500W. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 55,
+    "specifications": {
+      "Key details": "1.5 litre jug, 500W",
+      "Type": "Small appliances"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_108",
+    "name": "Binatone 20L Microwave Oven",
+    "brand": "Binatone",
+    "category": "Home appliances",
+    "subcategory": "Microwaves",
+    "description": "Binatone 20L Microwave Oven. 20 litres, 700W. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 85,
+    "specifications": {
+      "Key details": "20 litres, 700W",
+      "Type": "Microwaves"
+    },
+    "aliases": [
+      "microwave oven"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_109",
+    "name": "Samsung 23L Microwave Oven",
+    "brand": "Samsung",
+    "category": "Home appliances",
+    "subcategory": "Microwaves",
+    "description": "Samsung 23L Microwave Oven. 23 litres, 800W. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 100,
+    "specifications": {
+      "Key details": "23 litres, 800W",
+      "Type": "Microwaves"
+    },
+    "aliases": [
+      "microwave oven"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_110",
+    "name": "LG 20L Microwave Oven",
+    "brand": "LG",
+    "category": "Home appliances",
+    "subcategory": "Microwaves",
+    "description": "LG 20L Microwave Oven. 20 litres, 700W. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 95,
+    "specifications": {
+      "Key details": "20 litres, 700W",
+      "Type": "Microwaves"
+    },
+    "aliases": [
+      "microwave oven"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_111",
+    "name": "Mellerware Rice Cooker 1.8L",
+    "brand": "Mellerware",
+    "category": "Home appliances",
+    "subcategory": "Small appliances",
+    "description": "Mellerware Rice Cooker 1.8L. 1.8 litres, keep warm. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 35,
+    "specifications": {
+      "Key details": "1.8 litres, keep warm",
+      "Type": "Small appliances"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_112",
+    "name": "Panasonic Rice Cooker 1.8L",
+    "brand": "Panasonic",
+    "category": "Home appliances",
+    "subcategory": "Small appliances",
+    "description": "Panasonic Rice Cooker 1.8L. 1.8 litres, non-stick pot. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 55,
+    "specifications": {
+      "Key details": "1.8 litres, non-stick pot",
+      "Type": "Small appliances"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_113",
+    "name": "Philips Steam Iron 2000W",
+    "brand": "Philips",
+    "category": "Home appliances",
+    "subcategory": "Irons",
+    "description": "Philips Steam Iron 2000W. 2000W, steam burst. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 35,
+    "specifications": {
+      "Key details": "2000W, steam burst",
+      "Type": "Irons"
+    },
+    "aliases": [
+      "clothes iron"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_114",
+    "name": "Russell Hobbs Steam Iron 2400W",
+    "brand": "Russell Hobbs",
+    "category": "Home appliances",
+    "subcategory": "Irons",
+    "description": "Russell Hobbs Steam Iron 2400W. 2400W, non-stick soleplate. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 30,
+    "specifications": {
+      "Key details": "2400W, non-stick soleplate",
+      "Type": "Irons"
+    },
+    "aliases": [
+      "clothes iron"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_115",
+    "name": "Mellerware Stand Fan 16 inch",
+    "brand": "Mellerware",
+    "category": "Home appliances",
+    "subcategory": "Fans and heaters",
+    "description": "Mellerware Stand Fan 16 inch. 16 inch, 3 speeds. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 35,
+    "specifications": {
+      "Key details": "16 inch, 3 speeds",
+      "Type": "Fans and heaters"
+    },
+    "aliases": [
+      "heater"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_116",
+    "name": "Goldair 9 Fin Oil Heater",
+    "brand": "Goldair",
+    "category": "Home appliances",
+    "subcategory": "Fans and heaters",
+    "description": "Goldair 9 Fin Oil Heater. 9 fins, thermostat. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 55,
+    "specifications": {
+      "Key details": "9 fins, thermostat",
+      "Type": "Fans and heaters"
+    },
+    "aliases": [
+      "fan"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_117",
+    "name": "Hisense Hot and Cold Water Dispenser",
+    "brand": "Hisense",
+    "category": "Home appliances",
+    "subcategory": "Small appliances",
+    "description": "Hisense Hot and Cold Water Dispenser. Hot and cold, floor standing. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 130,
+    "specifications": {
+      "Key details": "Hot and cold, floor standing",
+      "Type": "Small appliances"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_118",
+    "name": "Midea 12000 BTU Split Air Conditioner",
+    "brand": "Midea",
+    "category": "Home appliances",
+    "subcategory": "Air conditioners",
+    "description": "Midea 12000 BTU Split Air Conditioner. 12000 BTU, split unit. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 380,
+    "specifications": {
+      "Key details": "12000 BTU, split unit",
+      "Type": "Air conditioners"
+    },
+    "aliases": [
+      "aircon",
+      "ac"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_119",
+    "name": "Philips PowerPro 2000W Vacuum Cleaner",
+    "brand": "Philips",
+    "category": "Home appliances",
+    "subcategory": "Vacuum cleaners",
+    "description": "Philips PowerPro 2000W Vacuum Cleaner. 2000W, bagless. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 110,
+    "specifications": {
+      "Key details": "2000W, bagless",
+      "Type": "Vacuum cleaners"
+    },
+    "aliases": [
+      "hoover"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_120",
+    "name": "Black+Decker Dustbuster Handheld Vacuum",
+    "brand": "Black+Decker",
+    "category": "Home appliances",
+    "subcategory": "Vacuum cleaners",
+    "description": "Black+Decker Dustbuster Handheld Vacuum. Cordless, handheld. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 65,
+    "specifications": {
+      "Key details": "Cordless, handheld",
+      "Type": "Vacuum cleaners"
+    },
+    "aliases": [
+      "hoover"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_121",
+    "name": "Bosch GSB 550 Impact Drill",
+    "brand": "Bosch",
+    "category": "Hardware",
+    "subcategory": "Power tools",
+    "description": "Bosch GSB 550 Impact Drill. 550W, impact function. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 55,
+    "specifications": {
+      "Key details": "550W, impact function",
+      "Type": "Power tools"
+    },
+    "aliases": [
+      "power tool",
+      "power drill"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_122",
+    "name": "Bosch GWS 7-115 Angle Grinder",
+    "brand": "Bosch",
+    "category": "Hardware",
+    "subcategory": "Power tools",
+    "description": "Bosch GWS 7-115 Angle Grinder. 720W, 115mm disc. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 70,
+    "specifications": {
+      "Key details": "720W, 115mm disc",
+      "Type": "Power tools"
+    },
+    "aliases": [
+      "power tool"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_123",
+    "name": "Makita HP1630 Hammer Drill",
+    "brand": "Makita",
+    "category": "Hardware",
+    "subcategory": "Power tools",
+    "description": "Makita HP1630 Hammer Drill. 710W, 16mm chuck. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 85,
+    "specifications": {
+      "Key details": "710W, 16mm chuck",
+      "Type": "Power tools"
+    },
+    "aliases": [
+      "power tool",
+      "power drill"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_124",
+    "name": "Makita 9557HN Angle Grinder",
+    "brand": "Makita",
+    "category": "Hardware",
+    "subcategory": "Power tools",
+    "description": "Makita 9557HN Angle Grinder. 840W, 115mm disc. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 60,
+    "specifications": {
+      "Key details": "840W, 115mm disc",
+      "Type": "Power tools"
+    },
+    "aliases": [
+      "power tool"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_125",
+    "name": "DeWalt DCD771 18V Cordless Drill",
+    "brand": "DeWalt",
+    "category": "Hardware",
+    "subcategory": "Power tools",
+    "description": "DeWalt DCD771 18V Cordless Drill. 18V, 2 speed. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 140,
+    "specifications": {
+      "Key details": "18V, 2 speed",
+      "Type": "Power tools"
+    },
+    "aliases": [
+      "power tool",
+      "power drill"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_126",
+    "name": "Black+Decker 500W Hammer Drill",
+    "brand": "Black+Decker",
+    "category": "Hardware",
+    "subcategory": "Power tools",
+    "description": "Black+Decker 500W Hammer Drill. 500W, variable speed. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 45,
+    "specifications": {
+      "Key details": "500W, variable speed",
+      "Type": "Power tools"
+    },
+    "aliases": [
+      "power tool",
+      "power drill"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_127",
+    "name": "Ryobi 18V ONE+ Cordless Drill",
+    "brand": "Ryobi",
+    "category": "Hardware",
+    "subcategory": "Power tools",
+    "description": "Ryobi 18V ONE+ Cordless Drill. 18V, 24 position clutch. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 95,
+    "specifications": {
+      "Key details": "18V, 24 position clutch",
+      "Type": "Power tools"
+    },
+    "aliases": [
+      "power tool",
+      "power drill"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_128",
+    "name": "Makita DHP482 18V Cordless Combi Drill",
+    "brand": "Makita",
+    "category": "Hardware",
+    "subcategory": "Power tools",
+    "description": "Makita DHP482 18V Cordless Combi Drill. 18V LXT, brushless. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 145,
+    "specifications": {
+      "Key details": "18V LXT, brushless",
+      "Type": "Power tools"
+    },
+    "aliases": [
+      "power tool",
+      "power drill"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_129",
+    "name": "Bosch GST 650 Professional Jigsaw",
+    "brand": "Bosch",
+    "category": "Hardware",
+    "subcategory": "Power tools",
+    "description": "Bosch GST 650 Professional Jigsaw. 650W, pendulum action. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 75,
+    "specifications": {
+      "Key details": "650W, pendulum action",
+      "Type": "Power tools"
+    },
+    "aliases": [
+      "power tool"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_130",
+    "name": "Stanley 5m Tape Measure",
+    "brand": "Stanley",
+    "category": "Hardware",
+    "subcategory": "Hand tools",
+    "description": "Stanley 5m Tape Measure. 5 metre, metric and imperial. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 6,
+    "specifications": {
+      "Key details": "5 metre, metric and imperial",
+      "Type": "Hand tools"
+    },
+    "aliases": [
+      "hand tool"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_131",
+    "name": "Stanley FatMax 16oz Claw Hammer",
+    "brand": "Stanley",
+    "category": "Hardware",
+    "subcategory": "Hand tools",
+    "description": "Stanley FatMax 16oz Claw Hammer. 16 oz, anti-vibe handle. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 18,
+    "specifications": {
+      "Key details": "16 oz, anti-vibe handle",
+      "Type": "Hand tools"
+    },
+    "aliases": [
+      "hand tool"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_132",
+    "name": "Stanley 6 Piece Screwdriver Set",
+    "brand": "Stanley",
+    "category": "Hardware",
+    "subcategory": "Hand tools",
+    "description": "Stanley 6 Piece Screwdriver Set. Flat and Phillips heads. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 14,
+    "specifications": {
+      "Key details": "Flat and Phillips heads",
+      "Type": "Hand tools"
+    },
+    "aliases": [
+      "hand tool"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_133",
+    "name": "Tork Craft 24 Piece Socket Set",
+    "brand": "Tork Craft",
+    "category": "Hardware",
+    "subcategory": "Hand tools",
+    "description": "Tork Craft 24 Piece Socket Set. 1/2 inch drive. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 30,
+    "specifications": {
+      "Key details": "1/2 inch drive",
+      "Type": "Hand tools"
+    },
+    "aliases": [
+      "hand tool"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_134",
+    "name": "Bosch 100 Piece Drill Bit Set",
+    "brand": "Bosch",
+    "category": "Hardware",
+    "subcategory": "Hand tools",
+    "description": "Bosch 100 Piece Drill Bit Set. Metal, wood and masonry bits. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 25,
+    "specifications": {
+      "Key details": "Metal, wood and masonry bits",
+      "Type": "Hand tools"
+    },
+    "aliases": [
+      "hand tool",
+      "power drill"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_135",
+    "name": "Irwin 10 inch Combination Pliers",
+    "brand": "Irwin",
+    "category": "Hardware",
+    "subcategory": "Hand tools",
+    "description": "Irwin 10 inch Combination Pliers. 10 inch, insulated grips. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 12,
+    "specifications": {
+      "Key details": "10 inch, insulated grips",
+      "Type": "Hand tools"
+    },
+    "aliases": [
+      "hand tool"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_136",
+    "name": "Stanley 10 inch Adjustable Wrench",
+    "brand": "Stanley",
+    "category": "Hardware",
+    "subcategory": "Hand tools",
+    "description": "Stanley 10 inch Adjustable Wrench. 10 inch, chrome finish. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 12,
+    "specifications": {
+      "Key details": "10 inch, chrome finish",
+      "Type": "Hand tools"
+    },
+    "aliases": [
+      "hand tool"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_137",
+    "name": "Bosch GLM 30 Laser Distance Measure",
+    "brand": "Bosch",
+    "category": "Hardware",
+    "subcategory": "Hand tools",
+    "description": "Bosch GLM 30 Laser Distance Measure. Up to 30 metres. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 85,
+    "specifications": {
+      "Key details": "Up to 30 metres",
+      "Type": "Hand tools"
+    },
+    "aliases": [
+      "hand tool"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_138",
+    "name": "Stanley FatMax Utility Knife",
+    "brand": "Stanley",
+    "category": "Hardware",
+    "subcategory": "Hand tools",
+    "description": "Stanley FatMax Utility Knife. Retractable blade. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 9,
+    "specifications": {
+      "Key details": "Retractable blade",
+      "Type": "Hand tools"
+    },
+    "aliases": [
+      "hand tool"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_139",
+    "name": "Dulux Weatherguard Exterior Paint White 5L",
+    "brand": "Dulux",
+    "category": "Hardware",
+    "subcategory": "Paint",
+    "description": "Dulux Weatherguard Exterior Paint White 5L. 5 litres, exterior, white. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 38,
+    "specifications": {
+      "Key details": "5 litres, exterior, white",
+      "Type": "Paint"
+    },
+    "aliases": [
+      "wall paint"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_140",
+    "name": "Dulux Interior Wall Paint White 20L",
+    "brand": "Dulux",
+    "category": "Hardware",
+    "subcategory": "Paint",
+    "description": "Dulux Interior Wall Paint White 20L. 20 litres, interior, white. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 85,
+    "specifications": {
+      "Key details": "20 litres, interior, white",
+      "Type": "Paint"
+    },
+    "aliases": [
+      "wall paint"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_141",
+    "name": "Plascon Double Velvet Interior Paint 5L",
+    "brand": "Plascon",
+    "category": "Hardware",
+    "subcategory": "Paint",
+    "description": "Plascon Double Velvet Interior Paint 5L. 5 litres, interior, velvet finish. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 45,
+    "specifications": {
+      "Key details": "5 litres, interior, velvet finish",
+      "Type": "Paint"
+    },
+    "aliases": [
+      "wall paint"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_142",
+    "name": "UHU All Purpose Glue 35ml",
+    "brand": "UHU",
+    "category": "Hardware",
+    "subcategory": "Adhesives",
+    "description": "UHU All Purpose Glue 35ml. 35ml, multi-purpose. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 3,
+    "specifications": {
+      "Key details": "35ml, multi-purpose",
+      "Type": "Adhesives"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_143",
+    "name": "3M Silver Duct Tape 48mm x 50m",
+    "brand": "3M",
+    "category": "Hardware",
+    "subcategory": "Adhesives",
+    "description": "3M Silver Duct Tape 48mm x 50m. 48mm x 50m, waterproof. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 7,
+    "specifications": {
+      "Key details": "48mm x 50m, waterproof",
+      "Type": "Adhesives"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_144",
+    "name": "Philips LED Bulb 9W E27 2 Pack",
+    "brand": "Philips",
+    "category": "Hardware",
+    "subcategory": "Electrical",
+    "description": "Philips LED Bulb 9W E27 2 Pack. 9W, E27 screw, pack of 2. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 5,
+    "specifications": {
+      "Key details": "9W, E27 screw, pack of 2",
+      "Type": "Electrical"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_145",
+    "name": "Osram LED Bulb 12W B22",
+    "brand": "Osram",
+    "category": "Hardware",
+    "subcategory": "Electrical",
+    "description": "Osram LED Bulb 12W B22. 12W, B22 bayonet. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 3,
+    "specifications": {
+      "Key details": "12W, B22 bayonet",
+      "Type": "Electrical"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_146",
+    "name": "Crabtree 13A Double Switched Socket",
+    "brand": "Crabtree",
+    "category": "Hardware",
+    "subcategory": "Electrical",
+    "description": "Crabtree 13A Double Switched Socket. 13 amp, double. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 6,
+    "specifications": {
+      "Key details": "13 amp, double",
+      "Type": "Electrical"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_147",
+    "name": "Yale 50mm Brass Padlock",
+    "brand": "Yale",
+    "category": "Hardware",
+    "subcategory": "Security",
+    "description": "Yale 50mm Brass Padlock. 50mm, brass body. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 12,
+    "specifications": {
+      "Key details": "50mm, brass body",
+      "Type": "Security"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_148",
+    "name": "Master Lock 40mm Padlock",
+    "brand": "Master Lock",
+    "category": "Hardware",
+    "subcategory": "Security",
+    "description": "Master Lock 40mm Padlock. 40mm, laminated steel. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 10,
+    "specifications": {
+      "Key details": "40mm, laminated steel",
+      "Type": "Security"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_149",
+    "name": "Energizer LED Torch 2 AA",
+    "brand": "Energizer",
+    "category": "Hardware",
+    "subcategory": "Electrical",
+    "description": "Energizer LED Torch 2 AA. LED, 2 AA batteries. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 9,
+    "specifications": {
+      "Key details": "LED, 2 AA batteries",
+      "Type": "Electrical"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_150",
+    "name": "UNI-T UT33A Digital Multimeter",
+    "brand": "UNI-T",
+    "category": "Hardware",
+    "subcategory": "Electrical",
+    "description": "UNI-T UT33A Digital Multimeter. Digital, pocket size. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 15,
+    "specifications": {
+      "Key details": "Digital, pocket size",
+      "Type": "Electrical"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_151",
+    "name": "Restonic Single Foam Mattress 91x188cm",
+    "brand": "Restonic",
+    "category": "Furniture",
+    "subcategory": "Mattresses",
+    "description": "Restonic Single Foam Mattress 91x188cm. Single, foam. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 110,
+    "specifications": {
+      "Key details": "Single, foam",
+      "Type": "Mattresses"
+    },
+    "aliases": [
+      "bed mattress"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_152",
+    "name": "Restonic Double Foam Mattress 137x188cm",
+    "brand": "Restonic",
+    "category": "Furniture",
+    "subcategory": "Mattresses",
+    "description": "Restonic Double Foam Mattress 137x188cm. Double, foam. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 170,
+    "specifications": {
+      "Key details": "Double, foam",
+      "Type": "Mattresses"
+    },
+    "aliases": [
+      "bed mattress"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_153",
+    "name": "Sealy Posturepedic Queen Mattress",
+    "brand": "Sealy",
+    "category": "Furniture",
+    "subcategory": "Mattresses",
+    "description": "Sealy Posturepedic Queen Mattress. Queen, pocket spring. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 390,
+    "specifications": {
+      "Key details": "Queen, pocket spring",
+      "Type": "Mattresses"
+    },
+    "aliases": [
+      "bed mattress"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_154",
+    "name": "Serta Perfect Sleeper Queen Mattress",
+    "brand": "Serta",
+    "category": "Furniture",
+    "subcategory": "Mattresses",
+    "description": "Serta Perfect Sleeper Queen Mattress. Queen, pocket spring. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 360,
+    "specifications": {
+      "Key details": "Queen, pocket spring",
+      "Type": "Mattresses"
+    },
+    "aliases": [
+      "bed mattress"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_155",
+    "name": "Double Wooden Bed Frame",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Beds",
+    "description": "Double Wooden Bed Frame. Double, solid wood. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 150,
+    "specifications": {
+      "Key details": "Double, solid wood",
+      "Type": "Beds"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_156",
+    "name": "Single Steel Bed Frame",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Beds",
+    "description": "Single Steel Bed Frame. Single, powder coated steel. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 75,
+    "specifications": {
+      "Key details": "Single, powder coated steel",
+      "Type": "Beds"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_157",
+    "name": "Bunk Bed Wooden Frame",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Beds",
+    "description": "Bunk Bed Wooden Frame. Two single beds, wooden ladder. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 220,
+    "specifications": {
+      "Key details": "Two single beds, wooden ladder",
+      "Type": "Beds"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_158",
+    "name": "3 Seater Fabric Sofa",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Sofas",
+    "description": "3 Seater Fabric Sofa. 3 seats, fabric upholstery. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 320,
+    "specifications": {
+      "Key details": "3 seats, fabric upholstery",
+      "Type": "Sofas"
+    },
+    "aliases": [
+      "couch",
+      "lounge suite",
+      "settee"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_159",
+    "name": "5 Seater Fabric Lounge Suite",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Sofas",
+    "description": "5 Seater Fabric Lounge Suite. 3+1+1, fabric upholstery. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 620,
+    "specifications": {
+      "Key details": "3+1+1, fabric upholstery",
+      "Type": "Sofas"
+    },
+    "aliases": [
+      "couch",
+      "lounge suite",
+      "settee"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_160",
+    "name": "L-Shaped Corner Sofa",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Sofas",
+    "description": "L-Shaped Corner Sofa. 5 seats, fabric upholstery. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 700,
+    "specifications": {
+      "Key details": "5 seats, fabric upholstery",
+      "Type": "Sofas"
+    },
+    "aliases": [
+      "couch",
+      "lounge suite",
+      "settee"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_161",
+    "name": "Leather Look Recliner Armchair",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Chairs",
+    "description": "Leather Look Recliner Armchair. Recliner, leather look. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 240,
+    "specifications": {
+      "Key details": "Recliner, leather look",
+      "Type": "Chairs"
+    },
+    "aliases": [
+      "chair"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_162",
+    "name": "IKEA POÄNG Armchair",
+    "brand": "IKEA",
+    "category": "Furniture",
+    "subcategory": "Chairs",
+    "description": "IKEA POÄNG Armchair. Bentwood frame, cushion. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 120,
+    "specifications": {
+      "Key details": "Bentwood frame, cushion",
+      "Type": "Chairs"
+    },
+    "aliases": [
+      "chair"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_163",
+    "name": "Plastic Garden Chair",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Chairs",
+    "description": "Plastic Garden Chair. Moulded plastic, outdoor. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 9,
+    "specifications": {
+      "Key details": "Moulded plastic, outdoor",
+      "Type": "Chairs"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_164",
+    "name": "Stackable Plastic Chair",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Chairs",
+    "description": "Stackable Plastic Chair. Moulded plastic, stackable. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 7,
+    "specifications": {
+      "Key details": "Moulded plastic, stackable",
+      "Type": "Chairs"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_165",
+    "name": "6 Seater Dining Table Set",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Dining",
+    "description": "6 Seater Dining Table Set. Table and 6 chairs, wood. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 380,
+    "specifications": {
+      "Key details": "Table and 6 chairs, wood",
+      "Type": "Dining"
+    },
+    "aliases": [
+      "dining table"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_166",
+    "name": "4 Seater Glass Top Dining Set",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Dining",
+    "description": "4 Seater Glass Top Dining Set. Glass top table and 4 chairs. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 250,
+    "specifications": {
+      "Key details": "Glass top table and 4 chairs",
+      "Type": "Dining"
+    },
+    "aliases": [
+      "dining table"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_167",
+    "name": "Wooden Coffee Table",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Tables",
+    "description": "Wooden Coffee Table. Wood, rectangular. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 70,
+    "specifications": {
+      "Key details": "Wood, rectangular",
+      "Type": "Tables"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_168",
+    "name": "IKEA LACK Coffee Table",
+    "brand": "IKEA",
+    "category": "Furniture",
+    "subcategory": "Tables",
+    "description": "IKEA LACK Coffee Table. Black-brown, 90x55cm. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 30,
+    "specifications": {
+      "Key details": "Black-brown, 90x55cm",
+      "Type": "Tables"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_169",
+    "name": "TV Stand for 55 inch TV",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "TV units",
+    "description": "TV Stand for 55 inch TV. Wood, 2 shelves. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 110,
+    "specifications": {
+      "Key details": "Wood, 2 shelves",
+      "Type": "TV units"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_170",
+    "name": "IKEA BILLY Bookcase White",
+    "brand": "IKEA",
+    "category": "Furniture",
+    "subcategory": "Storage",
+    "description": "IKEA BILLY Bookcase White. 80x28x202cm, adjustable shelves. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 65,
+    "specifications": {
+      "Key details": "80x28x202cm, adjustable shelves",
+      "Type": "Storage"
+    },
+    "aliases": [
+      "storage"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_171",
+    "name": "IKEA KALLAX Shelf Unit 4x2",
+    "brand": "IKEA",
+    "category": "Furniture",
+    "subcategory": "Storage",
+    "description": "IKEA KALLAX Shelf Unit 4x2. 147x77cm, 8 compartments. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 110,
+    "specifications": {
+      "Key details": "147x77cm, 8 compartments",
+      "Type": "Storage"
+    },
+    "aliases": [
+      "storage"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_172",
+    "name": "3 Door Wooden Wardrobe",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Wardrobes",
+    "description": "3 Door Wooden Wardrobe. 3 doors, hanging rail. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 290,
+    "specifications": {
+      "Key details": "3 doors, hanging rail",
+      "Type": "Wardrobes"
+    },
+    "aliases": [
+      "closet",
+      "cupboard"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_173",
+    "name": "2 Door Steel Wardrobe",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Wardrobes",
+    "description": "2 Door Steel Wardrobe. 2 doors, steel. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 120,
+    "specifications": {
+      "Key details": "2 doors, steel",
+      "Type": "Wardrobes"
+    },
+    "aliases": [
+      "closet",
+      "cupboard"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_174",
+    "name": "Bedside Cabinet 2 Drawer",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Bedroom",
+    "description": "Bedside Cabinet 2 Drawer. 2 drawers, wood. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 45,
+    "specifications": {
+      "Key details": "2 drawers, wood",
+      "Type": "Bedroom"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_175",
+    "name": "5 Drawer Chest",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Bedroom",
+    "description": "5 Drawer Chest. 5 drawers, wood. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 130,
+    "specifications": {
+      "Key details": "5 drawers, wood",
+      "Type": "Bedroom"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_176",
+    "name": "Office Desk 120cm",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Office",
+    "description": "Office Desk 120cm. 120cm, wood. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 85,
+    "specifications": {
+      "Key details": "120cm, wood",
+      "Type": "Office"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_177",
+    "name": "Ergonomic Mesh Office Chair",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Office",
+    "description": "Ergonomic Mesh Office Chair. Mesh back, adjustable height. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 75,
+    "specifications": {
+      "Key details": "Mesh back, adjustable height",
+      "Type": "Office"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_178",
+    "name": "Computer Desk with Shelves",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Office",
+    "description": "Computer Desk with Shelves. Desk with shelves. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 95,
+    "specifications": {
+      "Key details": "Desk with shelves",
+      "Type": "Office"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_179",
+    "name": "4 Tier Shoe Rack",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Storage",
+    "description": "4 Tier Shoe Rack. 4 tiers, holds 12 pairs. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 18,
+    "specifications": {
+      "Key details": "4 tiers, holds 12 pairs",
+      "Type": "Storage"
+    },
+    "aliases": [
+      "storage"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_180",
+    "name": "2 Door Kitchen Cupboard Unit",
+    "brand": null,
+    "category": "Furniture",
+    "subcategory": "Kitchen",
+    "description": "2 Door Kitchen Cupboard Unit. 2 doors, shelves. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 150,
+    "specifications": {
+      "Key details": "2 doors, shelves",
+      "Type": "Kitchen"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_181",
+    "name": "Nivea Soft Moisturising Cream 200ml",
+    "brand": "Nivea",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Skin care",
+    "description": "Nivea Soft Moisturising Cream 200ml. 200ml, face and body. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 5,
+    "specifications": {
+      "Key details": "200ml, face and body",
+      "Type": "Skin care"
+    },
+    "aliases": [
+      "skincare",
+      "face cream"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_182",
+    "name": "Nivea Men Deep Black Carbon Deodorant 150ml",
+    "brand": "Nivea",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Deodorants",
+    "description": "Nivea Men Deep Black Carbon Deodorant 150ml. 150ml, spray. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 4,
+    "specifications": {
+      "Key details": "150ml, spray",
+      "Type": "Deodorants"
+    },
+    "aliases": [
+      "roll on"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_183",
+    "name": "Vaseline Original Petroleum Jelly 250ml",
+    "brand": "Vaseline",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Skin care",
+    "description": "Vaseline Original Petroleum Jelly 250ml. 250ml. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 3.5,
+    "specifications": {
+      "Key details": "250ml",
+      "Type": "Skin care"
+    },
+    "aliases": [
+      "skincare",
+      "face cream"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_184",
+    "name": "Vaseline Cocoa Radiant Body Lotion 400ml",
+    "brand": "Vaseline",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Body lotion",
+    "description": "Vaseline Cocoa Radiant Body Lotion 400ml. 400ml, cocoa butter. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 6,
+    "specifications": {
+      "Key details": "400ml, cocoa butter",
+      "Type": "Body lotion"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_185",
+    "name": "Dove Beauty Bar 100g",
+    "brand": "Dove",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Soap",
+    "description": "Dove Beauty Bar 100g. 100g, moisturising. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 1.5,
+    "specifications": {
+      "Key details": "100g, moisturising",
+      "Type": "Soap"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_186",
+    "name": "Dove Original Roll-On Deodorant 50ml",
+    "brand": "Dove",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Deodorants",
+    "description": "Dove Original Roll-On Deodorant 50ml. 50ml, roll-on. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 3,
+    "specifications": {
+      "Key details": "50ml, roll-on",
+      "Type": "Deodorants"
+    },
+    "aliases": [
+      "roll on"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_187",
+    "name": "Garnier Micellar Cleansing Water 400ml",
+    "brand": "Garnier",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Skin care",
+    "description": "Garnier Micellar Cleansing Water 400ml. 400ml, all skin types. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 9,
+    "specifications": {
+      "Key details": "400ml, all skin types",
+      "Type": "Skin care"
+    },
+    "aliases": [
+      "skincare",
+      "face cream"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_188",
+    "name": "L'Oreal Paris Revitalift Day Cream 50ml",
+    "brand": "L'Oreal Paris",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Skin care",
+    "description": "L'Oreal Paris Revitalift Day Cream 50ml. 50ml, anti-wrinkle. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 18,
+    "specifications": {
+      "Key details": "50ml, anti-wrinkle",
+      "Type": "Skin care"
+    },
+    "aliases": [
+      "skincare",
+      "face cream"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_189",
+    "name": "Maybelline Fit Me Matte Foundation 30ml",
+    "brand": "Maybelline",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Makeup",
+    "description": "Maybelline Fit Me Matte Foundation 30ml. 30ml, matte finish. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 9,
+    "specifications": {
+      "Key details": "30ml, matte finish",
+      "Type": "Makeup"
+    },
+    "aliases": [
+      "make up",
+      "cosmetics"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_190",
+    "name": "Maybelline Lash Sensational Mascara",
+    "brand": "Maybelline",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Makeup",
+    "description": "Maybelline Lash Sensational Mascara. Volumising, black. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 10,
+    "specifications": {
+      "Key details": "Volumising, black",
+      "Type": "Makeup"
+    },
+    "aliases": [
+      "make up",
+      "cosmetics"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_191",
+    "name": "Revlon Super Lustrous Lipstick",
+    "brand": "Revlon",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Makeup",
+    "description": "Revlon Super Lustrous Lipstick. Creamy finish. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 8,
+    "specifications": {
+      "Key details": "Creamy finish",
+      "Type": "Makeup"
+    },
+    "aliases": [
+      "make up",
+      "cosmetics"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_192",
+    "name": "Revlon ColorStay Foundation 30ml",
+    "brand": "Revlon",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Makeup",
+    "description": "Revlon ColorStay Foundation 30ml. 30ml, long wear. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 14,
+    "specifications": {
+      "Key details": "30ml, long wear",
+      "Type": "Makeup"
+    },
+    "aliases": [
+      "make up",
+      "cosmetics"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_193",
+    "name": "Cantu Shea Butter Leave-In Conditioning Cream 453g",
+    "brand": "Cantu",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Hair care",
+    "description": "Cantu Shea Butter Leave-In Conditioning Cream 453g. 453g, leave-in. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 9,
+    "specifications": {
+      "Key details": "453g, leave-in",
+      "Type": "Hair care"
+    },
+    "aliases": [
+      "hair product"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_194",
+    "name": "Dark and Lovely Relaxer Kit Regular",
+    "brand": "Dark and Lovely",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Hair care",
+    "description": "Dark and Lovely Relaxer Kit Regular. Regular strength kit. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 7,
+    "specifications": {
+      "Key details": "Regular strength kit",
+      "Type": "Hair care"
+    },
+    "aliases": [
+      "hair product"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_195",
+    "name": "Shea Moisture Jamaican Black Castor Oil Shampoo 384ml",
+    "brand": "Shea Moisture",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Hair care",
+    "description": "Shea Moisture Jamaican Black Castor Oil Shampoo 384ml. 384ml, strengthen and restore. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 12,
+    "specifications": {
+      "Key details": "384ml, strengthen and restore",
+      "Type": "Hair care"
+    },
+    "aliases": [
+      "hair product"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_196",
+    "name": "Pantene Pro-V Shampoo 400ml",
+    "brand": "Pantene",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Hair care",
+    "description": "Pantene Pro-V Shampoo 400ml. 400ml. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 5,
+    "specifications": {
+      "Key details": "400ml",
+      "Type": "Hair care"
+    },
+    "aliases": [
+      "hair product"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_197",
+    "name": "Head & Shoulders Classic Clean Shampoo 400ml",
+    "brand": "Head & Shoulders",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Hair care",
+    "description": "Head & Shoulders Classic Clean Shampoo 400ml. 400ml, anti-dandruff. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 5,
+    "specifications": {
+      "Key details": "400ml, anti-dandruff",
+      "Type": "Hair care"
+    },
+    "aliases": [
+      "hair product"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_198",
+    "name": "TRESemmé Keratin Smooth Shampoo 400ml",
+    "brand": "TRESemmé",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Hair care",
+    "description": "TRESemmé Keratin Smooth Shampoo 400ml. 400ml, smoothing. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 6,
+    "specifications": {
+      "Key details": "400ml, smoothing",
+      "Type": "Hair care"
+    },
+    "aliases": [
+      "hair product"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_199",
+    "name": "Olay Regenerist Micro-Sculpting Cream 50g",
+    "brand": "Olay",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Skin care",
+    "description": "Olay Regenerist Micro-Sculpting Cream 50g. 50g, anti-ageing. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 22,
+    "specifications": {
+      "Key details": "50g, anti-ageing",
+      "Type": "Skin care"
+    },
+    "aliases": [
+      "skincare",
+      "face cream"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_200",
+    "name": "Neutrogena Hydro Boost Water Gel 50ml",
+    "brand": "Neutrogena",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Skin care",
+    "description": "Neutrogena Hydro Boost Water Gel 50ml. 50ml, hyaluronic acid. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 16,
+    "specifications": {
+      "Key details": "50ml, hyaluronic acid",
+      "Type": "Skin care"
+    },
+    "aliases": [
+      "skincare",
+      "face cream"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_201",
+    "name": "CeraVe Moisturising Lotion 236ml",
+    "brand": "CeraVe",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Skin care",
+    "description": "CeraVe Moisturising Lotion 236ml. 236ml, ceramides. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 14,
+    "specifications": {
+      "Key details": "236ml, ceramides",
+      "Type": "Skin care"
+    },
+    "aliases": [
+      "skincare",
+      "face cream"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_202",
+    "name": "Gillette Blue3 Disposable Razors 3 Pack",
+    "brand": "Gillette",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Shaving",
+    "description": "Gillette Blue3 Disposable Razors 3 Pack. 3 razors. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 4,
+    "specifications": {
+      "Key details": "3 razors",
+      "Type": "Shaving"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_203",
+    "name": "Old Spice Whitewater Deodorant Spray 150ml",
+    "brand": "Old Spice",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Deodorants",
+    "description": "Old Spice Whitewater Deodorant Spray 150ml. 150ml, spray. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 4,
+    "specifications": {
+      "Key details": "150ml, spray",
+      "Type": "Deodorants"
+    },
+    "aliases": [
+      "roll on"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_204",
+    "name": "Axe Black Deodorant Body Spray 150ml",
+    "brand": "Axe",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Deodorants",
+    "description": "Axe Black Deodorant Body Spray 150ml. 150ml, spray. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 3.5,
+    "specifications": {
+      "Key details": "150ml, spray",
+      "Type": "Deodorants"
+    },
+    "aliases": [
+      "roll on"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_205",
+    "name": "Rexona Women Roll-On Deodorant 50ml",
+    "brand": "Rexona",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Deodorants",
+    "description": "Rexona Women Roll-On Deodorant 50ml. 50ml, roll-on. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 2.5,
+    "specifications": {
+      "Key details": "50ml, roll-on",
+      "Type": "Deodorants"
+    },
+    "aliases": [
+      "roll on"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_206",
+    "name": "Carotone Brightening Body Lotion 300ml",
+    "brand": "Carotone",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Body lotion",
+    "description": "Carotone Brightening Body Lotion 300ml. 300ml. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 6,
+    "specifications": {
+      "Key details": "300ml",
+      "Type": "Body lotion"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_207",
+    "name": "Sunsilk Black Shine Shampoo 350ml",
+    "brand": "Sunsilk",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Hair care",
+    "description": "Sunsilk Black Shine Shampoo 350ml. 350ml. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 3.5,
+    "specifications": {
+      "Key details": "350ml",
+      "Type": "Hair care"
+    },
+    "aliases": [
+      "hair product"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_208",
+    "name": "Adidas Get Ready Eau de Toilette 100ml",
+    "brand": "Adidas",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Perfume",
+    "description": "Adidas Get Ready Eau de Toilette 100ml. 100ml, for men. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 12,
+    "specifications": {
+      "Key details": "100ml, for men",
+      "Type": "Perfume"
+    },
+    "aliases": [
+      "fragrance",
+      "cologne"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_209",
+    "name": "Davidoff Cool Water Eau de Toilette 125ml",
+    "brand": "Davidoff",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Perfume",
+    "description": "Davidoff Cool Water Eau de Toilette 125ml. 125ml, for men. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 45,
+    "specifications": {
+      "Key details": "125ml, for men",
+      "Type": "Perfume"
+    },
+    "aliases": [
+      "fragrance",
+      "cologne"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_210",
+    "name": "Nivea Sun Protect SPF 30 Lotion 200ml",
+    "brand": "Nivea",
+    "category": "Beauty and cosmetics",
+    "subcategory": "Skin care",
+    "description": "Nivea Sun Protect SPF 30 Lotion 200ml. 200ml, SPF 30. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 11,
+    "specifications": {
+      "Key details": "200ml, SPF 30",
+      "Type": "Skin care"
+    },
+    "aliases": [
+      "skincare",
+      "face cream"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_211",
+    "name": "Casio F-91W Digital Watch",
+    "brand": "Casio",
+    "category": "Watches and jewellery",
+    "subcategory": "Watches",
+    "description": "Casio F-91W Digital Watch. Digital, resin strap, alarm. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 18,
+    "specifications": {
+      "Key details": "Digital, resin strap, alarm",
+      "Type": "Watches"
+    },
+    "aliases": [
+      "wrist watch",
+      "timepiece"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_212",
+    "name": "Casio A168WA-1 Vintage Digital Watch",
+    "brand": "Casio",
+    "category": "Watches and jewellery",
+    "subcategory": "Watches",
+    "description": "Casio A168WA-1 Vintage Digital Watch. Digital, stainless steel. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 28,
+    "specifications": {
+      "Key details": "Digital, stainless steel",
+      "Type": "Watches"
+    },
+    "aliases": [
+      "wrist watch",
+      "timepiece"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_213",
+    "name": "Casio MQ-24-7B Analog Watch",
+    "brand": "Casio",
+    "category": "Watches and jewellery",
+    "subcategory": "Watches",
+    "description": "Casio MQ-24-7B Analog Watch. Analog, resin strap. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 22,
+    "specifications": {
+      "Key details": "Analog, resin strap",
+      "Type": "Watches"
+    },
+    "aliases": [
+      "wrist watch",
+      "timepiece"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_214",
+    "name": "Casio MTP-1183A-7A Men's Analog Watch",
+    "brand": "Casio",
+    "category": "Watches and jewellery",
+    "subcategory": "Watches",
+    "description": "Casio MTP-1183A-7A Men's Analog Watch. Analog, stainless steel. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 40,
+    "specifications": {
+      "Key details": "Analog, stainless steel",
+      "Type": "Watches"
+    },
+    "aliases": [
+      "wrist watch",
+      "timepiece"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_215",
+    "name": "Casio G-Shock GA-2100-1A1 Watch",
+    "brand": "Casio",
+    "category": "Watches and jewellery",
+    "subcategory": "Watches",
+    "description": "Casio G-Shock GA-2100-1A1 Watch. Shock resistant, 200m water resistant. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 120,
+    "specifications": {
+      "Key details": "Shock resistant, 200m water resistant",
+      "Type": "Watches"
+    },
+    "aliases": [
+      "wrist watch",
+      "timepiece"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_216",
+    "name": "Casio G-Shock DW-5600E-1V Watch",
+    "brand": "Casio",
+    "category": "Watches and jewellery",
+    "subcategory": "Watches",
+    "description": "Casio G-Shock DW-5600E-1V Watch. Digital, shock resistant. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 85,
+    "specifications": {
+      "Key details": "Digital, shock resistant",
+      "Type": "Watches"
+    },
+    "aliases": [
+      "wrist watch",
+      "timepiece"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_217",
+    "name": "Casio Edifice EFR-526D-1A Chronograph",
+    "brand": "Casio",
+    "category": "Watches and jewellery",
+    "subcategory": "Watches",
+    "description": "Casio Edifice EFR-526D-1A Chronograph. Chronograph, stainless steel. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 130,
+    "specifications": {
+      "Key details": "Chronograph, stainless steel",
+      "Type": "Watches"
+    },
+    "aliases": [
+      "wrist watch",
+      "timepiece"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_218",
+    "name": "Citizen Eco-Drive Men's Watch",
+    "brand": "Citizen",
+    "category": "Watches and jewellery",
+    "subcategory": "Watches",
+    "description": "Citizen Eco-Drive Men's Watch. Solar powered, stainless steel. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 160,
+    "specifications": {
+      "Key details": "Solar powered, stainless steel",
+      "Type": "Watches"
+    },
+    "aliases": [
+      "wrist watch",
+      "timepiece"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_219",
+    "name": "Seiko 5 Automatic SNK809K1 Watch",
+    "brand": "Seiko",
+    "category": "Watches and jewellery",
+    "subcategory": "Watches",
+    "description": "Seiko 5 Automatic SNK809K1 Watch. Automatic movement, 30m water resistant. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 140,
+    "specifications": {
+      "Key details": "Automatic movement, 30m water resistant",
+      "Type": "Watches"
+    },
+    "aliases": [
+      "wrist watch",
+      "timepiece"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_220",
+    "name": "Timex Weekender 40mm Watch",
+    "brand": "Timex",
+    "category": "Watches and jewellery",
+    "subcategory": "Watches",
+    "description": "Timex Weekender 40mm Watch. 40mm, fabric strap. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 55,
+    "specifications": {
+      "Key details": "40mm, fabric strap",
+      "Type": "Watches"
+    },
+    "aliases": [
+      "wrist watch",
+      "timepiece"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_221",
+    "name": "Fossil Grant Chronograph Leather Watch",
+    "brand": "Fossil",
+    "category": "Watches and jewellery",
+    "subcategory": "Watches",
+    "description": "Fossil Grant Chronograph Leather Watch. Chronograph, leather strap. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 120,
+    "specifications": {
+      "Key details": "Chronograph, leather strap",
+      "Type": "Watches"
+    },
+    "aliases": [
+      "wrist watch",
+      "timepiece"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_222",
+    "name": "Swatch Skin Irony Watch",
+    "brand": "Swatch",
+    "category": "Watches and jewellery",
+    "subcategory": "Watches",
+    "description": "Swatch Skin Irony Watch. Slim, stainless steel. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 100,
+    "specifications": {
+      "Key details": "Slim, stainless steel",
+      "Type": "Watches"
+    },
+    "aliases": [
+      "wrist watch",
+      "timepiece"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_223",
+    "name": "Lorus Men's Analog Dress Watch",
+    "brand": "Lorus",
+    "category": "Watches and jewellery",
+    "subcategory": "Watches",
+    "description": "Lorus Men's Analog Dress Watch. Analog, dress style. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 35,
+    "specifications": {
+      "Key details": "Analog, dress style",
+      "Type": "Watches"
+    },
+    "aliases": [
+      "wrist watch",
+      "timepiece"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_224",
+    "name": "Apple Watch SE 44mm",
+    "brand": "Apple",
+    "category": "Watches and jewellery",
+    "subcategory": "Smartwatches",
+    "description": "Apple Watch SE 44mm. 44mm, heart rate, GPS. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 230,
+    "specifications": {
+      "Key details": "44mm, heart rate, GPS",
+      "Type": "Smartwatches"
+    },
+    "aliases": [
+      "smart watch",
+      "fitness tracker"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_225",
+    "name": "Samsung Galaxy Watch6 40mm",
+    "brand": "Samsung",
+    "category": "Watches and jewellery",
+    "subcategory": "Smartwatches",
+    "description": "Samsung Galaxy Watch6 40mm. 40mm, heart rate, GPS. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 240,
+    "specifications": {
+      "Key details": "40mm, heart rate, GPS",
+      "Type": "Smartwatches"
+    },
+    "aliases": [
+      "smart watch",
+      "fitness tracker"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_226",
+    "name": "Xiaomi Smart Band 8",
+    "brand": "Xiaomi",
+    "category": "Watches and jewellery",
+    "subcategory": "Smartwatches",
+    "description": "Xiaomi Smart Band 8. AMOLED display, 16 day battery. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 35,
+    "specifications": {
+      "Key details": "AMOLED display, 16 day battery",
+      "Type": "Smartwatches"
+    },
+    "aliases": [
+      "smart watch",
+      "fitness tracker"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_227",
+    "name": "Huawei Band 8",
+    "brand": "Huawei",
+    "category": "Watches and jewellery",
+    "subcategory": "Smartwatches",
+    "description": "Huawei Band 8. AMOLED display, 14 day battery. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 40,
+    "specifications": {
+      "Key details": "AMOLED display, 14 day battery",
+      "Type": "Smartwatches"
+    },
+    "aliases": [
+      "smart watch",
+      "fitness tracker"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_228",
+    "name": "Oraimo Watch 2 Pro Smartwatch",
+    "brand": "Oraimo",
+    "category": "Watches and jewellery",
+    "subcategory": "Smartwatches",
+    "description": "Oraimo Watch 2 Pro Smartwatch. Bluetooth calling, heart rate. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 30,
+    "specifications": {
+      "Key details": "Bluetooth calling, heart rate",
+      "Type": "Smartwatches"
+    },
+    "aliases": [
+      "smart watch",
+      "fitness tracker"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_229",
+    "name": "Garmin Forerunner 55 GPS Watch",
+    "brand": "Garmin",
+    "category": "Watches and jewellery",
+    "subcategory": "Smartwatches",
+    "description": "Garmin Forerunner 55 GPS Watch. GPS, running features. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 180,
+    "specifications": {
+      "Key details": "GPS, running features",
+      "Type": "Smartwatches"
+    },
+    "aliases": [
+      "smart watch",
+      "fitness tracker"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_230",
+    "name": "Pandora Moments Snake Chain Bracelet",
+    "brand": "Pandora",
+    "category": "Watches and jewellery",
+    "subcategory": "Jewellery",
+    "description": "Pandora Moments Snake Chain Bracelet. Sterling silver. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 75,
+    "specifications": {
+      "Key details": "Sterling silver",
+      "Type": "Jewellery"
+    },
+    "aliases": [
+      "jewelry"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_231",
+    "name": "Pandora Heart Charm",
+    "brand": "Pandora",
+    "category": "Watches and jewellery",
+    "subcategory": "Jewellery",
+    "description": "Pandora Heart Charm. Sterling silver. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 35,
+    "specifications": {
+      "Key details": "Sterling silver",
+      "Type": "Jewellery"
+    },
+    "aliases": [
+      "jewelry"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_232",
+    "name": "Swarovski Crystal Stud Earrings",
+    "brand": "Swarovski",
+    "category": "Watches and jewellery",
+    "subcategory": "Jewellery",
+    "description": "Swarovski Crystal Stud Earrings. Crystal, rhodium plated. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 70,
+    "specifications": {
+      "Key details": "Crystal, rhodium plated",
+      "Type": "Jewellery"
+    },
+    "aliases": [
+      "jewelry"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_233",
+    "name": "925 Sterling Silver Chain 18 inch",
+    "brand": null,
+    "category": "Watches and jewellery",
+    "subcategory": "Jewellery",
+    "description": "925 Sterling Silver Chain 18 inch. Sterling silver, 18 inch. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 45,
+    "specifications": {
+      "Key details": "Sterling silver, 18 inch",
+      "Type": "Jewellery"
+    },
+    "aliases": [
+      "jewelry"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_234",
+    "name": "Gold Plated Hoop Earrings",
+    "brand": null,
+    "category": "Watches and jewellery",
+    "subcategory": "Jewellery",
+    "description": "Gold Plated Hoop Earrings. Gold plated. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 12,
+    "specifications": {
+      "Key details": "Gold plated",
+      "Type": "Jewellery"
+    },
+    "aliases": [
+      "jewelry"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_235",
+    "name": "Stainless Steel Men's Cuban Link Chain",
+    "brand": null,
+    "category": "Watches and jewellery",
+    "subcategory": "Jewellery",
+    "description": "Stainless Steel Men's Cuban Link Chain. Stainless steel. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 22,
+    "specifications": {
+      "Key details": "Stainless steel",
+      "Type": "Jewellery"
+    },
+    "aliases": [
+      "jewelry"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_236",
+    "name": "Silver Stud Earrings Pair",
+    "brand": null,
+    "category": "Watches and jewellery",
+    "subcategory": "Jewellery",
+    "description": "Silver Stud Earrings Pair. Silver plated. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 10,
+    "specifications": {
+      "Key details": "Silver plated",
+      "Type": "Jewellery"
+    },
+    "aliases": [
+      "jewelry"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_237",
+    "name": "9ct Gold Wedding Band",
+    "brand": null,
+    "category": "Watches and jewellery",
+    "subcategory": "Jewellery",
+    "description": "9ct Gold Wedding Band. 9ct gold. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 180,
+    "specifications": {
+      "Key details": "9ct gold",
+      "Type": "Jewellery"
+    },
+    "aliases": [
+      "jewelry"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_238",
+    "name": "Men's Leather Bracelet",
+    "brand": null,
+    "category": "Watches and jewellery",
+    "subcategory": "Jewellery",
+    "description": "Men's Leather Bracelet. Leather, adjustable. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 8,
+    "specifications": {
+      "Key details": "Leather, adjustable",
+      "Type": "Jewellery"
+    },
+    "aliases": [
+      "jewelry"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_239",
+    "name": "Silver Couple Ring Set",
+    "brand": null,
+    "category": "Watches and jewellery",
+    "subcategory": "Jewellery",
+    "description": "Silver Couple Ring Set. Silver plated, set of 2. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 35,
+    "specifications": {
+      "Key details": "Silver plated, set of 2",
+      "Type": "Jewellery"
+    },
+    "aliases": [
+      "jewelry"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_240",
+    "name": "Freshwater Pearl Necklace",
+    "brand": null,
+    "category": "Watches and jewellery",
+    "subcategory": "Jewellery",
+    "description": "Freshwater Pearl Necklace. Freshwater pearls. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 40,
+    "specifications": {
+      "Key details": "Freshwater pearls",
+      "Type": "Jewellery"
+    },
+    "aliases": [
+      "jewelry"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_241",
+    "name": "Omo Auto Washing Powder 2kg",
+    "brand": "Omo",
+    "category": "Household products",
+    "subcategory": "Laundry",
+    "description": "Omo Auto Washing Powder 2kg. 2kg, for machines. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 7,
+    "specifications": {
+      "Key details": "2kg, for machines",
+      "Type": "Laundry"
+    },
+    "aliases": [
+      "washing powder",
+      "laundry soap"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_242",
+    "name": "Surf Hand Washing Powder 2kg",
+    "brand": "Surf",
+    "category": "Household products",
+    "subcategory": "Laundry",
+    "description": "Surf Hand Washing Powder 2kg. 2kg, for hand washing. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 6,
+    "specifications": {
+      "Key details": "2kg, for hand washing",
+      "Type": "Laundry"
+    },
+    "aliases": [
+      "washing powder",
+      "laundry soap"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_243",
+    "name": "Ariel Washing Powder 2kg",
+    "brand": "Ariel",
+    "category": "Household products",
+    "subcategory": "Laundry",
+    "description": "Ariel Washing Powder 2kg. 2kg. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 8,
+    "specifications": {
+      "Key details": "2kg",
+      "Type": "Laundry"
+    },
+    "aliases": [
+      "washing powder",
+      "laundry soap"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_244",
+    "name": "Comfort Pure Fabric Softener 2L",
+    "brand": "Comfort",
+    "category": "Household products",
+    "subcategory": "Laundry",
+    "description": "Comfort Pure Fabric Softener 2L. 2 litres. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 5,
+    "specifications": {
+      "Key details": "2 litres",
+      "Type": "Laundry"
+    },
+    "aliases": [
+      "washing powder",
+      "laundry soap"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_245",
+    "name": "Sunlight Dishwashing Liquid 750ml",
+    "brand": "Sunlight",
+    "category": "Household products",
+    "subcategory": "Cleaning",
+    "description": "Sunlight Dishwashing Liquid 750ml. 750ml. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 2.5,
+    "specifications": {
+      "Key details": "750ml",
+      "Type": "Cleaning"
+    },
+    "aliases": [
+      "cleaning product"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_246",
+    "name": "Handy Andy Cream Cleaner 750ml",
+    "brand": "Handy Andy",
+    "category": "Household products",
+    "subcategory": "Cleaning",
+    "description": "Handy Andy Cream Cleaner 750ml. 750ml. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 3,
+    "specifications": {
+      "Key details": "750ml",
+      "Type": "Cleaning"
+    },
+    "aliases": [
+      "cleaning product"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_247",
+    "name": "Domestos Thick Bleach 750ml",
+    "brand": "Domestos",
+    "category": "Household products",
+    "subcategory": "Cleaning",
+    "description": "Domestos Thick Bleach 750ml. 750ml. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 3,
+    "specifications": {
+      "Key details": "750ml",
+      "Type": "Cleaning"
+    },
+    "aliases": [
+      "cleaning product"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_248",
+    "name": "Harpic Power Plus Toilet Cleaner 500ml",
+    "brand": "Harpic",
+    "category": "Household products",
+    "subcategory": "Cleaning",
+    "description": "Harpic Power Plus Toilet Cleaner 500ml. 500ml. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 3.5,
+    "specifications": {
+      "Key details": "500ml",
+      "Type": "Cleaning"
+    },
+    "aliases": [
+      "cleaning product"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_249",
+    "name": "Jik Bleach 750ml",
+    "brand": "Jik",
+    "category": "Household products",
+    "subcategory": "Cleaning",
+    "description": "Jik Bleach 750ml. 750ml. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 2.5,
+    "specifications": {
+      "Key details": "750ml",
+      "Type": "Cleaning"
+    },
+    "aliases": [
+      "cleaning product"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_250",
+    "name": "Vim Scouring Powder 500g",
+    "brand": "Vim",
+    "category": "Household products",
+    "subcategory": "Cleaning",
+    "description": "Vim Scouring Powder 500g. 500g. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 1.5,
+    "specifications": {
+      "Key details": "500g",
+      "Type": "Cleaning"
+    },
+    "aliases": [
+      "cleaning product"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_251",
+    "name": "Mr Muscle Multi-Surface Cleaner 500ml",
+    "brand": "Mr Muscle",
+    "category": "Household products",
+    "subcategory": "Cleaning",
+    "description": "Mr Muscle Multi-Surface Cleaner 500ml. 500ml. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 3.5,
+    "specifications": {
+      "Key details": "500ml",
+      "Type": "Cleaning"
+    },
+    "aliases": [
+      "cleaning product"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_252",
+    "name": "Dettol Antiseptic Liquid 500ml",
+    "brand": "Dettol",
+    "category": "Household products",
+    "subcategory": "Hygiene",
+    "description": "Dettol Antiseptic Liquid 500ml. 500ml. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 6,
+    "specifications": {
+      "Key details": "500ml",
+      "Type": "Hygiene"
+    },
+    "aliases": [
+      "toiletries"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_253",
+    "name": "Dettol Liquid Handwash 250ml",
+    "brand": "Dettol",
+    "category": "Household products",
+    "subcategory": "Hygiene",
+    "description": "Dettol Liquid Handwash 250ml. 250ml. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 3,
+    "specifications": {
+      "Key details": "250ml",
+      "Type": "Hygiene"
+    },
+    "aliases": [
+      "toiletries"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_254",
+    "name": "Lifebuoy Soap Bar 175g",
+    "brand": "Lifebuoy",
+    "category": "Household products",
+    "subcategory": "Hygiene",
+    "description": "Lifebuoy Soap Bar 175g. 175g. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 1,
+    "specifications": {
+      "Key details": "175g",
+      "Type": "Hygiene"
+    },
+    "aliases": [
+      "toiletries"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_255",
+    "name": "Colgate Total Toothpaste 100ml",
+    "brand": "Colgate",
+    "category": "Household products",
+    "subcategory": "Hygiene",
+    "description": "Colgate Total Toothpaste 100ml. 100ml. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 3,
+    "specifications": {
+      "Key details": "100ml",
+      "Type": "Hygiene"
+    },
+    "aliases": [
+      "toiletries",
+      "tooth paste"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_256",
+    "name": "Sensodyne Original Toothpaste 100ml",
+    "brand": "Sensodyne",
+    "category": "Household products",
+    "subcategory": "Hygiene",
+    "description": "Sensodyne Original Toothpaste 100ml. 100ml. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 5,
+    "specifications": {
+      "Key details": "100ml",
+      "Type": "Hygiene"
+    },
+    "aliases": [
+      "toiletries",
+      "tooth paste"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_257",
+    "name": "Oral-B Indicator Toothbrush 3 Pack",
+    "brand": "Oral-B",
+    "category": "Household products",
+    "subcategory": "Hygiene",
+    "description": "Oral-B Indicator Toothbrush 3 Pack. Pack of 3. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 4,
+    "specifications": {
+      "Key details": "Pack of 3",
+      "Type": "Hygiene"
+    },
+    "aliases": [
+      "toiletries"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_258",
+    "name": "Doom Super Fast Insect Killer 300ml",
+    "brand": "Doom",
+    "category": "Household products",
+    "subcategory": "Pest control",
+    "description": "Doom Super Fast Insect Killer 300ml. 300ml. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 4,
+    "specifications": {
+      "Key details": "300ml",
+      "Type": "Pest control"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_259",
+    "name": "Baygon Insect Spray 300ml",
+    "brand": "Baygon",
+    "category": "Household products",
+    "subcategory": "Pest control",
+    "description": "Baygon Insect Spray 300ml. 300ml. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 4,
+    "specifications": {
+      "Key details": "300ml",
+      "Type": "Pest control"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_260",
+    "name": "Glade Air Freshener Spray 300ml",
+    "brand": "Glade",
+    "category": "Household products",
+    "subcategory": "Air care",
+    "description": "Glade Air Freshener Spray 300ml. 300ml. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 3,
+    "specifications": {
+      "Key details": "300ml",
+      "Type": "Air care"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_261",
+    "name": "Baby Soft Toilet Paper 9 Pack",
+    "brand": "Baby Soft",
+    "category": "Household products",
+    "subcategory": "Paper products",
+    "description": "Baby Soft Toilet Paper 9 Pack. 9 rolls, 2 ply. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 5,
+    "specifications": {
+      "Key details": "9 rolls, 2 ply",
+      "Type": "Paper products"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_262",
+    "name": "Pampers Baby Dry Size 4 Nappies 44 Pack",
+    "brand": "Pampers",
+    "category": "Household products",
+    "subcategory": "Baby",
+    "description": "Pampers Baby Dry Size 4 Nappies 44 Pack. Size 4, 44 nappies. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 20,
+    "specifications": {
+      "Key details": "Size 4, 44 nappies",
+      "Type": "Baby"
+    },
+    "aliases": [
+      "baby products",
+      "diapers"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_263",
+    "name": "Always Ultra Sanitary Pads 8 Pack",
+    "brand": "Always",
+    "category": "Household products",
+    "subcategory": "Hygiene",
+    "description": "Always Ultra Sanitary Pads 8 Pack. Pack of 8. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 2,
+    "specifications": {
+      "Key details": "Pack of 8",
+      "Type": "Hygiene"
+    },
+    "aliases": [
+      "toiletries",
+      "sanitary towels"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_264",
+    "name": "Addis Dustpan and Brush Set",
+    "brand": "Addis",
+    "category": "Household products",
+    "subcategory": "Cleaning tools",
+    "description": "Addis Dustpan and Brush Set. Plastic, set of 2. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 4,
+    "specifications": {
+      "Key details": "Plastic, set of 2",
+      "Type": "Cleaning tools"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_265",
+    "name": "Addis Mop Bucket with Wringer 12L",
+    "brand": "Addis",
+    "category": "Household products",
+    "subcategory": "Cleaning tools",
+    "description": "Addis Mop Bucket with Wringer 12L. 12 litres. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 10,
+    "specifications": {
+      "Key details": "12 litres",
+      "Type": "Cleaning tools"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_266",
+    "name": "Vileda Supermocio Mop",
+    "brand": "Vileda",
+    "category": "Household products",
+    "subcategory": "Cleaning tools",
+    "description": "Vileda Supermocio Mop. Microfibre head. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 12,
+    "specifications": {
+      "Key details": "Microfibre head",
+      "Type": "Cleaning tools"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_267",
+    "name": "Duracell AA Alkaline Batteries 4 Pack",
+    "brand": "Duracell",
+    "category": "Household products",
+    "subcategory": "Batteries",
+    "description": "Duracell AA Alkaline Batteries 4 Pack. Pack of 4. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 4,
+    "specifications": {
+      "Key details": "Pack of 4",
+      "Type": "Batteries"
+    },
+    "aliases": [
+      "battery"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_268",
+    "name": "Eveready Gold AAA Batteries 4 Pack",
+    "brand": "Eveready",
+    "category": "Household products",
+    "subcategory": "Batteries",
+    "description": "Eveready Gold AAA Batteries 4 Pack. Pack of 4. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 2.5,
+    "specifications": {
+      "Key details": "Pack of 4",
+      "Type": "Batteries"
+    },
+    "aliases": [
+      "battery"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_269",
+    "name": "Tupperware Lunch Box 1L",
+    "brand": "Tupperware",
+    "category": "Household products",
+    "subcategory": "Kitchenware",
+    "description": "Tupperware Lunch Box 1L. 1 litre, airtight. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 6,
+    "specifications": {
+      "Key details": "1 litre, airtight",
+      "Type": "Kitchenware"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_270",
+    "name": "Pyrex Glass Baking Dish 3L",
+    "brand": "Pyrex",
+    "category": "Household products",
+    "subcategory": "Kitchenware",
+    "description": "Pyrex Glass Baking Dish 3L. 3 litres, glass. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 18,
+    "specifications": {
+      "Key details": "3 litres, glass",
+      "Type": "Kitchenware"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_271",
+    "name": "Samsung 25W USB-C Super Fast Charger",
+    "brand": "Samsung",
+    "category": "Accessories",
+    "subcategory": "Phone accessories",
+    "description": "Samsung 25W USB-C Super Fast Charger. 25W, USB-C. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 18,
+    "specifications": {
+      "Key details": "25W, USB-C",
+      "Type": "Phone accessories"
+    },
+    "aliases": [
+      "phone accessory"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_272",
+    "name": "Apple 20W USB-C Power Adapter",
+    "brand": "Apple",
+    "category": "Accessories",
+    "subcategory": "Phone accessories",
+    "description": "Apple 20W USB-C Power Adapter. 20W, USB-C. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 22,
+    "specifications": {
+      "Key details": "20W, USB-C",
+      "Type": "Phone accessories"
+    },
+    "aliases": [
+      "phone accessory"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_273",
+    "name": "Anker USB-C to USB-C Cable 1m",
+    "brand": "Anker",
+    "category": "Accessories",
+    "subcategory": "Phone accessories",
+    "description": "Anker USB-C to USB-C Cable 1m. 1 metre, USB-C. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 10,
+    "specifications": {
+      "Key details": "1 metre, USB-C",
+      "Type": "Phone accessories"
+    },
+    "aliases": [
+      "phone accessory"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_274",
+    "name": "Oraimo Micro USB Charging Cable",
+    "brand": "Oraimo",
+    "category": "Accessories",
+    "subcategory": "Phone accessories",
+    "description": "Oraimo Micro USB Charging Cable. 1 metre, micro USB. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 2,
+    "specifications": {
+      "Key details": "1 metre, micro USB",
+      "Type": "Phone accessories"
+    },
+    "aliases": [
+      "phone accessory"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_275",
+    "name": "Spigen Rugged Armor Case iPhone 13",
+    "brand": "Spigen",
+    "category": "Accessories",
+    "subcategory": "Phone accessories",
+    "description": "Spigen Rugged Armor Case iPhone 13. Shock absorbing, black. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 15,
+    "specifications": {
+      "Key details": "Shock absorbing, black",
+      "Type": "Phone accessories"
+    },
+    "aliases": [
+      "phone accessory"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_276",
+    "name": "Baseus Tempered Glass Screen Protector iPhone 13",
+    "brand": "Baseus",
+    "category": "Accessories",
+    "subcategory": "Phone accessories",
+    "description": "Baseus Tempered Glass Screen Protector iPhone 13. 9H hardness. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 6,
+    "specifications": {
+      "Key details": "9H hardness",
+      "Type": "Phone accessories"
+    },
+    "aliases": [
+      "phone accessory"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_277",
+    "name": "Baseus 65W GaN Fast Charger",
+    "brand": "Baseus",
+    "category": "Accessories",
+    "subcategory": "Phone accessories",
+    "description": "Baseus 65W GaN Fast Charger. 65W, 3 ports. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 30,
+    "specifications": {
+      "Key details": "65W, 3 ports",
+      "Type": "Phone accessories"
+    },
+    "aliases": [
+      "phone accessory"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_278",
+    "name": "Samsung AKG Type-C Earphones",
+    "brand": "Samsung",
+    "category": "Accessories",
+    "subcategory": "Phone accessories",
+    "description": "Samsung AKG Type-C Earphones. Wired, USB-C. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 14,
+    "specifications": {
+      "Key details": "Wired, USB-C",
+      "Type": "Phone accessories"
+    },
+    "aliases": [
+      "phone accessory"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_279",
+    "name": "Baseus Magnetic Car Phone Holder",
+    "brand": "Baseus",
+    "category": "Accessories",
+    "subcategory": "Phone accessories",
+    "description": "Baseus Magnetic Car Phone Holder. Magnetic, air vent mount. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 9,
+    "specifications": {
+      "Key details": "Magnetic, air vent mount",
+      "Type": "Phone accessories"
+    },
+    "aliases": [
+      "phone accessory"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_280",
+    "name": "Nike Brasilia Backpack",
+    "brand": "Nike",
+    "category": "Accessories",
+    "subcategory": "Bags",
+    "description": "Nike Brasilia Backpack. Padded straps, 24 litres. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 38,
+    "specifications": {
+      "Key details": "Padded straps, 24 litres",
+      "Type": "Bags"
+    },
+    "aliases": [
+      "bag",
+      "school bag",
+      "rucksack"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_281",
+    "name": "Adidas Classic Backpack",
+    "brand": "Adidas",
+    "category": "Accessories",
+    "subcategory": "Bags",
+    "description": "Adidas Classic Backpack. Padded straps, 3 stripes. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 35,
+    "specifications": {
+      "Key details": "Padded straps, 3 stripes",
+      "Type": "Bags"
+    },
+    "aliases": [
+      "bag",
+      "school bag",
+      "rucksack"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_282",
+    "name": "JanSport SuperBreak Backpack",
+    "brand": "JanSport",
+    "category": "Accessories",
+    "subcategory": "Bags",
+    "description": "JanSport SuperBreak Backpack. Lightweight, 25 litres. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 45,
+    "specifications": {
+      "Key details": "Lightweight, 25 litres",
+      "Type": "Bags"
+    },
+    "aliases": [
+      "bag",
+      "school bag",
+      "rucksack"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_283",
+    "name": "American Tourister Rolling Suitcase 55cm",
+    "brand": "American Tourister",
+    "category": "Accessories",
+    "subcategory": "Bags",
+    "description": "American Tourister Rolling Suitcase 55cm. 55cm, 4 wheels. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 85,
+    "specifications": {
+      "Key details": "55cm, 4 wheels",
+      "Type": "Bags"
+    },
+    "aliases": [
+      "bag"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_284",
+    "name": "Targus Classic Laptop Backpack 15.6 inch",
+    "brand": "Targus",
+    "category": "Accessories",
+    "subcategory": "Bags",
+    "description": "Targus Classic Laptop Backpack 15.6 inch. Fits 15.6 inch laptops. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 28,
+    "specifications": {
+      "Key details": "Fits 15.6 inch laptops",
+      "Type": "Bags"
+    },
+    "aliases": [
+      "bag",
+      "school bag",
+      "rucksack"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_285",
+    "name": "Targus Laptop Sleeve 15.6 inch",
+    "brand": "Targus",
+    "category": "Accessories",
+    "subcategory": "Bags",
+    "description": "Targus Laptop Sleeve 15.6 inch. Fits 15.6 inch laptops. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 12,
+    "specifications": {
+      "Key details": "Fits 15.6 inch laptops",
+      "Type": "Bags"
+    },
+    "aliases": [
+      "bag"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_286",
+    "name": "Kipling Basic Shoulder Bag",
+    "brand": "Kipling",
+    "category": "Accessories",
+    "subcategory": "Bags",
+    "description": "Kipling Basic Shoulder Bag. Lightweight nylon. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 55,
+    "specifications": {
+      "Key details": "Lightweight nylon",
+      "Type": "Bags"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_287",
+    "name": "Michael Kors Jet Set Tote Bag",
+    "brand": "Michael Kors",
+    "category": "Accessories",
+    "subcategory": "Bags",
+    "description": "Michael Kors Jet Set Tote Bag. Saffiano leather. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 150,
+    "specifications": {
+      "Key details": "Saffiano leather",
+      "Type": "Bags"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_288",
+    "name": "Tommy Hilfiger Men's Leather Wallet",
+    "brand": "Tommy Hilfiger",
+    "category": "Accessories",
+    "subcategory": "Wallets and belts",
+    "description": "Tommy Hilfiger Men's Leather Wallet. Leather, bifold. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 45,
+    "specifications": {
+      "Key details": "Leather, bifold",
+      "Type": "Wallets and belts"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_289",
+    "name": "Levi's Men's Leather Belt",
+    "brand": "Levi's",
+    "category": "Accessories",
+    "subcategory": "Wallets and belts",
+    "description": "Levi's Men's Leather Belt. Leather, metal buckle. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 25,
+    "specifications": {
+      "Key details": "Leather, metal buckle",
+      "Type": "Wallets and belts"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_290",
+    "name": "Ray-Ban Wayfarer RB2140 Sunglasses",
+    "brand": "Ray-Ban",
+    "category": "Accessories",
+    "subcategory": "Eyewear",
+    "description": "Ray-Ban Wayfarer RB2140 Sunglasses. Classic wayfarer frame. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 140,
+    "specifications": {
+      "Key details": "Classic wayfarer frame",
+      "Type": "Eyewear"
+    },
+    "aliases": [
+      "shades"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_291",
+    "name": "Ray-Ban Aviator Classic RB3025 Sunglasses",
+    "brand": "Ray-Ban",
+    "category": "Accessories",
+    "subcategory": "Eyewear",
+    "description": "Ray-Ban Aviator Classic RB3025 Sunglasses. Metal aviator frame. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 150,
+    "specifications": {
+      "Key details": "Metal aviator frame",
+      "Type": "Eyewear"
+    },
+    "aliases": [
+      "shades"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_292",
+    "name": "Nike Dri-FIT Cap",
+    "brand": "Nike",
+    "category": "Accessories",
+    "subcategory": "Caps",
+    "description": "Nike Dri-FIT Cap. Adjustable, moisture wicking. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 18,
+    "specifications": {
+      "Key details": "Adjustable, moisture wicking",
+      "Type": "Caps"
+    },
+    "aliases": [
+      "hat"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_293",
+    "name": "New Era 9FORTY Cap",
+    "brand": "New Era",
+    "category": "Accessories",
+    "subcategory": "Caps",
+    "description": "New Era 9FORTY Cap. Adjustable, curved peak. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 25,
+    "specifications": {
+      "Key details": "Adjustable, curved peak",
+      "Type": "Caps"
+    },
+    "aliases": [
+      "hat"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_294",
+    "name": "Adidas Baseball Cap",
+    "brand": "Adidas",
+    "category": "Accessories",
+    "subcategory": "Caps",
+    "description": "Adidas Baseball Cap. Adjustable, cotton. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 20,
+    "specifications": {
+      "Key details": "Adjustable, cotton",
+      "Type": "Caps"
+    },
+    "aliases": [
+      "hat"
+    ],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_295",
+    "name": "Totes Compact Umbrella",
+    "brand": "Totes",
+    "category": "Accessories",
+    "subcategory": "Umbrellas",
+    "description": "Totes Compact Umbrella. Auto open, compact. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 12,
+    "specifications": {
+      "Key details": "Auto open, compact",
+      "Type": "Umbrellas"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_296",
+    "name": "Victorinox Swiss Army Knife Classic SD",
+    "brand": "Victorinox",
+    "category": "Accessories",
+    "subcategory": "Gadgets",
+    "description": "Victorinox Swiss Army Knife Classic SD. 7 functions. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 20,
+    "specifications": {
+      "Key details": "7 functions",
+      "Type": "Gadgets"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_297",
+    "name": "Thermos Stainless Steel Flask 500ml",
+    "brand": "Thermos",
+    "category": "Accessories",
+    "subcategory": "Gadgets",
+    "description": "Thermos Stainless Steel Flask 500ml. 500ml, vacuum insulated. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 20,
+    "specifications": {
+      "Key details": "500ml, vacuum insulated",
+      "Type": "Gadgets"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_298",
+    "name": "Ellies 4 Way Surge Protected Multiplug",
+    "brand": "Ellies",
+    "category": "Accessories",
+    "subcategory": "Electrical accessories",
+    "description": "Ellies 4 Way Surge Protected Multiplug. 4 sockets, surge protection. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 12,
+    "specifications": {
+      "Key details": "4 sockets, surge protection",
+      "Type": "Electrical accessories"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_299",
+    "name": "Casio FX-82ZA Plus Scientific Calculator",
+    "brand": "Casio",
+    "category": "Accessories",
+    "subcategory": "Stationery",
+    "description": "Casio FX-82ZA Plus Scientific Calculator. Scientific, 252 functions. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 18,
+    "specifications": {
+      "Key details": "Scientific, 252 functions",
+      "Type": "Stationery"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  },
+  {
+    "id": "demo_prod_300",
+    "name": "Parker Jotter Ballpoint Pen",
+    "brand": "Parker",
+    "category": "Accessories",
+    "subcategory": "Stationery",
+    "description": "Parker Jotter Ballpoint Pen. Stainless steel, blue ink. Demonstration catalogue entry: the price and availability shown by shops are simulated.",
+    "demo_price_usd": 12,
+    "specifications": {
+      "Key details": "Stainless steel, blue ink",
+      "Type": "Stationery"
+    },
+    "aliases": [],
+    "status": "active",
+    "image_url": null,
+    "image_source_url": null,
+    "demo_data": true
+  }
+]

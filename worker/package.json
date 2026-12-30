@@ -1,0 +1,31 @@
+{
+  "name": "harare-discovery-worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "dev": "wrangler dev",
+    "db:migrate:local": "wrangler d1 migrations apply harare-discovery --local",
+    "db:migrate:remote": "wrangler d1 migrations apply harare-discovery --remote",
+    "seed:local": "node scripts/seed.ts http://localhost:8787 dev-admin-key",
+    "deploy": "wrangler deploy",
+    "seed:demo:generate": "node scripts/demoSeed.ts",
+    "seed:demo:local": "wrangler d1 execute harare-discovery --local --file seed/demo.sql",
+    "seed:demo:remote": "wrangler d1 execute harare-discovery --remote --file seed/demo.sql",
+    "seed:demo:refresh:local": "wrangler d1 execute harare-discovery --local --file seed/demo-refresh.sql",
+    "seed:demo:refresh:remote": "wrangler d1 execute harare-discovery --remote --file seed/demo-refresh.sql",
+    "seed:demo:images": "node scripts/resolveImages.ts",
+    "seed:demo:images:local": "wrangler d1 execute harare-discovery --local --file seed/demo-images.sql",
+    "catalogue:export": "node scripts/exportStarterCatalogue.ts"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250101.0",
+    "typescript": "^5.8.0",
+    "wrangler": "^4.0.0"
+  }
+}
