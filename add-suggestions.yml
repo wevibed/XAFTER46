@@ -1,0 +1,117 @@
+name: Add search suggestions
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  suggestions:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Add the file to the website
+        run: |
+          cat > deploy/site/suggest.js <<'JS'
+          // Search suggestions under the search box while the customer types.
+          (() => {
+            const css = '.hd-sg{position:absolute;z-index:1000;box-sizing:border-box;background:#232326;color:#f4f4f5;border:1px solid #47474d;border-radius:20px;padding:6px;box-shadow:0 14px 40px #0009;font:inherit}' +
+              '.hd-sg button{display:flex;justify-content:space-between;gap:12px;width:100%;min-height:46px;align-items:center;padding:8px 14px;border:0;border-radius:14px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}' +
+              '@media (prefers-color-scheme:light){.hd-sg{background:#fff;color:#111;border-color:#ddd;box-shadow:0 14px 40px #0002}.hd-sg button[aria-selected=true],.hd-sg button:hover{background:#eee!important}}' +
+              '.hd-sg button[aria-selected=true],.hd-sg button:hover{background:#3a3a40}.hd-sg small{opacity:.6}.hd-sg p{margin:0;padding:12px 14px;opacity:.7}';
+            document.head.appendChild(Object.assign(document.createElement('style'), { textContent: css }));
+            const box = Object.assign(document.createElement('div'), { className: 'hd-sg', hidden: true });
+            box.setAttribute('role', 'listbox');
+            box.style.display = 'none';
+            document.body.appendChild(box);
+            let input = null, timer, ticket = 0, active = -1, picking = false;
+
+            const isSearch = (el) => el instanceof HTMLInputElement && el.id === 'q' && el.type === 'search';
+            const close = () => { ticket++; clearTimeout(timer); box.style.display = 'none'; box.hidden = true; active = -1; };
+            const show = () => {
+              const r = (input.closest('form') || input).getBoundingClientRect();
+              const view = window.visualViewport;
+              const seen = view ? view.offsetTop + view.height : innerHeight; // what the keyboard leaves visible
+              const below = seen - r.bottom - 14;
+              const above = r.top - (view ? view.offsetTop : 0) - 14;
+              const up = below < 200 && above > below; // open upwards when the keyboard would cover the list
+              Object.assign(box.style, { left: r.left + scrollX + 'px', width: r.width + 'px', display: 'block', overflowY: 'auto', maxHeight: Math.max(120, up ? above : below) + 'px' });
+              box.style.top = (up ? r.top - box.offsetHeight - 6 : r.bottom + 6) + scrollY + 'px';
+              box.hidden = false;
+            };
+
+            function choose(value) {
+              picking = true;
+              // Set the value the way typing would, so the app notices it, then submit its form.
+              Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(input, value);
+              input.dispatchEvent(new Event('input', { bubbles: true }));
+              const form = input.closest('form');
+              close();
+              setTimeout(() => { form && form.requestSubmit(); input.blur(); picking = false; }, 0);
+            }
+
+            function render(list, typed) {
+              box.textContent = '';
+              active = -1;
+              if (!list.length) box.appendChild(Object.assign(document.createElement('p'), { textContent: `No shop lists “${typed}” yet` }));
+              for (const s of list) {
+                const b = Object.assign(document.createElement('button'), { type: 'button' });
+                b.setAttribute('role', 'option');
+                const name = Object.assign(document.createElement('span'), { textContent: s.value });
+                const kind = Object.assign(document.createElement('small'), { textContent: s.type === 'product' ? '' : s.type });
+                b.append(name, kind);
+                b.addEventListener('pointerdown', (e) => e.preventDefault()); // keep the keyboard open
+                b.addEventListener('click', () => choose(s.value));
+                box.appendChild(b);
+              }
+              show();
+            }
+
+            document.addEventListener('input', (e) => {
+              if (!isSearch(e.target) || picking) return;
+              input = e.target;
+              const typed = input.value.trim();
+              close();
+              if (typed.length < 2) return;
+              const mine = ticket;
+              timer = setTimeout(async () => {
+                try {
+                  const res = await fetch(`${window.HD_API_BASE}/v1/search/suggestions?q=${encodeURIComponent(typed)}`);
+                  const json = await res.json();
+                  if (mine === ticket && res.ok && document.activeElement === input) render(json.data.suggestions, typed);
+                } catch { /* no suggestions when offline; searching still works */ }
+              }, 200);
+            });
+
+            document.addEventListener('keydown', (e) => {
+              if (!isSearch(e.target) || box.hidden) return;
+              const items = [...box.querySelectorAll('button')];
+              if (e.key === 'Escape') close();
+              else if (e.key === 'Enter') { if (items[active]) { e.preventDefault(); items[active].click(); } else close(); }
+              else if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && items.length) {
+                e.preventDefault();
+                active = (active + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length;
+                items.forEach((b, i) => b.setAttribute('aria-selected', i === active));
+              }
+            });
+            document.addEventListener('submit', close, true);
+            document.addEventListener('focusout', (e) => { if (isSearch(e.target)) setTimeout(() => { if (document.activeElement !== input) close(); }, 150); });
+            addEventListener('hashchange', close);
+          })();
+          JS
+          cp deploy/site/suggest.js frontend/public/suggest.js
+          for f in deploy/site/index.html frontend/index.html; do
+            grep -q 'suggest.js' "$f" || sed -i 's|</body>|    <script src="/suggest.js" defer></script>\n  </body>|' "$f"
+            grep -q 'suggest.js' "$f"
+          done
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add deploy/site frontend
+          git diff --cached --quiet || { git commit -m "Add search suggestions" && git push; }
+      - name: Publish the website
+        run: npx --yes wrangler@4 pages deploy deploy/site --project-name xafter46 --branch main
