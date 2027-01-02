@@ -1,0 +1,180 @@
+name: Draw next pictures
+on:
+  workflow_dispatch:
+    inputs:
+      remove:
+        description: "Numbers of bad pictures to remove, e.g. 3, 8, 12 (leave empty if none)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency: pictures
+
+jobs:
+  pictures:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      REMOVE: ${{ inputs.remove }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Read the products
+        run: |
+          command -v convert > /dev/null || { sudo apt-get update && sudo apt-get install -y imagemagick; }
+          npm install --prefix worker
+          cd worker
+          npx wrangler d1 execute harare-discovery --remote --json --command "SELECT p.id, p.name, p.description, b.name AS brand, c.name AS category, EXISTS(SELECT 1 FROM product_images i WHERE i.product_id = p.id) AS has_image, (SELECT i.external_url FROM product_images i WHERE i.product_id = p.id AND i.is_primary = 1) AS image_url FROM products p LEFT JOIN brands b ON b.id = p.brand_id LEFT JOIN categories c ON c.id = p.category_id WHERE p.status = 'active'" > ../products.json
+      - name: Draw pictures
+        run: |
+          cat > "$RUNNER_TEMP/draw.mjs" <<'JS'
+          import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync, copyFileSync } from 'node:fs';
+          import { execFileSync } from 'node:child_process';
+
+          const DIR = 'deploy/site/pictures/t';
+          const COPY = 'frontend/public/pictures/t';
+          const SITE = 'https://xafter46.pages.dev/pictures/t';
+          const LIMIT = Number(process.env.LIMIT || 100);
+          const products = JSON.parse(readFileSync('products.json', 'utf8'))[0].results;
+          for (const d of [DIR, COPY]) mkdirSync(d, { recursive: true });
+          const list = existsSync(`${DIR}/list.json`) ? JSON.parse(readFileSync(`${DIR}/list.json`, 'utf8')) : [];
+          const sql = [];
+
+          // Pictures the owner rejected: take them off the products and draw them again later.
+          for (const n of (process.env.REMOVE || '').split(/[^0-9]+/).filter(Boolean).map(Number)) {
+            const item = list[n - 1];
+            if (!item) continue;
+            item.tries += 1;
+            item.skipOnce = true;
+            sql.push(`DELETE FROM product_images WHERE external_url LIKE '${SITE}/${item.slug}-v%';`);
+            for (const d of [DIR, COPY]) rmSync(`${d}/${item.file}`, { force: true });
+            item.file = null;
+          }
+          const removed = new Set(list.filter((i) => i.skipOnce).map((i) => i.slug));
+
+          const KEYWORDS = ['phone case', 'tablet case', 'screen protector', 'replacement screen', 'replacement battery', 'charging port', 'back cover',
+            'laptop charger', 'laptop battery', 'replacement keyboard', 'cooling fan', 'power bank', 'microsd card', 'flash drive', 'dual drive', 'ssd',
+            'hard drive', 'memory card', 'keyboard and mouse', 'wireless combo', 'mouse', 'keyboard', 'webcam', 'headset', 'router', 'mesh wi-fi', 'wi-fi adapter',
+            'switch oled', 'port switch', 'toner', 'ink cartridge', 'printer', 'projector screen', 'projector', 'earbuds', 'neckband', 'headphones', 'earphones',
+            'controller', 'monitor', 'dvr', 'nvr', 'dome camera', 'bullet camera', 'calculator', 'remote control'];
+          const BY_KIND = { Smartphone: 'smartphone', Tablet: 'tablet computer', Television: 'flat screen television', 'Button phone': 'button mobile phone', Speaker: 'bluetooth speaker' };
+          const DROP = /^(pack|box|of|per|metre|roll|sheet|pair|white|black|red|green|blue|yellow|grey|brown|charcoal|silver|clear|single|double|set)$/;
+
+          export function typeOf(p) {
+            const name = p.name.toLowerCase();
+            const about = p.description || '';
+            if (p.category === 'Health and pharmacy') return null; // a drawn medicine could mislead
+            if (BY_KIND[about]) return BY_KIND[about];
+            if (about.startsWith('Laptop')) return name.includes('desktop') ? 'desktop computer' : 'laptop';
+            const key = KEYWORDS.find((k) => name.includes(k));
+            if (key) {
+              if (key === 'replacement screen' || key === 'charging port') return (/thinkpad|latitude|elitebook|probook|macbook|vostro|laptop| v15| 250 | precision/.test(name) ? 'laptop ' : 'smartphone ') + key;
+              return key;
+            }
+            const brand = (p.brand || '').toLowerCase();
+            const words = (brand && name.startsWith(brand + ' ') ? name.slice(brand.length + 1) : name).replace(/\(.*?\)/g, ' ').split(/\s+/)
+              .filter((w) => w && !/\d/.test(w) && !DROP.test(w));
+            return words.join(' ') || null;
+          }
+
+          const BETTER = {
+            'switched socket': 'a white British wall socket, Type G, each outlet with three rectangular slots and a small switch',
+            'plug top': 'a white British three pin electrical plug with rectangular pins',
+            'combination spanner': 'one straight chrome spanner with an open jaw at one end and a closed ring at the other end',
+            'pvc plain bend degree': 'one grey plastic drainage pipe bend, clearly curved like the letter L',
+            'smartphone screen protector': 'a thin transparent sheet of tempered glass shaped for a phone, beside its cleaning wipe',
+            'screen protector': 'a thin transparent sheet of tempered glass shaped for a phone, beside its cleaning wipe',
+            'replacement battery': 'a thin flat silver rectangular smartphone battery with a short ribbon connector, no screen',
+            'laptop charger': 'a black rectangular laptop power adapter brick with its two cables coiled',
+            'hex bolt and nut': 'one steel bolt with a hexagonal head and a separate hexagonal nut beside it',
+          };
+
+          const products_by_type = new Map();
+          for (const p of products) {
+            const t = typeOf(p);
+            if (!t) continue;
+            if (!products_by_type.has(t)) products_by_type.set(t, { category: p.category, all: [], bare: [] });
+            const g = products_by_type.get(t);
+            g.all.push(p);
+            if (!p.has_image) g.bare.push(p);
+          }
+
+          const api = 'https://api.cloudflare.com/client/v4';
+          const headers = { authorization: 'Bearer ' + (process.env.CLOUDFLARE_API_TOKEN || '').trim(), 'content-type': 'application/json' };
+          const fail = (m) => { console.log('::error::' + m); process.exit(1); };
+          const accounts = await (await fetch(api + '/accounts', { headers })).json();
+          if (!accounts.success || accounts.result.length !== 1) fail('Cloudflare token problem: ' + JSON.stringify(accounts.errors));
+          const url = `${api}/accounts/${accounts.result[0].id}/ai/run/@cf/black-forest-labs/flux-1-schnell`;
+
+          let drawn = 0, stopped = '', errorsInARow = 0;
+          const slugOf = (t) => t.replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+          // Biggest groups first, so every picture covers as many products as possible.
+          for (const [type, g] of [...products_by_type].sort((a, b) => b[1].bare.length - a[1].bare.length)) {
+            const slug = slugOf(type);
+            let item = list.find((i) => i.slug === slug);
+            if (item?.file || removed.has(slug) || !g.bare.length || stopped || drawn >= LIMIT || !slug) continue;
+            const what = BETTER[type] || `one ${type} (${g.category.toLowerCase()} item, for example "${g.all[0].name}")`;
+            const prompt = `Realistic product photo of ${what}, centred, whole item visible, plain white background, soft studio light, no text, no brand logos, no people`;
+            const res = await fetch(url, { method: 'POST', headers, body: JSON.stringify({ prompt, steps: 4, seed: 7 + (item?.tries || 0) * 101 }) });
+            const json = await res.json().catch(() => null);
+            if (!json?.result?.image) {
+              const why = JSON.stringify(json?.errors || res.status);
+              if (res.status === 401 || res.status === 403) fail('The token may not use Workers AI: ' + why);
+              console.log(`::warning::${type}: ${why}`);
+              if (res.status === 429 || ++errorsInARow >= 5) stopped = 'Cloudflare stopped answering, probably the daily free limit. Run again tomorrow.';
+              continue;
+            }
+            errorsInARow = 0;
+            if (!item) list.push((item = { slug, type, tries: 0 }));
+            item.file = `${slug}-v${item.tries}.jpg`;
+            writeFileSync('raw.jpg', Buffer.from(json.result.image, 'base64'));
+            execFileSync('convert', ['raw.jpg', '-resize', '640x640', '-gravity', 'south', '-fill', 'white', '-undercolor', '#000000aa', '-pointsize', '34', '-annotate', '+0+14', ' Illustration ', `${DIR}/${item.file}`]);
+            copyFileSync(`${DIR}/${item.file}`, `${COPY}/${item.file}`);
+            drawn++;
+            console.log(drawn, type, `(${g.bare.length} products)`);
+          }
+          rmSync('raw.jpg', { force: true });
+          for (const i of list) delete i.skipOnce;
+
+          // Give every product without a picture the one for its type.
+          let attached = 0, waiting = 0;
+          for (const [type, g] of products_by_type) {
+            const item = list.find((i) => i.slug === slugOf(type));
+            const need = g.all.filter((p) => !p.has_image || (item && removedUrl(p, item.slug)));
+            if (!item?.file) { waiting += need.length; continue; }
+            for (let i = 0; i < need.length; i += 100) {
+              const ids = need.slice(i, i + 100).map((p) => `'${p.id}'`).join(',');
+              sql.push(`INSERT OR IGNORE INTO product_images (id, product_id, external_url, alt_text, is_primary, source) SELECT 'illus_' || p.id, p.id, '${SITE}/${item.file}', 'Illustration of ' || p.name, 1, 'illustration' FROM products p WHERE p.id IN (${ids}) AND NOT EXISTS (SELECT 1 FROM product_images x WHERE x.product_id = p.id);`);
+            }
+            attached += need.length;
+          }
+          function removedUrl(p, slug) { return removed.has(slug) && (p.image_url || '').startsWith(`${SITE}/${slug}-v`); }
+
+          writeFileSync(`${DIR}/list.json`, JSON.stringify(list));
+          copyFileSync(`${DIR}/list.json`, `${COPY}/list.json`);
+          const cards = list.map((i, n) => i.file ? `<figure><img loading="lazy" src="${i.file}" alt=""><figcaption>${n + 1}. ${i.type}</figcaption></figure>` : '').reverse().join('');
+          const page = `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Picture check</title>
+          <style>body{font-family:sans-serif;margin:12px}main{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}figure{margin:0;border:1px solid #ccc;border-radius:10px;padding:6px}img{width:100%;border-radius:6px}</style>
+          <h1>Check these pictures</h1><p>Newest first. Write down the numbers of any that look wrong.</p><main>${cards}</main>`;
+          writeFileSync(`${DIR}/index.html`, page);
+          writeFileSync(`${COPY}/index.html`, page);
+          writeFileSync('attach.sql', sql.join('\n') + (sql.length ? '\n' : ''));
+          const summary = `New pictures: ${drawn}. Products getting a picture now: ${attached}. Products still without one: ${waiting}. ${stopped}\nCheck them at https://xafter46.pages.dev/pictures/t/\n`;
+          console.log(summary);
+          writeFileSync(process.env.GITHUB_STEP_SUMMARY || 'summary.txt', summary);
+          JS
+          node "$RUNNER_TEMP/draw.mjs"
+      - name: Save and publish the website
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add deploy/site/pictures frontend/public/pictures
+          git diff --cached --quiet || { git commit -m "Add pictures" && git push; }
+          npx --yes wrangler@4 pages deploy deploy/site --project-name xafter46 --branch main
+      - name: Attach pictures to products
+        working-directory: worker
+        run: |
+          if [ -s ../attach.sql ]; then npx wrangler d1 execute harare-discovery --remote --yes --file ../attach.sql; fi
