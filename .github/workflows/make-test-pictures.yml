@@ -1,0 +1,87 @@
+name: Make test pictures
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pictures:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Draw 20 pictures
+        run: |
+          cat > "$RUNNER_TEMP/draw.mjs" <<'JS'
+          import { mkdirSync, writeFileSync, existsSync } from 'node:fs';
+          const items = {
+            'wire-nails': 'a small pile of steel wire nails',
+            'wood-screws': 'a small pile of chipboard wood screws',
+            'bolt-and-nut': 'one steel hex bolt with nut and washer',
+            'pvc-elbow': 'one grey PVC drainage pipe elbow, 90 degrees',
+            'ball-valve': 'one brass ball valve with lever handle',
+            'water-tank': 'a large green plastic water storage tank',
+            'electrical-cable': 'a coiled roll of white twin and earth electrical cable',
+            'wall-socket': 'a white double electrical wall socket with British three pin holes',
+            'led-bulb': 'one white LED light bulb',
+            'claw-hammer': 'a claw hammer',
+            'spanner': 'a steel combination spanner',
+            'tape-measure': 'a yellow retractable tape measure',
+            'angle-grinder': 'a handheld angle grinder',
+            'paint-tin': 'a closed metal paint tin with a blank label',
+            'padlock': 'a brass padlock with keys',
+            'wheelbarrow': 'a builders wheelbarrow',
+            'phone-case': 'a clear silicone smartphone case',
+            'screen-protector': 'a tempered glass smartphone screen protector',
+            'phone-battery': 'a flat replacement smartphone battery with a blank label',
+            'laptop-charger': 'a black laptop charger power adapter with cable',
+          };
+          const fail = (m) => { console.log('::error::' + m); process.exit(1); };
+          const api = 'https://api.cloudflare.com/client/v4';
+          const headers = { authorization: 'Bearer ' + (process.env.CLOUDFLARE_API_TOKEN ?? '').trim(), 'content-type': 'application/json' };
+          const accounts = await (await fetch(api + '/accounts', { headers })).json();
+          if (!accounts.success || accounts.result.length !== 1) fail('Cloudflare token problem: ' + JSON.stringify(accounts.errors));
+          const url = `${api}/accounts/${accounts.result[0].id}/ai/run/@cf/black-forest-labs/flux-1-schnell`;
+          for (const dir of ['deploy/site/pictures', 'frontend/public/pictures']) mkdirSync(dir, { recursive: true });
+          const done = [];
+          for (const [name, what] of Object.entries(items)) {
+            const file = `deploy/site/pictures/${name}.jpg`;
+            if (!existsSync(file)) {
+              const prompt = `Realistic product photo of ${what}, centred, whole item visible, plain white background, soft studio light, no text, no brand logos, no people`;
+              const res = await fetch(url, { method: 'POST', headers, body: JSON.stringify({ prompt, steps: 4 }) });
+              const json = await res.json().catch(() => null);
+              if (!json?.result?.image) {
+                const why = JSON.stringify(json?.errors ?? res.status);
+                if (res.status === 401 || res.status === 403) fail('The token may not use Workers AI. In Cloudflare, edit the token and give Workers AI the Edit permission. ' + why);
+                console.log(`::warning::${name} failed: ${why}`);
+                continue;
+              }
+              const bytes = Buffer.from(json.result.image, 'base64');
+              writeFileSync(file, bytes);
+              writeFileSync(`frontend/public/pictures/${name}.jpg`, bytes);
+              console.log('drew', name);
+            }
+            done.push(name);
+          }
+          if (!done.length) fail('No pictures were made.');
+          const page = `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Picture check</title>
+          <style>body{font-family:sans-serif;margin:12px}main{display:grid;grid-template-columns:1fr 1fr;gap:10px}figure{margin:0;border:1px solid #ccc;border-radius:10px;padding:6px}img{width:100%;border-radius:6px}figcaption{padding-top:4px}</style>
+          <h1>Check these pictures</h1><p>AI illustrations. Note the numbers of any that look wrong.</p><main>${done.map((n, i) => `<figure><img src="${n}.jpg" alt="${n}"><figcaption>${i + 1}. ${n.replaceAll('-', ' ')}</figcaption></figure>`).join('')}</main>`;
+          writeFileSync('deploy/site/pictures/index.html', page);
+          writeFileSync('frontend/public/pictures/index.html', page);
+          console.log(`${done.length} pictures ready`);
+          JS
+          node "$RUNNER_TEMP/draw.mjs"
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add deploy/site/pictures frontend/public/pictures
+          git diff --cached --quiet || { git commit -m "Add test pictures" && git push; }
+      - name: Publish the website
+        run: |
+          npx --yes wrangler@4 pages deploy deploy/site --project-name xafter46 --branch main
+          echo "Check the pictures at https://xafter46.pages.dev/pictures/" >> "$GITHUB_STEP_SUMMARY"
