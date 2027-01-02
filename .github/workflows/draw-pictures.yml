@@ -117,14 +117,14 @@ jobs:
             let item = list.find((i) => i.slug === slug);
             if (item?.file || removed.has(slug) || !g.bare.length || stopped || drawn >= LIMIT || !slug) continue;
             const what = BETTER[type] || `one ${type} (${g.category.toLowerCase()} item, for example "${g.all[0].name}")`;
-            const prompt = `Realistic product photo of ${what}, centred, whole item visible, plain white background, soft studio light, no text, no brand logos, no people`;
-            const res = await fetch(url, { method: 'POST', headers, body: JSON.stringify({ prompt, steps: 4, seed: 7 + (item?.tries || 0) * 101 }) });
+            const prompt = `Realistic product photo of ${what}, centred, whole item visible, plain white background, soft studio light, no text, no brand logos, no people${item?.tries ? `, different angle and arrangement ${item.tries}` : ''}`;
+            const res = await fetch(url, { method: 'POST', headers, body: JSON.stringify({ prompt, steps: 4 }) });
             const json = await res.json().catch(() => null);
             if (!json?.result?.image) {
               const why = JSON.stringify(json?.errors || res.status);
               if (res.status === 401 || res.status === 403) fail('The token may not use Workers AI: ' + why);
               console.log(`::warning::${type}: ${why}`);
-              if (res.status === 429 || ++errorsInARow >= 5) stopped = 'Cloudflare stopped answering, probably the daily free limit. Run again tomorrow.';
+              if (res.status === 429 || ++errorsInARow >= 5) stopped = 'Stopped early. Open the warnings to see what Cloudflare said: ' + why;
               continue;
             }
             errorsInARow = 0;
